@@ -17,9 +17,9 @@ export default function SearchPage() {
 
   // 1. Suralar bo'yicha qidiruv
   const surahResults = q ? surahsData.filter(s => 
-    s.nameTransliterated.toLowerCase().includes(q) ||
-    s.nameMeaning.toLowerCase().includes(q) ||
-    s.nameArabic.includes(q)
+    (s.nameTransliterated || "").toLowerCase().includes(q) ||
+    (s.nameMeaning || "").toLowerCase().includes(q) ||
+    (s.nameArabic || "").includes(q)
   ).map(s => ({
     type: "quran",
     category: "Qur'on Surasi",
@@ -28,14 +28,16 @@ export default function SearchPage() {
     link: `/quran/${s.number}`
   })) : [];
 
-  // 2. Hadislar bo'yicha qidiruv
+  // 2. Hadislar bo'yicha qidiruv (Xavfsiz va to'liq)
   const hadithResults = q ? hadisData.filter(h =>
-    h.text.toLowerCase().includes(q) ||
-    h.manba.toLowerCase().includes(q) ||
-    h.category.toLowerCase().includes(q)
+    (h.text || "").toLowerCase().includes(q) ||
+    (h.manba || "").toLowerCase().includes(q) ||
+    (h.category || "").toLowerCase().includes(q) ||
+    (h.chapter || "").toLowerCase().includes(q) ||
+    (h.bookName || "").toLowerCase().includes(q)
   ).map(h => ({
     type: "hadith",
-    category: "Sahih Hadis",
+    category: h.bookName || "Sahih Hadis",
     title: h.manba,
     desc: `"${h.text}"`,
     link: `/hadis`
@@ -43,9 +45,9 @@ export default function SearchPage() {
 
   // 3. Ilmlar bo'yicha qidiruv
   const ilimResults = q ? ilimData.filter(i =>
-    i.title.toLowerCase().includes(q) ||
-    i.desc.toLowerCase().includes(q) ||
-    i.content.toLowerCase().includes(q)
+    (i.title || "").toLowerCase().includes(q) ||
+    (i.desc || "").toLowerCase().includes(q) ||
+    (i.content || "").toLowerCase().includes(q)
   ).map(i => ({
     type: "ilim",
     category: "Islomiy Ilm",
@@ -56,8 +58,8 @@ export default function SearchPage() {
 
   // 4. Mo'jizalar bo'yicha qidiruv
   const mojizaResults = q ? mojizalarData.filter(m =>
-    m.title.toLowerCase().includes(q) ||
-    m.desc.toLowerCase().includes(q) ||
+    (m.title || "").toLowerCase().includes(q) ||
+    (m.desc || "").toLowerCase().includes(q) ||
     (m.surah && m.surah.toLowerCase().includes(q))
   ).map(m => ({
     type: "mojiza",
@@ -69,15 +71,15 @@ export default function SearchPage() {
 
   // 5. Ulamolar bo'yicha qidiruv
   const ulamoResults = q ? ulamalarData.filter(u =>
-    u.name.toLowerCase().includes(q) ||
-    u.bio.toLowerCase().includes(q) ||
-    u.region.toLowerCase().includes(q) ||
-    u.books.some(b => b.title.toLowerCase().includes(q))
+    (u.name || "").toLowerCase().includes(q) ||
+    (u.bio || "").toLowerCase().includes(q) ||
+    (u.region || "").toLowerCase().includes(q) ||
+    (Array.isArray(u.books) && u.books.some(b => (b.title || "").toLowerCase().includes(q)))
   ).map(u => ({
     type: "ulamo",
-    category: "Ulamo / Alloma",
+    category: u.category || "Buyuk Alloma",
     title: u.name,
-    desc: u.bio,
+    desc: `${u.bio || ""}. Asarlari: ${Array.isArray(u.books) ? u.books.map(b => b.title).join(", ") : ""}`,
     link: `/ulamalar/${u.id}`
   })) : [];
 
@@ -93,104 +95,72 @@ export default function SearchPage() {
     ? allResults 
     : allResults.filter(r => r.type === activeFilter);
 
+  const categories = [
+    { id: "all", label: "Barchasi", count: allResults.length },
+    { id: "quran", label: "Qur'on", count: surahResults.length },
+    { id: "hadith", label: "Hadislar", count: hadithResults.length },
+    { id: "ilim", label: "Ilm va Odob", count: ilimResults.length },
+    { id: "mojiza", label: "Mo'jizalar", count: mojizaResults.length },
+    { id: "ulamo", label: "Ulamolar", count: ulamoResults.length },
+  ];
+
   return (
-    <main className="container mx-auto px-4 py-12 max-w-4xl">
-      {/* Qidiruv Qutisi */}
-      <div className="text-center mb-10">
-        <h1 className="text-3xl sm:text-4xl font-extrabold text-zinc-900 dark:text-zinc-50 mb-6 tracking-tight">
-          Universal Qidiruv Tizimi
+    <main className="container mx-auto px-4 py-8 max-w-4xl pb-24">
+      {/* Sarlavha va Qidiruv Maydoni */}
+      <div className="text-center mb-8">
+        <h1 className="text-3xl sm:text-4xl font-extrabold text-zinc-900 dark:text-zinc-50 mb-3 tracking-tight">
+          Umumiy Qidiruv
         </h1>
+        <p className="text-sm sm:text-base text-zinc-600 dark:text-zinc-400 max-w-xl mx-auto mb-6">
+          Qur'on suralari, sahih hadislar, fiqh, aqida, ilmiy mo'jizalar va allomalar merosini bir joydan izlang.
+        </p>
+
         <div className="relative max-w-2xl mx-auto">
-          <SearchIcon className="absolute left-5 top-1/2 -translate-y-1/2 text-emerald-600 dark:text-emerald-400 w-6 h-6" />
+          <SearchIcon className="absolute left-4 top-1/2 -translate-y-1/2 text-zinc-400 w-5 h-5" />
           <input 
             type="text" 
+            placeholder="Kalit so'zni yozing (masalan: sabr, tahorat, niyat, Buxoriy, koinot, ona)..." 
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Oyat, sura, hadis, alloma yoki mavzu yozing (masalan: niyat, sabr, Buxoriy)..." 
-            className="w-full pl-14 pr-12 py-4 rounded-full border-2 border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 text-zinc-900 dark:text-zinc-100 focus:border-emerald-500 focus:ring-0 text-base sm:text-lg shadow-sm outline-none transition-colors"
+            className="w-full pl-12 pr-4 py-3.5 rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 text-zinc-900 dark:text-zinc-100 focus:outline-none focus:ring-2 focus:ring-emerald-500 shadow-sm text-base font-medium"
           />
-        </div>
-        
-        {/* Filtrlar */}
-        <div className="flex flex-wrap justify-center gap-2 mt-6">
-          <button 
-            onClick={() => setActiveFilter("all")} 
-            className={`px-4 py-1.5 rounded-full text-xs font-bold transition-all ${
-              activeFilter === "all" ? "bg-zinc-900 dark:bg-zinc-100 text-white dark:text-zinc-900 shadow-sm" : "bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-600 dark:text-zinc-300 hover:bg-zinc-50"
-            }`}
-          >
-            Hammasi ({allResults.length})
-          </button>
-          <button 
-            onClick={() => setActiveFilter("quran")} 
-            className={`px-4 py-1.5 rounded-full text-xs font-bold transition-all ${
-              activeFilter === "quran" ? "bg-emerald-600 text-white shadow-sm" : "bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-600 dark:text-zinc-300 hover:bg-zinc-50"
-            }`}
-          >
-            Qur'on ({surahResults.length})
-          </button>
-          <button 
-            onClick={() => setActiveFilter("hadith")} 
-            className={`px-4 py-1.5 rounded-full text-xs font-bold transition-all ${
-              activeFilter === "hadith" ? "bg-amber-600 text-white shadow-sm" : "bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-600 dark:text-zinc-300 hover:bg-zinc-50"
-            }`}
-          >
-            Hadislar ({hadithResults.length})
-          </button>
-          <button 
-            onClick={() => setActiveFilter("ilim")} 
-            className={`px-4 py-1.5 rounded-full text-xs font-bold transition-all ${
-              activeFilter === "ilim" ? "bg-purple-600 text-white shadow-sm" : "bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-600 dark:text-zinc-300 hover:bg-zinc-50"
-            }`}
-          >
-            Ilmlar ({ilimResults.length})
-          </button>
-          <button 
-            onClick={() => setActiveFilter("ulamo")} 
-            className={`px-4 py-1.5 rounded-full text-xs font-bold transition-all ${
-              activeFilter === "ulamo" ? "bg-teal-600 text-white shadow-sm" : "bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-600 dark:text-zinc-300 hover:bg-zinc-50"
-            }`}
-          >
-            Ulamolar ({ulamoResults.length})
-          </button>
-          <button 
-            onClick={() => setActiveFilter("mojiza")} 
-            className={`px-4 py-1.5 rounded-full text-xs font-bold transition-all ${
-              activeFilter === "mojiza" ? "bg-rose-600 text-white shadow-sm" : "bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-600 dark:text-zinc-300 hover:bg-zinc-50"
-            }`}
-          >
-            Mo'jizalar ({mojizaResults.length})
-          </button>
         </div>
       </div>
 
-      {/* Qidiruv Natijalari */}
-      <div className="space-y-4">
-        {q && (
-          <p className="text-xs font-bold text-zinc-400 uppercase tracking-wider mb-2 ml-1">
-            "{query}" bo'yicha {filteredResults.length} ta natija topildi:
-          </p>
-        )}
+      {/* Kategoriyalar bo'yicha filter */}
+      <div className="flex flex-wrap items-center justify-center gap-2 mb-8">
+        {categories.map((cat) => (
+          <button
+            key={cat.id}
+            onClick={() => setActiveFilter(cat.id)}
+            className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all ${
+              activeFilter === cat.id
+                ? "bg-emerald-600 text-white shadow-md shadow-emerald-500/20 scale-105"
+                : "bg-white dark:bg-zinc-900 text-zinc-600 dark:text-zinc-300 border border-zinc-200 dark:border-zinc-800 hover:bg-zinc-100 dark:hover:bg-zinc-800"
+            }`}
+          >
+            {cat.label} ({cat.count})
+          </button>
+        ))}
+      </div>
 
-        {filteredResults.map((res, idx) => (
-          <Link href={res.link} key={idx} className="block group">
-            <div className="bg-white dark:bg-zinc-900 p-6 rounded-3xl border border-zinc-200 dark:border-zinc-800 hover:border-emerald-400 dark:hover:border-emerald-600 hover:shadow-md transition-all">
-              <div className="flex justify-between items-start gap-3 mb-2">
-                <span className={`text-[11px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-md ${
-                  res.type === 'quran' ? 'bg-emerald-100 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300' :
-                  res.type === 'hadith' ? 'bg-amber-100 dark:bg-amber-950/50 text-amber-700 dark:text-amber-300' :
-                  res.type === 'ulamo' ? 'bg-teal-100 dark:bg-teal-950/50 text-teal-700 dark:text-teal-300' :
-                  res.type === 'mojiza' ? 'bg-rose-100 dark:bg-rose-950/50 text-rose-700 dark:text-rose-300' :
-                  'bg-purple-100 dark:bg-purple-950/50 text-purple-700 dark:text-purple-300'
-                }`}>
+      {/* Natijalar Ro'yxati */}
+      <div className="space-y-4">
+        {filteredResults.map((res, index) => (
+          <Link key={index} href={res.link} className="block group">
+            <div className="p-5 bg-white dark:bg-zinc-900 rounded-2xl border border-zinc-200 dark:border-zinc-800 hover:border-emerald-500/50 hover:shadow-md transition-all">
+              <div className="flex justify-between items-start mb-2">
+                <span className="text-[11px] font-extrabold px-2.5 py-0.5 rounded-md bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800 uppercase tracking-wider">
                   {res.category}
                 </span>
-                <ArrowRight className="w-4 h-4 text-zinc-400 group-hover:text-emerald-600 group-hover:translate-x-1 transition-all" />
+                <span className="text-zinc-400 group-hover:text-emerald-600 transition-colors">
+                  <ArrowRight className="w-4 h-4" />
+                </span>
               </div>
-              <h3 className="text-lg font-bold text-zinc-900 dark:text-zinc-100 mb-1.5 group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors">
+              <h3 className="text-lg font-bold text-zinc-900 dark:text-zinc-100 group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors mb-1">
                 {res.title}
               </h3>
-              <p className="text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed line-clamp-2">
+              <p className="text-sm text-zinc-600 dark:text-zinc-400 line-clamp-2 leading-relaxed">
                 {res.desc}
               </p>
             </div>
@@ -198,8 +168,10 @@ export default function SearchPage() {
         ))}
 
         {filteredResults.length === 0 && (
-          <div className="text-center py-16 text-zinc-500 dark:text-zinc-400 bg-white dark:bg-zinc-900 rounded-3xl border border-dashed border-zinc-200 dark:border-zinc-800">
-            Hech qanday natija topilmadi. Boshqa so'z bilan qidirib ko'ring.
+          <div className="text-center py-16 bg-white dark:bg-zinc-900 rounded-3xl border border-dashed border-zinc-200 dark:border-zinc-800 p-6">
+            <SearchIcon className="w-10 h-10 text-zinc-300 dark:text-zinc-700 mx-auto mb-3" />
+            <h3 className="text-lg font-bold text-zinc-700 dark:text-zinc-300 mb-1">Natija topilmadi</h3>
+            <p className="text-sm text-zinc-500">"{query}" so'zi bo'yicha hech qanday ma'lumot chiqmadi. Boshqa so'z bilan izlab ko'ring.</p>
           </div>
         )}
       </div>

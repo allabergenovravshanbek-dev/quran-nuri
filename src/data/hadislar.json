@@ -1,6 +1,8 @@
 [
   {
     "id": "bux-1",
+    "num": 1,
+    "category": "niyat",
     "book": "buxoriy",
     "bookName": "Sahihi Buxoriy",
     "chapter": "1-bob: Vahiyning boshlanishi",
@@ -12,6 +14,8 @@
   },
   {
     "id": "bux-2",
+    "num": 2,
+    "category": "iymon",
     "book": "buxoriy",
     "bookName": "Sahihi Buxoriy",
     "chapter": "2-bob: Iymon kitobi",
@@ -23,6 +27,8 @@
   },
   {
     "id": "bux-3",
+    "num": 3,
+    "category": "iymon",
     "book": "buxoriy",
     "bookName": "Sahihi Buxoriy",
     "chapter": "2-bob: Iymon kitobi",
@@ -34,6 +40,8 @@
   },
   {
     "id": "bux-4",
+    "num": 4,
+    "category": "ilm",
     "book": "buxoriy",
     "bookName": "Sahihi Buxoriy",
     "chapter": "3-bob: Ilm kitobi",
@@ -45,6 +53,8 @@
   },
   {
     "id": "bux-5",
+    "num": 5,
+    "category": "quran",
     "book": "buxoriy",
     "bookName": "Sahihi Buxoriy",
     "chapter": "66-bob: Qur'on fazilatlari",
@@ -56,6 +66,8 @@
   },
   {
     "id": "bux-6",
+    "num": 6,
+    "category": "odob",
     "book": "buxoriy",
     "bookName": "Sahihi Buxoriy",
     "chapter": "78-bob: Odob va axloq kitobi",
@@ -67,6 +79,8 @@
   },
   {
     "id": "bux-7",
+    "num": 7,
+    "category": "axloq",
     "book": "buxoriy",
     "bookName": "Sahihi Buxoriy",
     "chapter": "78-bob: Odob va axloq kitobi",
@@ -78,6 +92,8 @@
   },
   {
     "id": "mus-1",
+    "num": 8,
+    "category": "iymon",
     "book": "muslim",
     "bookName": "Sahihi Muslim",
     "chapter": "1-bob: Iymon kitobi (Jibril hadisi)",
@@ -89,6 +105,8 @@
   },
   {
     "id": "mus-2",
+    "num": 9,
+    "category": "din",
     "book": "muslim",
     "bookName": "Sahihi Muslim",
     "chapter": "1-bob: Iymon kitobi",
@@ -100,6 +118,8 @@
   },
   {
     "id": "mus-3",
+    "num": 10,
+    "category": "ilm",
     "book": "muslim",
     "bookName": "Sahihi Muslim",
     "chapter": "48-bob: Zikr, duo va tavba kitobi",
@@ -111,6 +131,8 @@
   },
   {
     "id": "mus-4",
+    "num": 11,
+    "category": "tahorat",
     "book": "muslim",
     "bookName": "Sahihi Muslim",
     "chapter": "2-bob: Poklik (Tahorat) kitobi",
@@ -122,6 +144,8 @@
   },
   {
     "id": "mus-5",
+    "num": 12,
+    "category": "odob",
     "book": "muslim",
     "bookName": "Sahihi Muslim",
     "chapter": "45-bob: Silai rahm va yaxshilik kitobi",
@@ -133,6 +157,8 @@
   },
   {
     "id": "ter-1",
+    "num": 13,
+    "category": "axloq",
     "book": "termiziy",
     "bookName": "Sunani Termiziy",
     "chapter": "27-bob: Yaxshilik va go'zal xulq",
@@ -144,6 +170,8 @@
   },
   {
     "id": "ter-2",
+    "num": 14,
+    "category": "odob",
     "book": "termiziy",
     "bookName": "Sunani Termiziy",
     "chapter": "36-bob: Zohidlik va qanoat",
@@ -155,6 +183,8 @@
   },
   {
     "id": "ter-3",
+    "num": 15,
+    "category": "iymon",
     "book": "termiziy",
     "bookName": "Sunani Termiziy",
     "chapter": "37-bob: Qiyomat va qalb yumshatuvchi hadislar",
@@ -166,6 +196,8 @@
   },
   {
     "id": "ter-4",
+    "num": 16,
+    "category": "ilm",
     "book": "termiziy",
     "bookName": "Sunani Termiziy",
     "chapter": "39-bob: Ilm fazilati",
@@ -177,6 +209,8 @@
   },
   {
     "id": "abu-1",
+    "num": 17,
+    "category": "namoz",
     "book": "abudovud",
     "bookName": "Sunani Abu Dovud",
     "chapter": "2-bob: Namoz kitobi",
@@ -188,6 +222,8 @@
   },
   {
     "id": "abu-2",
+    "num": 18,
+    "category": "odob",
     "book": "abudovud",
     "bookName": "Sunani Abu Dovud",
     "chapter": "40-bob: Odob kitobi",
@@ -199,6 +235,8 @@
   },
   {
     "id": "nas-1",
+    "num": 19,
+    "category": "tahorat",
     "book": "nasoiy",
     "bookName": "Sunani Nasoiy",
     "chapter": "1-bob: Poklik va tahorat kitobi",
@@ -210,6 +248,8 @@
   },
   {
     "id": "nas-2",
+    "num": 20,
+    "category": "odob",
     "book": "nasoiy",
     "bookName": "Sunani Nasoiy",
     "chapter": "25-bob: Jihod va yaxshilik kitobi",
@@ -221,6 +261,8 @@
   },
   {
     "id": "ibn-1",
+    "num": 21,
+    "category": "ilm",
     "book": "ibnmoja",
     "bookName": "Sunani Ibn Moja",
     "chapter": "1-bob: Sunnat va ilm kitobi",
@@ -232,6 +274,8 @@
   },
   {
     "id": "ibn-2",
+    "num": 22,
+    "category": "halol",
     "book": "ibnmoja",
     "bookName": "Sunani Ibn Moja",
     "chapter": "12-bob: Tijorat va halol kasb kitobi",
