@@ -9,15 +9,15 @@ import hadisData from "@/data/hadislar.json";
 export default function HadisPage() {
   const [searchTerm, setSearchTerm] = useState("");
   const [activeCategory, setActiveCategory] = useState("all");
-  const [selectedPdf, setSelectedPdf] = useState<string | null>(null);
+  const [selectedBook, setSelectedBook] = useState<any | null>(null);
 
   const kutubiSitta = [
-    { id: "buxoriy", title: "Sahihi Buxoriy", author: "Imom Muhammad al-Buxoriy", count: "7,275 hadis", desc: "Qur'oni Karimdan keyingi eng ishonchli manba hisoblanuvchi hadislar to'plami.", link: "https://n.ziyouz.com/books/islomiy/Sahihi_Buxoriy.pdf" },
-    { id: "muslim", title: "Sahihi Muslim", author: "Imom Muslim ibn Hajjoj", count: "9,200 hadis", desc: "Oltin silsilaga kiruvchi eng nufuzli va ishonchli hadis kitoblarining ikkinchisi.", link: "https://n.ziyouz.com/books/islomiy/Sahihi_Muslim.pdf" },
-    { id: "termiziy", title: "Sunani Termiziy", author: "Imom Abu Iso at-Termiziy", count: "3,956 hadis", desc: "Fiqhiy va axloqiy hukmlarni o'zida jamlagan qimmatli hadislar to'plami.", link: "https://n.ziyouz.com/books/islomiy/Sunani_Termiziy.pdf" },
-    { id: "abudovud", title: "Sunani Abu Dovud", author: "Imom Abu Dovud as-Sijistoniy", count: "4,800 hadis", desc: "Asosan fiqh va ahkomlarga taalluqli hadislarni jamlagan mashhur manba.", link: "https://n.ziyouz.com/books/islomiy/Sunani_Abu_Dovud.pdf" },
-    { id: "nasoiy", title: "Sunani Nasoiy", author: "Imom Ahmad an-Nasoiy", count: "5,270 hadis", desc: "Zaif hadislarni qat'iy ajratib, faqat ishonchlilarini saralagan to'plam.", link: "https://n.ziyouz.com/books/islomiy/Sunani_Nasoiy.pdf" },
-    { id: "ibnmoja", title: "Sunani Ibn Moja", author: "Imom Ibn Moja al-Qazviniy", count: "4,341 hadis", desc: "Kutubi Sittaning (Olti ishonchli kitobning) so'nggi mo'tabar kitobi.", link: "https://n.ziyouz.com/books/islomiy/Sunani_Ibn_Moja.pdf" }
+    { id: "buxoriy", title: "Sahihi Buxoriy", author: "Imom Muhammad al-Buxoriy", count: "7,275 hadis", desc: "Qur'oni Karimdan keyingi eng ishonchli manba hisoblanuvchi hadislar to'plami. Ahli Sunna val Jamoaning eng oliy e'tiboridagi shoh asar.", link: "https://n.ziyouz.com/books/islomiy/Sahihi_Buxoriy.pdf" },
+    { id: "muslim", title: "Sahihi Muslim", author: "Imom Muslim ibn Hajjoj", count: "9,200 hadis", desc: "Oltin silsilaga kiruvchi eng nufuzli va ishonchli hadis kitoblarining ikkinchisi. O'zining tartibi va sanadlarining mukammalligi bilan mashhur.", link: "https://n.ziyouz.com/books/islomiy/Sahihi_Muslim.pdf" },
+    { id: "termiziy", title: "Sunani Termiziy", author: "Imom Abu Iso at-Termiziy", count: "3,956 hadis", desc: "Fiqhiy va axloqiy hukmlarni o'zida jamlagan, hadislarning sahih va hasan darajalarini ilk bor aniq ajratib bergan qimmatli manba.", link: "https://n.ziyouz.com/books/islomiy/Sunani_Termiziy.pdf" },
+    { id: "abudovud", title: "Sunani Abu Dovud", author: "Imom Abu Dovud as-Sijistoniy", count: "4,800 hadis", desc: "Asosan fiqh, shar'iy ahkomlar va amallarga taalluqli hadislarni jamlagan mo'tabar to'plam.", link: "https://n.ziyouz.com/books/islomiy/Sunani_Abu_Dovud.pdf" },
+    { id: "nasoiy", title: "Sunani Nasoiy", author: "Imom Ahmad an-Nasoiy", count: "5,270 hadis", desc: "Sanad va roviylar ishonchliligiga juda qattiq talab qo'ygan holda saralangan mashhur to'plam.", link: "https://n.ziyouz.com/books/islomiy/Sunani_Nasoiy.pdf" },
+    { id: "ibnmoja", title: "Sunani Ibn Moja", author: "Imom Ibn Moja al-Qazviniy", count: "4,341 hadis", desc: "Kutubi Sittaning (Olti ishonchli hadis kitobining) oltinchi mo'tabar kitobi.", link: "https://n.ziyouz.com/books/islomiy/Sunani_Ibn_Moja.pdf" }
   ];
 
   const filteredHadiths = hadisData.filter(h => {
@@ -65,10 +65,10 @@ export default function HadisPage() {
               </CardContent>
               <CardFooter className="pt-0 pb-4 flex gap-2">
                 <Button 
-                  onClick={() => setSelectedPdf(item.link)}
+                  onClick={() => setSelectedBook(item)}
                   className="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs"
                 >
-                  Mutolaa qilish
+                  <BookOpen className="w-4 h-4 mr-1.5" /> Mutolaa qilish
                 </Button>
                 <a href={item.link} target="_blank" rel="noreferrer" className="shrink-0">
                   <Button variant="outline" size="icon" title="To'g'ridan-to'g'ri yuklab olish" className="border-zinc-200 dark:border-zinc-700">
@@ -127,32 +127,50 @@ export default function HadisPage() {
         </div>
       </div>
 
-      {/* PDF O'quvchi Oyna */}
-      {selectedPdf && (
-        <div className="fixed inset-0 z-50 flex flex-col bg-zinc-950/90 backdrop-blur-sm animate-in fade-in">
-          <div className="flex justify-between items-center p-4 bg-zinc-900 text-white border-b border-zinc-800 shadow-lg">
-            <div className="flex items-center gap-3">
-              <BookText className="w-5 h-5 text-emerald-500" />
-              <h3 className="font-bold text-lg">Hadis Kitobi Mutolaasi</h3>
-            </div>
-            <div className="flex items-center gap-2">
-              <a href={selectedPdf} target="_blank" rel="noreferrer" className="text-xs bg-zinc-800 hover:bg-zinc-700 px-3 py-1.5 rounded-lg flex items-center gap-1">
-                <ExternalLink className="w-3.5 h-3.5" /> Yangi oynada ochish
-              </a>
+      {/* Hadis Kitobi Mutolaa Modali */}
+      {selectedBook && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-zinc-950/80 backdrop-blur-md animate-in fade-in">
+          <div className="bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 rounded-3xl max-w-2xl w-full p-6 shadow-2xl space-y-6">
+            <div className="flex justify-between items-start">
+              <div className="flex items-center gap-3">
+                <div className="w-12 h-12 bg-amber-50 dark:bg-amber-950/50 rounded-2xl border border-amber-200 dark:border-amber-800 flex items-center justify-center">
+                  <BookText className="w-6 h-6 text-amber-600" />
+                </div>
+                <div>
+                  <h3 className="font-bold text-xl text-zinc-900 dark:text-zinc-100">{selectedBook.title}</h3>
+                  <p className="text-xs text-zinc-500">{selectedBook.author}</p>
+                </div>
+              </div>
               <button 
-                onClick={() => setSelectedPdf(null)}
-                className="bg-zinc-800 hover:bg-rose-600 p-2 rounded-full transition-colors"
+                onClick={() => setSelectedBook(null)}
+                className="p-2 rounded-full hover:bg-zinc-100 dark:hover:bg-zinc-800 text-zinc-400"
               >
                 <X className="w-5 h-5" />
               </button>
             </div>
-          </div>
-          <div className="flex-1 w-full h-full bg-zinc-100 p-2 md:p-6">
-            <iframe 
-              src={selectedPdf.startsWith('http') ? `https://docs.google.com/viewer?url=${encodeURIComponent(selectedPdf)}&embedded=true` : selectedPdf} 
-              className="w-full h-full rounded-lg shadow-2xl border border-zinc-300"
-              title="PDF Reader"
-            />
+
+            <div className="p-5 bg-zinc-50 dark:bg-zinc-900 rounded-2xl border border-zinc-200 dark:border-zinc-800 text-zinc-700 dark:text-zinc-300 text-sm leading-relaxed">
+              <p className="font-medium">{selectedBook.desc}</p>
+              <div className="mt-3 pt-3 border-t border-zinc-200 dark:border-zinc-800 flex justify-between items-center text-xs font-bold text-zinc-500">
+                <span>To'plam hajmi:</span>
+                <span className="text-emerald-600 dark:text-emerald-400 font-extrabold">{selectedBook.count}</span>
+              </div>
+            </div>
+
+            <div className="flex flex-col sm:flex-row gap-3">
+              <a href={selectedBook.link} target="_blank" rel="noreferrer" className="flex-1">
+                <Button className="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold gap-2">
+                  <ExternalLink className="w-4 h-4" />
+                  PDF kitobni yangi oynada ochish
+                </Button>
+              </a>
+              <a href={selectedBook.link} download className="shrink-0">
+                <Button variant="outline" className="w-full sm:w-auto font-bold gap-2">
+                  <Download className="w-4 h-4" />
+                  Yuklab olish
+                </Button>
+              </a>
+            </div>
           </div>
         </div>
       )}

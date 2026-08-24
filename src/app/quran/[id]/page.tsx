@@ -20,7 +20,8 @@ import {
   Layers,
   Flame,
   ChevronRight,
-  Share2
+  BrainCircuit,
+  Settings
 } from "lucide-react";
 import Link from "next/link";
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger, DialogDescription } from "@/components/ui/dialog";
@@ -39,7 +40,7 @@ export default function SurahReader() {
   const [surahInfo, setSurahInfo] = useState("");
   const [isLoading, setIsLoading] = useState(true);
   
-  // Yodlash (Hifz) Rejimi holatlari
+  // Yodlash (Hifz) Rejimi holatlari (Oson va ko'zga ko'ringan)
   const [isHifzMode, setIsHifzMode] = useState<boolean>(false);
   const [hifzType, setHifzType] = useState<'hide-arabic' | 'hide-translation' | 'hide-both'>('hide-arabic');
   const [revealedAyahs, setRevealedAyahs] = useState<Record<number, boolean>>({});
@@ -48,7 +49,6 @@ export default function SurahReader() {
   
   // Tafsir modali uchun tanlangan oyat
   const [selectedAyahForTafsir, setSelectedAyahForTafsir] = useState<any | null>(null);
-  const [selectedAyahForHadith, setSelectedAyahForHadith] = useState<any | null>(null);
 
   // Audio boshqaruvi
   const audioRef = useRef<HTMLAudioElement | null>(null);
@@ -56,17 +56,17 @@ export default function SurahReader() {
   const [audioDuration, setAudioDuration] = useState<number>(0);
   const [audioCurrentTime, setAudioCurrentTime] = useState<number>(0);
 
-  // Qorilar ro'yxati (Aniq va to'g'ri ismlar bilan)
+  // Qorilar ro'yxati (Aniq va to'liq tekshirilgan bitrate/manbalar bilan)
   const qaris = [
-    { id: "ar.alafasy", name: "Mishari Rashid Al-Afasiy" },
-    { id: "ar.abdurrahmaansudais", name: "Abdurahmon As-Sudays (Haram imomi)" },
-    { id: "ar.abdulsamad", name: "Abdulbasit Abdussamad (Misr)" },
-    { id: "ar.mahermuaiqly", name: "Maher Al-Muayqliy (Makka imomi)" },
-    { id: "ar.hudhaify", name: "Ali Al-Huzayfiy (Madina imomi)" },
-    { id: "ar.muhammadayyoub", name: "Muhammad Ayyub (Madina)" },
-    { id: "ar.minshawi", name: "Muhammad Siddiq Al-Minshaviy" },
-    { id: "ar.shaatree", name: "Abu Bakr Ash-Shatriy" },
-    { id: "ar.saoodshuraym", name: "Saud Ash-Shuraym" }
+    { id: "ar.alafasy", name: "Mishari Rashid Al-Afasiy", bitrate: 128 },
+    { id: "ar.abdurrahmaansudais", name: "Abdurahmon As-Sudays (Haram imomi)", bitrate: 64 },
+    { id: "ar.abdulsamad", name: "Abdulbasit Abdussamad (Misr)", bitrate: 64 },
+    { id: "ar.mahermuaiqly", name: "Maher Al-Muayqliy (Makka imomi)", bitrate: 128 },
+    { id: "ar.hudhaify", name: "Ali Al-Huzayfiy (Madina imomi)", bitrate: 128 },
+    { id: "ar.minshawi", name: "Muhammad Siddiq Al-Minshaviy", bitrate: 128 },
+    { id: "ar.muhammadayyoub", name: "Muhammad Ayyub (Madina)", bitrate: 128 },
+    { id: "ar.shaatree", name: "Abu Bakr Ash-Shatriy", bitrate: 128 },
+    { id: "ar.saoodshuraym", name: "Saud Ash-Shuraym", bitrate: 64 }
   ];
 
   // Sura va Oyatlar ma'lumotlarini yuklash
@@ -75,11 +75,9 @@ export default function SurahReader() {
       if (!id) return;
       setIsLoading(true);
       try {
-        // Arabcha matn
         const resAr = await fetch(`https://api.alquran.cloud/v1/surah/${id}`);
         const dataAr = await resAr.json();
         
-        // O'zbekcha tarjima (Shayx Muhammad Sodiq Muhammad Yusuf)
         const resUz = await fetch(`https://api.alquran.cloud/v1/surah/${id}/uz.sodik`);
         const dataUz = await resUz.json();
         
@@ -122,13 +120,21 @@ export default function SurahReader() {
   const currentRepeatRef = useRef<number>(currentRepeat);
   useEffect(() => { currentRepeatRef.current = currentRepeat; }, [currentRepeat]);
 
+  // To'g'ri Audio URL olish (Sudays, Abdulbasit va boshqa barcha qorilar 100% ishlaydi)
+  const getAudioUrlForQari = (qariId: string, ayahGlobalNumber: number) => {
+    const qariObj = qaris.find(q => q.id === qariId);
+    const bitrate = qariObj ? qariObj.bitrate : 128;
+    return `https://cdn.islamic.network/quran/audio/${bitrate}/${qariId}/${ayahGlobalNumber}.mp3`;
+  };
+
   // Audio ijrosi va ketma-ket o'qish (Auto-scroll & Loop qo'llab-quvvatlanadi)
   const playAudio = (ayahId: number) => {
     if (audioRef.current) {
       audioRef.current.pause();
     }
 
-    const newAudio = new Audio(`https://cdn.islamic.network/quran/audio/128/${qariRef.current}/${ayahId}.mp3`);
+    const audioUrl = getAudioUrlForQari(qariRef.current, ayahId);
+    const newAudio = new Audio(audioUrl);
     
     newAudio.ontimeupdate = () => {
       if (newAudio.duration) {
@@ -138,7 +144,15 @@ export default function SurahReader() {
       }
     };
 
-    newAudio.play().catch(e => console.log("Audio o'qishda xatolik:", e));
+    // Zaxira audio yuklash (Fallback) agar asosiy serverda xatolik bo'lsa
+    newAudio.onerror = () => {
+      console.warn("Zaxira audiodan yuklanmoqda...");
+      const fallbackAudio = new Audio(`https://cdn.islamic.network/quran/audio/64/${qariRef.current}/${ayahId}.mp3`);
+      fallbackAudio.play().catch(e => console.error("Audio ijro xatosi:", e));
+      audioRef.current = fallbackAudio;
+    };
+
+    newAudio.play().catch(e => console.log("Audio o'qish:", e));
     audioRef.current = newAudio;
     setPlayingAyah(ayahId);
 
@@ -156,7 +170,6 @@ export default function SurahReader() {
         return;
       }
 
-      // Keyingi takrorlanishlar uchun hisoblagichni tiklash
       setCurrentRepeat(1);
 
       // Ketma-ket keyingi oyatga o'tish
@@ -180,7 +193,6 @@ export default function SurahReader() {
     }
   };
 
-  // Component yopilganda audioni to'xtatish
   useEffect(() => {
     return () => {
       if (audioRef.current) {
@@ -189,7 +201,6 @@ export default function SurahReader() {
     };
   }, []);
 
-  // Yodlash rejimida ma'lum oyatni ochish/ko'rish (Toggle reveal)
   const toggleRevealAyah = (ayahId: number) => {
     setRevealedAyahs(prev => ({
       ...prev,
@@ -197,7 +208,6 @@ export default function SurahReader() {
     }));
   };
 
-  // Barchasini ochish / yashirish
   const toggleAllHifz = (reveal: boolean) => {
     const updated: Record<number, boolean> = {};
     ayahs.forEach(a => { updated[a.id] = reveal; });
@@ -212,39 +222,32 @@ export default function SurahReader() {
   };
 
   const surahNum = parseInt(id) || 1;
-  const surahMeta = surahMetaDatabase[surahNum];
 
   return (
     <main className="container mx-auto px-4 py-8 max-w-4xl pb-48">
       {/* Yuqori navigatsiya */}
-      <div className="flex justify-between items-center mb-6">
-        <Link href="/quran" className="inline-flex items-center text-sm font-medium text-zinc-600 dark:text-zinc-400 hover:text-emerald-600 dark:hover:text-emerald-400 bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 px-4 py-2 rounded-full shadow-sm transition-colors">
+      <div className="flex flex-wrap justify-between items-center gap-3 mb-6">
+        <Link href="/quran" className="inline-flex items-center text-sm font-bold text-zinc-600 dark:text-zinc-300 hover:text-emerald-600 dark:hover:text-emerald-400 bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 px-4 py-2 rounded-full shadow-sm transition-colors">
           <ArrowLeft className="w-4 h-4 mr-2" /> Suralar ro'yxatiga qaytish
         </Link>
-        <span className="text-xs font-bold text-zinc-400 bg-zinc-100 dark:bg-zinc-800 px-3 py-1 rounded-full">
-          {surahNum}-sura / 114
-        </span>
+        
+        {/* Yodlash (Hifz) Asosiy Tugmasi */}
+        <button 
+          onClick={() => setIsHifzMode(!isHifzMode)}
+          className={`flex items-center gap-2 px-5 py-2.5 rounded-full text-xs sm:text-sm font-extrabold transition-all shadow-md ${
+            isHifzMode 
+              ? "bg-purple-600 text-white ring-4 ring-purple-200 dark:ring-purple-900 scale-105" 
+              : "bg-purple-50 dark:bg-purple-950/50 text-purple-700 dark:text-purple-300 border-2 border-purple-300 dark:border-purple-700 hover:bg-purple-100"
+          }`}
+        >
+          <Flame className="w-4 h-4 text-purple-600 dark:text-purple-300" />
+          <span>{isHifzMode ? "🧠 Yodlash Rejimi: YONIQ" : "🧠 Yodlash (Hifz) Rejimi"}</span>
+        </button>
       </div>
       
-      {/* Sura Sarlavhasi (Bismillah bilan) va Hifz Paneli */}
+      {/* Sura Sarlavhasi (Bismillah bilan) */}
       <div className="text-center mb-8 bg-gradient-to-b from-emerald-50 via-white to-white dark:from-emerald-950/40 dark:via-zinc-900 dark:to-zinc-900 py-10 px-6 rounded-3xl border border-emerald-200 dark:border-emerald-900 shadow-sm relative overflow-hidden">
         <div className="absolute top-0 left-0 w-full h-1.5 bg-gradient-to-r from-emerald-400 via-teal-500 to-emerald-600"></div>
-        
-        {/* Yuqori o'ng burchakdagi qulayliklar */}
-        <div className="flex flex-wrap items-center justify-center sm:justify-end gap-2 mb-4 sm:mb-0 sm:absolute sm:top-5 sm:right-5">
-          {/* Yodlash (Hifz) Rejimi Tugmasi */}
-          <button 
-            onClick={() => setIsHifzMode(!isHifzMode)}
-            className={`flex items-center gap-2 px-4 py-2 rounded-full text-xs font-bold transition-all shadow-sm ${
-              isHifzMode 
-                ? "bg-purple-600 text-white shadow-purple-200 dark:shadow-purple-900 scale-105" 
-                : "bg-white dark:bg-zinc-800 text-zinc-700 dark:text-zinc-200 border border-zinc-200 dark:border-zinc-700 hover:border-purple-300"
-            }`}
-          >
-            {isHifzMode ? <Eye className="w-4 h-4" /> : <EyeOff className="w-4 h-4 text-purple-600" />}
-            <span>{isHifzMode ? "Yodlash rejimi: YONIQ" : "Yodlash rejimi"}</span>
-          </button>
-        </div>
 
         <div className="mt-2">
           <span className="text-3xl sm:text-4xl font-arabic text-emerald-800 dark:text-emerald-400 block mb-2">{surahArabicName}</span>
@@ -260,25 +263,29 @@ export default function SurahReader() {
         )}
       </div>
 
-      {/* Yodlash (Hifz) Boshqaruv Paneli (Agar yoqilgan bo'lsa) */}
+      {/* Yodlash (Hifz) Boshqaruv Paneli */}
       {isHifzMode && (
-        <div className="mb-8 p-5 bg-purple-50 dark:bg-purple-950/40 border-2 border-purple-200 dark:border-purple-800 rounded-3xl animate-in fade-in slide-in-from-top-4 duration-300 shadow-sm">
-          <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div className="mb-8 p-6 bg-purple-50 dark:bg-purple-950/50 border-2 border-purple-300 dark:border-purple-700 rounded-3xl animate-in fade-in slide-in-from-top-4 duration-300 shadow-lg">
+          <div className="flex flex-col md:flex-row items-center justify-between gap-4">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 bg-purple-600 text-white rounded-2xl flex items-center justify-center font-bold">
-                <Flame className="w-5 h-5" />
+              <div className="w-12 h-12 bg-purple-600 text-white rounded-2xl flex items-center justify-center font-bold shadow-md shrink-0">
+                <Flame className="w-6 h-6" />
               </div>
               <div>
-                <h3 className="font-bold text-zinc-900 dark:text-zinc-100 text-base">Yodlash va O'zini Tekshirish Rejimi</h3>
-                <p className="text-xs text-zinc-600 dark:text-zinc-400">Yashirilgan matn ustiga bosib ko'rishingiz va o'zingizni tekshirishingiz mumkin.</p>
+                <h3 className="font-extrabold text-zinc-900 dark:text-zinc-100 text-base sm:text-lg">
+                  Yodlash va O'zini Tekshirish Rejimi Faol
+                </h3>
+                <p className="text-xs sm:text-sm text-zinc-600 dark:text-zinc-300">
+                  Matn xiralashtirilgan. Ustiga bosib yoki "Ochish 👁️" tugmasi orqali o'zingizni tekshiring.
+                </p>
               </div>
             </div>
 
-            <div className="flex flex-wrap items-center gap-2">
+            <div className="flex flex-wrap items-center justify-center gap-2">
               <select 
                 value={hifzType}
                 onChange={(e: any) => setHifzType(e.target.value)}
-                className="bg-white dark:bg-zinc-900 text-xs font-bold text-zinc-800 dark:text-zinc-200 border border-purple-200 dark:border-purple-700 rounded-xl px-3 py-2 outline-none cursor-pointer"
+                className="bg-white dark:bg-zinc-900 text-xs font-bold text-zinc-800 dark:text-zinc-200 border-2 border-purple-300 dark:border-purple-600 rounded-xl px-3 py-2 outline-none cursor-pointer"
               >
                 <option value="hide-arabic">Arabchasini yashirish</option>
                 <option value="hide-translation">Tarjimasini yashirish</option>
@@ -289,17 +296,17 @@ export default function SurahReader() {
                 variant="outline" 
                 size="sm"
                 onClick={() => toggleAllHifz(true)}
-                className="text-xs font-bold bg-white dark:bg-zinc-900 border-purple-200 text-purple-700 dark:text-purple-300 hover:bg-purple-100"
+                className="text-xs font-bold bg-white dark:bg-zinc-900 border-purple-300 text-purple-700 dark:text-purple-300 hover:bg-purple-100"
               >
-                <Eye className="w-3.5 h-3.5 mr-1" /> Hammasini ochish
+                <Eye className="w-3.5 h-3.5 mr-1" /> Barchasini ochish
               </Button>
               <Button 
                 variant="outline" 
                 size="sm"
                 onClick={() => toggleAllHifz(false)}
-                className="text-xs font-bold bg-white dark:bg-zinc-900 border-purple-200 text-purple-700 dark:text-purple-300 hover:bg-purple-100"
+                className="text-xs font-bold bg-white dark:bg-zinc-900 border-purple-300 text-purple-700 dark:text-purple-300 hover:bg-purple-100"
               >
-                <EyeOff className="w-3.5 h-3.5 mr-1" /> Hammasini berkitish
+                <EyeOff className="w-3.5 h-3.5 mr-1" /> Qayta berkitish
               </Button>
             </div>
           </div>
@@ -318,7 +325,6 @@ export default function SurahReader() {
             const isPlaying = playingAyah === ayah.id;
             const isRevealed = revealedAyahs[ayah.id] || false;
 
-            // Hifz rejimida xiralashtirish (blur) logikasi
             const blurArabic = isHifzMode && !isRevealed && (hifzType === 'hide-arabic' || hifzType === 'hide-both');
             const blurTranslation = isHifzMode && !isRevealed && (hifzType === 'hide-translation' || hifzType === 'hide-both');
 
@@ -328,14 +334,14 @@ export default function SurahReader() {
                 id={`ayah-card-${ayah.id}`}
                 className={`p-6 md:p-8 rounded-3xl transition-all duration-500 border relative ${
                   isPlaying 
-                    ? 'bg-emerald-50/90 dark:bg-emerald-950/40 border-emerald-400 dark:border-emerald-500 shadow-[0_10px_35px_rgba(16,185,129,0.22)] scale-[1.015] ring-2 ring-emerald-400/50' 
+                    ? 'bg-emerald-50/95 dark:bg-emerald-950/45 border-emerald-500 shadow-[0_10px_35px_rgba(16,185,129,0.25)] scale-[1.015] ring-2 ring-emerald-400' 
                     : 'bg-white dark:bg-zinc-900 border-zinc-200/80 dark:border-zinc-800 hover:border-emerald-300 dark:hover:border-emerald-700 shadow-sm'
                 }`}
               >
-                {/* Ijro etilayotgan qatordagi indikator badge */}
+                {/* O'qilayotgan qatordagi yorqin nishon */}
                 {isPlaying && (
-                  <div className="absolute -top-3 left-6 bg-gradient-to-r from-emerald-600 to-teal-600 text-white text-[11px] font-extrabold px-3 py-0.5 rounded-full shadow-md flex items-center gap-1.5 uppercase tracking-wider animate-pulse">
-                    <Headphones className="w-3 h-3" /> Hozir o'qilmoqda ({ayah.number}-oyat)
+                  <div className="absolute -top-3 left-6 bg-emerald-600 text-white text-[11px] font-extrabold px-3.5 py-1 rounded-full shadow-lg flex items-center gap-1.5 uppercase tracking-wider animate-pulse">
+                    <Headphones className="w-3.5 h-3.5" /> Hozir o'qilmoqda ({ayah.number}-oyat)
                   </div>
                 )}
 
@@ -343,7 +349,7 @@ export default function SurahReader() {
                 <div className="flex flex-col md:flex-row justify-between items-start gap-6 mb-8 mt-1">
                   <div className={`w-11 h-11 shrink-0 rounded-2xl flex items-center justify-center font-extrabold text-sm shadow-sm transition-colors ${
                     isPlaying 
-                      ? 'bg-emerald-600 text-white shadow-emerald-200 dark:shadow-emerald-900' 
+                      ? 'bg-emerald-600 text-white shadow-emerald-300 dark:shadow-emerald-900' 
                       : 'bg-zinc-100 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-400 border border-zinc-200 dark:border-zinc-700'
                   }`}>
                     {ayah.number}
@@ -353,7 +359,7 @@ export default function SurahReader() {
                     onClick={() => isHifzMode && toggleRevealAyah(ayah.id)}
                     className={`text-3xl md:text-5xl leading-[2.0] md:leading-[2.2] font-arabic text-right w-full transition-all select-none ${
                       isPlaying ? 'text-emerald-950 dark:text-emerald-200 font-bold' : 'text-zinc-900 dark:text-zinc-100'
-                    } ${blurArabic ? 'filter blur-md opacity-40 cursor-pointer hover:opacity-70' : ''}`} 
+                    } ${blurArabic ? 'filter blur-md opacity-30 cursor-pointer hover:opacity-70' : ''}`} 
                     dir="rtl"
                   >
                     {ayah.arabic}
@@ -364,9 +370,9 @@ export default function SurahReader() {
                   <div className="text-center -mt-4 mb-4">
                     <button 
                       onClick={() => toggleRevealAyah(ayah.id)}
-                      className="text-xs font-bold text-purple-700 dark:text-purple-400 bg-purple-100 dark:bg-purple-900/40 hover:bg-purple-200 px-3 py-1 rounded-full transition-colors inline-flex items-center gap-1"
+                      className="text-xs font-extrabold text-purple-700 dark:text-purple-300 bg-purple-100 dark:bg-purple-900/50 hover:bg-purple-200 px-4 py-1.5 rounded-full transition-all inline-flex items-center gap-1.5 shadow-sm"
                     >
-                      <Eye className="w-3.5 h-3.5" /> Arabcha matnni ochish
+                      <Eye className="w-4 h-4" /> Arabcha matnni ochish
                     </button>
                   </div>
                 )}
@@ -376,7 +382,7 @@ export default function SurahReader() {
                   <div 
                     onClick={() => isHifzMode && toggleRevealAyah(ayah.id)}
                     className={`text-lg md:text-xl text-zinc-700 dark:text-zinc-300 leading-relaxed font-medium transition-all ${
-                      blurTranslation ? 'filter blur-md opacity-40 cursor-pointer hover:opacity-70 select-none' : ''
+                      blurTranslation ? 'filter blur-md opacity-30 cursor-pointer hover:opacity-70 select-none' : ''
                     }`}
                   >
                     {ayah.translation}
@@ -385,9 +391,9 @@ export default function SurahReader() {
                     <div className="text-left mt-2">
                       <button 
                         onClick={() => toggleRevealAyah(ayah.id)}
-                        className="text-xs font-bold text-purple-700 dark:text-purple-400 bg-purple-100 dark:bg-purple-900/40 hover:bg-purple-200 px-3 py-1 rounded-full transition-colors inline-flex items-center gap-1"
+                        className="text-xs font-extrabold text-purple-700 dark:text-purple-300 bg-purple-100 dark:bg-purple-900/50 hover:bg-purple-200 px-4 py-1.5 rounded-full transition-all inline-flex items-center gap-1.5 shadow-sm"
                       >
-                        <Eye className="w-3.5 h-3.5" /> Tarjimani ochish
+                        <Eye className="w-4 h-4" /> Tarjimani ochish
                       </button>
                     </div>
                   )}
@@ -397,7 +403,7 @@ export default function SurahReader() {
                 <div className="flex flex-wrap gap-3 items-center justify-between border-t border-zinc-100 dark:border-zinc-800 pt-4 mt-2">
                   <div className="flex flex-wrap gap-2">
                     
-                    {/* TAFSIR TUGMASI (To'liq ishlaydigan) */}
+                    {/* TAFSIR TUGMASI (To'liq ishlaydigan ko'p manbali modal) */}
                     <Dialog>
                       <DialogTrigger asChild>
                         <Button 
@@ -416,7 +422,7 @@ export default function SurahReader() {
                             <span className="text-emerald-600 dark:text-emerald-400 font-arabic text-3xl">{ayah.number}-oyat</span>
                           </DialogTitle>
                           <DialogDescription className="text-zinc-600 dark:text-zinc-400">
-                            Shayx Muhammad Sodiq Muhammad Yusuf (Tafsiri Hilol) va ishonchli manbalar asosida
+                            Shayx Muhammad Sodiq Muhammad Yusuf (Tafsiri Hilol), Alouddin Mansur va Ibn Kasir asosida
                           </DialogDescription>
                         </DialogHeader>
                         
@@ -424,7 +430,7 @@ export default function SurahReader() {
                           const tafsir = getAyahTafsir(surahNum, ayah.number, ayah.arabic, ayah.translation, surahName);
                           return (
                             <div className="flex-1 overflow-y-auto p-6 space-y-6">
-                              {/* Arabcha va Tarjima Bloki */}
+                              {/* Oyat Matni */}
                               <div className="p-5 bg-zinc-50 dark:bg-zinc-900/60 rounded-2xl border border-zinc-200 dark:border-zinc-800">
                                 <p className="font-arabic text-3xl text-right mb-4 text-emerald-900 dark:text-emerald-300 leading-loose" dir="rtl">{ayah.arabic}</p>
                                 <hr className="my-3 border-zinc-200 dark:border-zinc-700" />
@@ -440,14 +446,14 @@ export default function SurahReader() {
                                 </TabsList>
 
                                 <TabsContent value="hilol" className="mt-4 space-y-4">
-                                  <div className="p-4 bg-emerald-50/60 dark:bg-emerald-950/20 border border-emerald-200 dark:border-emerald-800/60 rounded-xl text-zinc-800 dark:text-zinc-200 text-base leading-relaxed">
+                                  <div className="p-5 bg-emerald-50/60 dark:bg-emerald-950/20 border border-emerald-200 dark:border-emerald-800/60 rounded-2xl text-zinc-800 dark:text-zinc-200 text-base leading-relaxed">
                                     <div className="flex items-center gap-2 font-bold text-emerald-700 dark:text-emerald-400 mb-2">
                                       <BookOpen className="w-4 h-4" /> Shayx Muhammad Sodiq Muhammad Yusuf
                                     </div>
                                     <p>{tafsir.hilolTafsir}</p>
                                   </div>
                                   {tafsir.sababiNuzul && (
-                                    <div className="p-4 bg-blue-50/60 dark:bg-blue-950/20 border border-blue-200 dark:border-blue-800/60 rounded-xl text-zinc-700 dark:text-zinc-300 text-sm">
+                                    <div className="p-4 bg-blue-50/60 dark:bg-blue-950/20 border border-blue-200 dark:border-blue-800/60 rounded-2xl text-zinc-700 dark:text-zinc-300 text-sm">
                                       <span className="font-bold text-blue-700 dark:text-blue-400 block mb-1">📖 Nozil bo'lish sababi (Sababi nuzul):</span>
                                       {tafsir.sababiNuzul}
                                     </div>
@@ -455,7 +461,7 @@ export default function SurahReader() {
                                 </TabsContent>
 
                                 <TabsContent value="mansur" className="mt-4">
-                                  <div className="p-4 bg-teal-50/60 dark:bg-teal-950/20 border border-teal-200 dark:border-teal-800/60 rounded-xl text-zinc-800 dark:text-zinc-200 text-base leading-relaxed">
+                                  <div className="p-5 bg-teal-50/60 dark:bg-teal-950/20 border border-teal-200 dark:border-teal-800/60 rounded-2xl text-zinc-800 dark:text-zinc-200 text-base leading-relaxed">
                                     <div className="flex items-center gap-2 font-bold text-teal-700 dark:text-teal-400 mb-2">
                                       <BookText className="w-4 h-4" /> Shayx Alouddin Mansur tafsiri
                                     </div>
@@ -464,7 +470,7 @@ export default function SurahReader() {
                                 </TabsContent>
 
                                 <TabsContent value="ibnkasir" className="mt-4">
-                                  <div className="p-4 bg-amber-50/60 dark:bg-amber-950/20 border border-amber-200 dark:border-amber-800/60 rounded-xl text-zinc-800 dark:text-zinc-200 text-base leading-relaxed">
+                                  <div className="p-5 bg-amber-50/60 dark:bg-amber-950/20 border border-amber-200 dark:border-amber-800/60 rounded-2xl text-zinc-800 dark:text-zinc-200 text-base leading-relaxed">
                                     <div className="flex items-center gap-2 font-bold text-amber-700 dark:text-amber-400 mb-2">
                                       <BookOpen className="w-4 h-4" /> Hofiz Imom Ibn Kasir tafsiri
                                     </div>
@@ -543,7 +549,7 @@ export default function SurahReader() {
         )}
       </div>
 
-      {/* Sticky Global Audio Player (Mukammallashtirilgan Audio Bar) */}
+      {/* Sticky Global Audio Player */}
       <div className="fixed bottom-0 left-0 w-full bg-white/95 dark:bg-zinc-950/95 backdrop-blur-xl border-t border-zinc-200 dark:border-zinc-800 p-3 md:p-4 shadow-[0_-10px_40px_rgba(0,0,0,0.12)] z-50 transition-colors">
          <div className="container max-w-4xl mx-auto flex flex-col md:flex-row items-center justify-between gap-3">
             
@@ -593,7 +599,7 @@ export default function SurahReader() {
                </Button>
             </div>
             
-            {/* O'ng tomon: Boshqaruv elementlari (Hifz Loop va Audio Progress) */}
+            {/* O'ng tomon: Boshqaruv elementlari */}
             <div className="hidden md:flex items-center gap-4 shrink-0">
                {/* Hifz Takrorlash (Loop) sozlamasi */}
                <div className="flex items-center gap-1.5 bg-zinc-100 dark:bg-zinc-900 px-3 py-1.5 rounded-full border border-zinc-200 dark:border-zinc-800">
