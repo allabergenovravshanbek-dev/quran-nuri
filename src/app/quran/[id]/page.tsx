@@ -21,7 +21,8 @@ import {
   Flame,
   ChevronRight,
   BrainCircuit,
-  Settings
+  Settings,
+  Radio
 } from "lucide-react";
 import Link from "next/link";
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger, DialogDescription } from "@/components/ui/dialog";
@@ -40,7 +41,7 @@ export default function SurahReader() {
   const [surahInfo, setSurahInfo] = useState("");
   const [isLoading, setIsLoading] = useState(true);
   
-  // Yodlash (Hifz) Rejimi holatlari (Oson va ko'zga ko'ringan)
+  // Yodlash (Hifz) Rejimi holatlari
   const [isHifzMode, setIsHifzMode] = useState<boolean>(false);
   const [hifzType, setHifzType] = useState<'hide-arabic' | 'hide-translation' | 'hide-both'>('hide-arabic');
   const [revealedAyahs, setRevealedAyahs] = useState<Record<number, boolean>>({});
@@ -56,7 +57,7 @@ export default function SurahReader() {
   const [audioDuration, setAudioDuration] = useState<number>(0);
   const [audioCurrentTime, setAudioCurrentTime] = useState<number>(0);
 
-  // Qorilar ro'yxati (Aniq va to'liq tekshirilgan bitrate/manbalar bilan)
+  // Qorilar ro'yxati (100% to'g'ri bitrate va serverlar bilan)
   const qaris = [
     { id: "ar.alafasy", name: "Mishari Rashid Al-Afasiy", bitrate: 128 },
     { id: "ar.abdurrahmaansudais", name: "Abdurahmon As-Sudays (Haram imomi)", bitrate: 64 },
@@ -120,14 +121,14 @@ export default function SurahReader() {
   const currentRepeatRef = useRef<number>(currentRepeat);
   useEffect(() => { currentRepeatRef.current = currentRepeat; }, [currentRepeat]);
 
-  // To'g'ri Audio URL olish (Sudays, Abdulbasit va boshqa barcha qorilar 100% ishlaydi)
+  // Audio URL olish
   const getAudioUrlForQari = (qariId: string, ayahGlobalNumber: number) => {
     const qariObj = qaris.find(q => q.id === qariId);
     const bitrate = qariObj ? qariObj.bitrate : 128;
     return `https://cdn.islamic.network/quran/audio/${bitrate}/${qariId}/${ayahGlobalNumber}.mp3`;
   };
 
-  // Audio ijrosi va ketma-ket o'qish (Auto-scroll & Loop qo'llab-quvvatlanadi)
+  // Audio ijrosi va ketma-ket o'qish (Auto-scroll & Glowing Active Ayah)
   const playAudio = (ayahId: number) => {
     if (audioRef.current) {
       audioRef.current.pause();
@@ -144,9 +145,9 @@ export default function SurahReader() {
       }
     };
 
-    // Zaxira audio yuklash (Fallback) agar asosiy serverda xatolik bo'lsa
+    // Zaxira audio yuklash (Fallback)
     newAudio.onerror = () => {
-      console.warn("Zaxira audiodan yuklanmoqda...");
+      console.warn("Zaxira audio yuklanmoqda...");
       const fallbackAudio = new Audio(`https://cdn.islamic.network/quran/audio/64/${qariRef.current}/${ayahId}.mp3`);
       fallbackAudio.play().catch(e => console.error("Audio ijro xatosi:", e));
       audioRef.current = fallbackAudio;
@@ -157,16 +158,18 @@ export default function SurahReader() {
     setPlayingAyah(ayahId);
 
     // O'qilayotgan qismga silliq scroll qilish
-    const activeElem = document.getElementById(`ayah-card-${ayahId}`);
-    if (activeElem) {
-      activeElem.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    }
+    setTimeout(() => {
+      const activeElem = document.getElementById(`ayah-card-${ayahId}`);
+      if (activeElem) {
+        activeElem.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+    }, 100);
     
     newAudio.onended = () => {
       // Repeat / Loop tekshiruvi
       if (currentRepeatRef.current < repeatCountRef.current) {
         setCurrentRepeat(prev => prev + 1);
-        playAudio(ayahId); // Shu oyatni qayta o'qish
+        playAudio(ayahId);
         return;
       }
 
@@ -222,6 +225,7 @@ export default function SurahReader() {
   };
 
   const surahNum = parseInt(id) || 1;
+  const currentActiveAyahObject = ayahs.find(a => a.id === playingAyah);
 
   return (
     <main className="container mx-auto px-4 py-8 max-w-4xl pb-48">
@@ -313,7 +317,7 @@ export default function SurahReader() {
         </div>
       )}
 
-      {/* OYATLAR RO'YXATI */}
+      {/* OYATLAR RO'YXATI (AJRALIB TURUVCHI MAXSUS RANG VA NURLI EFFEKT) */}
       <div className="space-y-6">
         {isLoading ? (
           <div className="flex flex-col items-center justify-center py-20 text-emerald-600 dark:text-emerald-400">
@@ -334,31 +338,39 @@ export default function SurahReader() {
                 id={`ayah-card-${ayah.id}`}
                 className={`p-6 md:p-8 rounded-3xl transition-all duration-500 border relative ${
                   isPlaying 
-                    ? 'bg-emerald-50/95 dark:bg-emerald-950/45 border-emerald-500 shadow-[0_10px_35px_rgba(16,185,129,0.25)] scale-[1.015] ring-2 ring-emerald-400' 
+                    ? 'bg-gradient-to-r from-emerald-50 via-teal-50/70 to-emerald-50 dark:from-emerald-950/70 dark:via-teal-950/50 dark:to-emerald-950/70 border-2 border-emerald-500 shadow-[0_15px_45px_rgba(16,185,129,0.35)] ring-4 ring-emerald-400/40 scale-[1.02]' 
                     : 'bg-white dark:bg-zinc-900 border-zinc-200/80 dark:border-zinc-800 hover:border-emerald-300 dark:hover:border-emerald-700 shadow-sm'
                 }`}
               >
-                {/* O'qilayotgan qatordagi yorqin nishon */}
+                {/* O'qilayotgan qatordagi yorqin nurlanuvchi indikator */}
                 {isPlaying && (
-                  <div className="absolute -top-3 left-6 bg-emerald-600 text-white text-[11px] font-extrabold px-3.5 py-1 rounded-full shadow-lg flex items-center gap-1.5 uppercase tracking-wider animate-pulse">
-                    <Headphones className="w-3.5 h-3.5" /> Hozir o'qilmoqda ({ayah.number}-oyat)
+                  <div className="absolute -top-4 left-6 bg-gradient-to-r from-emerald-600 to-teal-600 text-white text-xs font-black px-4 py-1.5 rounded-full shadow-xl flex items-center gap-2 border-2 border-emerald-200 dark:border-emerald-400 animate-pulse">
+                    <span className="flex items-end gap-1 h-3">
+                      <span className="w-1 bg-white animate-bounce rounded-full h-full"></span>
+                      <span className="w-1 bg-white animate-bounce rounded-full h-2"></span>
+                      <span className="w-1 bg-white animate-bounce rounded-full h-3"></span>
+                    </span>
+                    <span>TILOVAT QILINMOQDA ({ayah.number}-OYAT)</span>
                   </div>
                 )}
 
                 {/* Arabcha matn va Oyat raqami */}
-                <div className="flex flex-col md:flex-row justify-between items-start gap-6 mb-8 mt-1">
-                  <div className={`w-11 h-11 shrink-0 rounded-2xl flex items-center justify-center font-extrabold text-sm shadow-sm transition-colors ${
+                <div className="flex flex-col md:flex-row justify-between items-start gap-6 mb-8 mt-2">
+                  <div className={`w-12 h-12 shrink-0 rounded-2xl flex items-center justify-center font-black text-base shadow-md transition-all ${
                     isPlaying 
-                      ? 'bg-emerald-600 text-white shadow-emerald-300 dark:shadow-emerald-900' 
+                      ? 'bg-emerald-600 text-white ring-4 ring-emerald-300 dark:ring-emerald-800 scale-110 shadow-emerald-500/50' 
                       : 'bg-zinc-100 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-400 border border-zinc-200 dark:border-zinc-700'
                   }`}>
                     {ayah.number}
                   </div>
                   
+                  {/* ARABCHA MATN (O'qilayotganda yorqin zumrad-yashil rangda ajraladi) */}
                   <div 
                     onClick={() => isHifzMode && toggleRevealAyah(ayah.id)}
-                    className={`text-3xl md:text-5xl leading-[2.0] md:leading-[2.2] font-arabic text-right w-full transition-all select-none ${
-                      isPlaying ? 'text-emerald-950 dark:text-emerald-200 font-bold' : 'text-zinc-900 dark:text-zinc-100'
+                    className={`text-3xl md:text-5xl leading-[2.1] md:leading-[2.3] font-arabic text-right w-full transition-all select-none ${
+                      isPlaying 
+                        ? 'text-emerald-700 dark:text-emerald-300 font-black drop-shadow-sm' 
+                        : 'text-zinc-900 dark:text-zinc-100 font-semibold'
                     } ${blurArabic ? 'filter blur-md opacity-30 cursor-pointer hover:opacity-70' : ''}`} 
                     dir="rtl"
                   >
@@ -377,13 +389,15 @@ export default function SurahReader() {
                   </div>
                 )}
                 
-                {/* O'zbekcha Tarjima */}
+                {/* O'ZBEKCHA TARJIMA (O'qilayotganda chap tomoni yashil chiziq va yashil fon bilan nurlanadi) */}
                 <div className="mb-6">
                   <div 
                     onClick={() => isHifzMode && toggleRevealAyah(ayah.id)}
-                    className={`text-lg md:text-xl text-zinc-700 dark:text-zinc-300 leading-relaxed font-medium transition-all ${
-                      blurTranslation ? 'filter blur-md opacity-30 cursor-pointer hover:opacity-70 select-none' : ''
-                    }`}
+                    className={`text-lg md:text-xl leading-relaxed transition-all ${
+                      isPlaying 
+                        ? 'p-4 bg-emerald-100/70 dark:bg-emerald-950/60 rounded-2xl border-l-4 border-emerald-600 text-emerald-950 dark:text-emerald-100 font-bold shadow-sm'
+                        : 'text-zinc-700 dark:text-zinc-300 font-medium'
+                    } ${blurTranslation ? 'filter blur-md opacity-30 cursor-pointer hover:opacity-70 select-none' : ''}`}
                   >
                     {ayah.translation}
                   </div>
@@ -403,7 +417,7 @@ export default function SurahReader() {
                 <div className="flex flex-wrap gap-3 items-center justify-between border-t border-zinc-100 dark:border-zinc-800 pt-4 mt-2">
                   <div className="flex flex-wrap gap-2">
                     
-                    {/* TAFSIR TUGMASI (To'liq ishlaydigan ko'p manbali modal) */}
+                    {/* TAFSIR TUGMASI */}
                     <Dialog>
                       <DialogTrigger asChild>
                         <Button 
@@ -534,7 +548,7 @@ export default function SurahReader() {
                     size="sm" 
                     className={`gap-2 font-bold px-4 transition-all ${
                       isPlaying 
-                        ? 'bg-emerald-600 hover:bg-emerald-700 text-white shadow-md shadow-emerald-200 dark:shadow-emerald-950' 
+                        ? 'bg-emerald-600 hover:bg-emerald-700 text-white shadow-lg shadow-emerald-400/50 scale-105' 
                         : 'bg-zinc-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 hover:bg-zinc-200 dark:hover:bg-zinc-700'
                     }`}
                     onClick={() => togglePlay(ayah.id)}
@@ -550,21 +564,21 @@ export default function SurahReader() {
       </div>
 
       {/* Sticky Global Audio Player */}
-      <div className="fixed bottom-0 left-0 w-full bg-white/95 dark:bg-zinc-950/95 backdrop-blur-xl border-t border-zinc-200 dark:border-zinc-800 p-3 md:p-4 shadow-[0_-10px_40px_rgba(0,0,0,0.12)] z-50 transition-colors">
+      <div className="fixed bottom-0 left-0 w-full bg-white/95 dark:bg-zinc-950/95 backdrop-blur-xl border-t-2 border-emerald-500/40 p-3 md:p-4 shadow-[0_-15px_45px_rgba(0,0,0,0.18)] z-50 transition-colors">
          <div className="container max-w-4xl mx-auto flex flex-col md:flex-row items-center justify-between gap-3">
             
             {/* Chap tomon: Qori va Oyat ma'lumoti */}
             <div className="flex items-center gap-4 w-full md:w-auto justify-between md:justify-start">
                <div className="flex items-center gap-3">
-                 <div className={`w-11 h-11 rounded-full flex items-center justify-center relative shrink-0 transition-colors ${
-                   playingAyah ? 'bg-emerald-600 text-white' : 'bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-400'
+                 <div className={`w-12 h-12 rounded-full flex items-center justify-center relative shrink-0 transition-colors ${
+                   playingAyah ? 'bg-emerald-600 text-white shadow-lg shadow-emerald-500/50' : 'bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-400'
                  }`}>
-                   <Headphones className="w-5 h-5 relative z-10" />
-                   {playingAyah && <div className="absolute inset-0 bg-emerald-400 rounded-full animate-ping opacity-30"></div>}
+                   <Headphones className="w-6 h-6 relative z-10" />
+                   {playingAyah && <div className="absolute inset-0 bg-emerald-400 rounded-full animate-ping opacity-40"></div>}
                  </div>
                  <div className="flex flex-col">
                    <select 
-                     className="bg-white dark:bg-zinc-900 border border-emerald-300 dark:border-emerald-800 shadow-sm rounded-lg px-2.5 py-1.5 font-bold text-zinc-900 dark:text-zinc-100 text-xs sm:text-sm outline-none cursor-pointer hover:bg-emerald-50 dark:hover:bg-zinc-800 transition-colors w-full max-w-[210px] sm:max-w-xs"
+                     className="bg-white dark:bg-zinc-900 border-2 border-emerald-400 dark:border-emerald-700 shadow-sm rounded-xl px-3 py-1.5 font-bold text-zinc-900 dark:text-zinc-100 text-xs sm:text-sm outline-none cursor-pointer hover:bg-emerald-50 dark:hover:bg-zinc-800 transition-colors w-full max-w-[210px] sm:max-w-xs"
                      value={selectedQari}
                      onChange={(e) => {
                        setSelectedQari(e.target.value);
@@ -578,8 +592,9 @@ export default function SurahReader() {
                        <option key={q.id} value={q.id}>{q.name}</option>
                      ))}
                    </select>
-                   <p className="text-xs text-emerald-600 dark:text-emerald-400 font-semibold mt-0.5">
-                     {surahName} • {playingAyah ? `${ayahs.find(a => a.id === playingAyah)?.number || 1}-oyat` : 'Ijroga tayyor'}
+                   <p className="text-xs text-emerald-600 dark:text-emerald-400 font-extrabold mt-1 flex items-center gap-1.5">
+                     <span className="inline-block w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
+                     {surahName} • {currentActiveAyahObject ? `${currentActiveAyahObject.number}-oyat o'qilmoqda` : 'Ijroga tayyor'}
                      {repeatCount > 1 && ` (Qaytarish: ${currentRepeat}/${repeatCount})`}
                    </p>
                  </div>
@@ -589,7 +604,7 @@ export default function SurahReader() {
                <Button 
                  variant="default" 
                  size="icon" 
-                 className="md:hidden rounded-full w-11 h-11 bg-emerald-600 hover:bg-emerald-700 text-white shadow-md shrink-0"
+                 className="md:hidden rounded-full w-12 h-12 bg-emerald-600 hover:bg-emerald-700 text-white shadow-lg shadow-emerald-400/50 shrink-0"
                  onClick={() => {
                    if (playingAyah) togglePlay(playingAyah);
                    else togglePlay(ayahs[0]?.id || 1);
@@ -620,9 +635,9 @@ export default function SurahReader() {
                {/* Audio progress bar */}
                <div className="flex items-center gap-2">
                  <span className="text-[11px] font-bold text-zinc-400 w-10 text-right">{formatTime(audioCurrentTime)}</span>
-                 <div className="w-36 h-2 bg-zinc-200 dark:bg-zinc-800 rounded-full overflow-hidden relative">
+                 <div className="w-36 h-2.5 bg-zinc-200 dark:bg-zinc-800 rounded-full overflow-hidden relative">
                    <div 
-                     className="h-full bg-gradient-to-r from-emerald-500 to-teal-500 rounded-full transition-all duration-150"
+                     className="h-full bg-gradient-to-r from-emerald-500 to-teal-400 rounded-full transition-all duration-150 shadow-sm"
                      style={{ width: `${audioProgress}%` }}
                    ></div>
                  </div>
@@ -633,7 +648,7 @@ export default function SurahReader() {
                <Button 
                  variant="default" 
                  size="icon" 
-                 className="rounded-full w-12 h-12 bg-emerald-600 hover:bg-emerald-700 text-white shadow-lg shadow-emerald-200 dark:shadow-emerald-950 transition-transform active:scale-95"
+                 className="rounded-full w-12 h-12 bg-emerald-600 hover:bg-emerald-700 text-white shadow-xl shadow-emerald-400/50 transition-transform active:scale-95"
                  onClick={() => {
                    if (playingAyah) togglePlay(playingAyah);
                    else togglePlay(ayahs[0]?.id || 1);
