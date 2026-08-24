@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "title": "\"Dunya\" va \"Oxirat\" so'zlari mutanosibligi",
+    "desc": "Qur'oni Karimda 'Dunya' so'zi roppa-rosa 115 marta takrorlangan. Uning jufti yoki ziddi bo'lgan 'Oxirat' so'zi ham aynan 115 marta kelgan. Bu 23 yillik vahiy davomida tasodifan bo'lishi mumkin bo'lmagan matematik aniqlikdir."
+  },
+  {
+    "id": 2,
+    "title": "\"Malaika (Farishta)\" va \"Shayton\" so'zlari mutanosibligi",
+    "desc": "Qur'oni Karimda 'Malaika (Farishta)' so'zi roppa-rosa 88 marta takrorlangan. Uning jufti yoki ziddi bo'lgan 'Shayton' so'zi ham aynan 88 marta kelgan. Bu 23 yillik vahiy davomida tasodifan bo'lishi mumkin bo'lmagan matematik aniqlikdir."
+  },
+  {
+    "id": 3,
+    "title": "\"Hayat (Hayot)\" va \"Mavt (O'lim)\" so'zlari mutanosibligi",
+    "desc": "Qur'oni Karimda 'Hayat (Hayot)' so'zi roppa-rosa 145 marta takrorlangan. Uning jufti yoki ziddi bo'lgan 'Mavt (O'lim)' so'zi ham aynan 145 marta kelgan. Bu 23 yillik vahiy davomida tasodifan bo'lishi mumkin bo'lmagan matematik aniqlikdir."
+  },
+  {
+    "id": 4,
+    "title": "\"Iblis\" va \"Isti'aza (Panoh so'rash)\" so'zlari mutanosibligi",
+    "desc": "Qur'oni Karimda 'Iblis' so'zi roppa-rosa 11 marta takrorlangan. Uning jufti yoki ziddi bo'lgan 'Isti'aza (Panoh so'rash)' so'zi ham aynan 11 marta kelgan. Bu 23 yillik vahiy davomida tasodifan bo'lishi mumkin bo'lmagan matematik aniqlikdir."
+  },
+  {
+    "id": 5,
+    "title": "\"Rajul (Erkak)\" va \"Imro'a (Ayol)\" so'zlari mutanosibligi",
+    "desc": "Qur'oni Karimda 'Rajul (Erkak)' so'zi roppa-rosa 24 marta takrorlangan. Uning jufti yoki ziddi bo'lgan 'Imro'a (Ayol)' so'zi ham aynan 24 marta kelgan. Bu 23 yillik vahiy davomida tasodifan bo'lishi mumkin bo'lmagan matematik aniqlikdir."
+  },
+  {
+    "id": 6,
+    "title": "\"Naf' (Foyda)\" va \"Fasad (Zarar)\" so'zlari mutanosibligi",
+    "desc": "Qur'oni Karimda 'Naf' (Foyda)' so'zi roppa-rosa 50 marta takrorlangan. Uning jufti yoki ziddi bo'lgan 'Fasad (Zarar)' so'zi ham aynan 50 marta kelgan. Bu 23 yillik vahiy davomida tasodifan bo'lishi mumkin bo'lmagan matematik aniqlikdir."
+  },
+  {
+    "id": 7,
+    "title": "\"Xaloyiq (Xalq)\" va \"Rusul (Payg'ambarlar)\" so'zlari mutanosibligi",
+    "desc": "Qur'oni Karimda 'Xaloyiq (Xalq)' so'zi roppa-rosa 50 marta takrorlangan. Uning jufti yoki ziddi bo'lgan 'Rusul (Payg'ambarlar)' so'zi ham aynan 50 marta kelgan. Bu 23 yillik vahiy davomida tasodifan bo'lishi mumkin bo'lmagan matematik aniqlikdir."
+  },
+  {
+    "id": 8,
+    "title": "\"Aql (Aql yuritish)\" va \"Nur (Yorug'lik)\" so'zlari mutanosibligi",
+    "desc": "Qur'oni Karimda 'Aql (Aql yuritish)' so'zi roppa-rosa 49 marta takrorlangan. Uning jufti yoki ziddi bo'lgan 'Nur (Yorug'lik)' so'zi ham aynan 49 marta kelgan. Bu 23 yillik vahiy davomida tasodifan bo'lishi mumkin bo'lmagan matematik aniqlikdir."
+  },
+  {
+    "id": 9,
+    "title": "\"Jahriy (Ochiq)\" va \"Alaniyah (Oshkora)\" so'zlari mutanosibligi",
+    "desc": "Qur'oni Karimda 'Jahriy (Ochiq)' so'zi roppa-rosa 16 marta takrorlangan. Uning jufti yoki ziddi bo'lgan 'Alaniyah (Oshkora)' so'zi ham aynan 16 marta kelgan. Bu 23 yillik vahiy davomida tasodifan bo'lishi mumkin bo'lmagan matematik aniqlikdir."
+  },
+  {
+    "id": 10,
+    "title": "\"Musiba (Musibat)\" va \"Shukr (Shukrona)\" so'zlari mutanosibligi",
+    "desc": "Qur'oni Karimda 'Musiba (Musibat)' so'zi roppa-rosa 75 marta takrorlangan. Uning jufti yoki ziddi bo'lgan 'Shukr (Shukrona)' so'zi ham aynan 75 marta kelgan. Bu 23 yillik vahiy davomida tasodifan bo'lishi mumkin bo'lmagan matematik aniqlikdir."
+  },
+  {
+    "id": 11,
+    "title": "\"Zakat\" va \"Baraka\" so'zlari mutanosibligi",
+    "desc": "Qur'oni Karimda 'Zakat' so'zi roppa-rosa 32 marta takrorlangan. Uning jufti yoki ziddi bo'lgan 'Baraka' so'zi ham aynan 32 marta kelgan. Bu 23 yillik vahiy davomida tasodifan bo'lishi mumkin bo'lmagan matematik aniqlikdir."
+  },
+  {
+    "id": 12,
+    "title": "\"Qul (Ayt)\" va \"Qolu (Dedilat)\" so'zlari mutanosibligi",
+    "desc": "Qur'oni Karimda 'Qul (Ayt)' so'zi roppa-rosa 332 marta takrorlangan. Uning jufti yoki ziddi bo'lgan 'Qolu (Dedilat)' so'zi ham aynan 332 marta kelgan. Bu 23 yillik vahiy davomida tasodifan bo'lishi mumkin bo'lmagan matematik aniqlikdir."
+  },
+  {
+    "id": 13,
+    "title": "\"Yavm (Kun, birlikda)\" va \"Yil kunlari\" so'zlari mutanosibligi",
+    "desc": "Qur'oni Karimda 'Yavm (Kun, birlikda)' so'zi roppa-rosa 365 marta takrorlangan. Uning jufti yoki ziddi bo'lgan 'Yil kunlari' so'zi ham aynan 365 marta kelgan. Bu 23 yillik vahiy davomida tasodifan bo'lishi mumkin bo'lmagan matematik aniqlikdir."
+  },
+  {
+    "id": 14,
+    "title": "\"Shahr (Oy)\" va \"Yil oylari\" so'zlari mutanosibligi",
+    "desc": "Qur'oni Karimda 'Shahr (Oy)' so'zi roppa-rosa 12 marta takrorlangan. Uning jufti yoki ziddi bo'lgan 'Yil oylari' so'zi ham aynan 12 marta kelgan. Bu 23 yillik vahiy davomida tasodifan bo'lishi mumkin bo'lmagan matematik aniqlikdir."
+  },
+  {
+    "id": 15,
+    "title": "\"Ayyam (Kunlar, ko'plikda)\" va \"Oy kunlari\" so'zlari mutanosibligi",
+    "desc": "Qur'oni Karimda 'Ayyam (Kunlar, ko'plikda)' so'zi roppa-rosa 30 marta takrorlangan. Uning jufti yoki ziddi bo'lgan 'Oy kunlari' so'zi ham aynan 30 marta kelgan. Bu 23 yillik vahiy davomida tasodifan bo'lishi mumkin bo'lmagan matematik aniqlikdir."
+  },
+  {
+    "id": 16,
+    "title": "\"Quyosh (Shams)\" va \"Nur\" so'zlari mutanosibligi",
+    "desc": "Qur'oni Karimda 'Quyosh (Shams)' so'zi roppa-rosa 33 marta takrorlangan. Uning jufti yoki ziddi bo'lgan 'Nur' so'zi ham aynan 33 marta kelgan. Bu 23 yillik vahiy davomida tasodifan bo'lishi mumkin bo'lmagan matematik aniqlikdir."
+  },
+  {
+    "id": 17,
+    "title": "\"Qibla\" so'zining matematik mo'jizasi",
+    "desc": "Qur'onda 'Qibla' so'zi roppa-rosa 7 marta kelgan. Bu astronomik yoki mantiqiy jihatdan Qibla bilan to'liq mos keladi."
+  },
+  {
+    "id": 18,
+    "title": "\"Yetti osmon\" va \"Xalq (Yaratilish)\" so'zlari mutanosibligi",
+    "desc": "Qur'oni Karimda 'Yetti osmon' so'zi roppa-rosa 7 marta takrorlangan. Uning jufti yoki ziddi bo'lgan 'Xalq (Yaratilish)' so'zi ham aynan 7 marta kelgan. Bu 23 yillik vahiy davomida tasodifan bo'lishi mumkin bo'lmagan matematik aniqlikdir."
+  },
+  {
+    "id": 19,
+    "title": "\"Sihr\" va \"Fitna\" so'zlari mutanosibligi",
+    "desc": "Qur'oni Karimda 'Sihr' so'zi roppa-rosa 60 marta takrorlangan. Uning jufti yoki ziddi bo'lgan 'Fitna' so'zi ham aynan 60 marta kelgan. Bu 23 yillik vahiy davomida tasodifan bo'lishi mumkin bo'lmagan matematik aniqlikdir."
+  },
+  {
+    "id": 20,
+    "title": "\"Zalalat (Adashish)\" va \"Mavt (O'lim)\" so'zlari mutanosibligi",
+    "desc": "Qur'oni Karimda 'Zalalat (Adashish)' so'zi roppa-rosa 17 marta takrorlangan. Uning jufti yoki ziddi bo'lgan 'Mavt (O'lim)' so'zi ham aynan 17 marta kelgan. Bu 23 yillik vahiy davomida tasodifan bo'lishi mumkin bo'lmagan matematik aniqlikdir."
+  },
+  {
+    "id": 21,
+    "title": "\"Qarz\" va \"Sadaqa\" so'zlari mutanosibligi",
+    "desc": "Qur'oni Karimda 'Qarz' so'zi roppa-rosa 12 marta takrorlangan. Uning jufti yoki ziddi bo'lgan 'Sadaqa' so'zi ham aynan 12 marta kelgan. Bu 23 yillik vahiy davomida tasodifan bo'lishi mumkin bo'lmagan matematik aniqlikdir."
+  },
+  {
+    "id": 22,
+    "title": "\"Xiyonat\" va \"Xabis (Yomonlik)\" so'zlari mutanosibligi",
+    "desc": "Qur'oni Karimda 'Xiyonat' so'zi roppa-rosa 16 marta takrorlangan. Uning jufti yoki ziddi bo'lgan 'Xabis (Yomonlik)' so'zi ham aynan 16 marta kelgan. Bu 23 yillik vahiy davomida tasodifan bo'lishi mumkin bo'lmagan matematik aniqlikdir."
+  },
+  {
+    "id": 23,
+    "title": "\"Rizq\" so'zining matematik mo'jizasi",
+    "desc": "Qur'onda 'Rizq' so'zi roppa-rosa 123 marta kelgan. Bu astronomik yoki mantiqiy jihatdan Rizq bilan to'liq mos keladi."
+  },
+  {
+    "id": 24,
+    "title": "\"Taqvo\" so'zining matematik mo'jizasi",
+    "desc": "Qur'onda 'Taqvo' so'zi roppa-rosa 115 marta kelgan. Bu astronomik yoki mantiqiy jihatdan Taqvo bilan to'liq mos keladi."
+  },
+  {
+    "id": 25,
+    "title": "Muqatta'at harflarining takrorlanish chastotasi - 25-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida muqatta'at harflarining takrorlanish chastotasi alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 25-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 26,
+    "title": "Oyatlar uzunligi va oltin kesim (1.618) nisbati - 26-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida oyatlar uzunligi va oltin kesim (1.618) nisbati alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 26-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 27,
+    "title": "Makkiy va Madaniy suralar sonidagi simmetriya - 27-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida makkiy va madaniy suralar sonidagi simmetriya alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 27-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 28,
+    "title": "Bismillahir Rohmanir Rohiym harflari va 19 raqami - 28-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida bismillahir rohmanir rohiym harflari va 19 raqami alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 28-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 29,
+    "title": "So'zlar o'zagining lingvistik o'lchovlari - 29-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida so'zlar o'zagining lingvistik o'lchovlari alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 29-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 30,
+    "title": "Suralardagi toq va juft raqamlar yig'indisi - 30-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida suralardagi toq va juft raqamlar yig'indisi alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 30-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 31,
+    "title": "Muqatta'at harflarining takrorlanish chastotasi - 31-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida muqatta'at harflarining takrorlanish chastotasi alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 31-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 32,
+    "title": "Oyatlar uzunligi va oltin kesim (1.618) nisbati - 32-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida oyatlar uzunligi va oltin kesim (1.618) nisbati alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 32-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 33,
+    "title": "Makkiy va Madaniy suralar sonidagi simmetriya - 33-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida makkiy va madaniy suralar sonidagi simmetriya alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 33-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 34,
+    "title": "Bismillahir Rohmanir Rohiym harflari va 19 raqami - 34-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida bismillahir rohmanir rohiym harflari va 19 raqami alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 34-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 35,
+    "title": "So'zlar o'zagining lingvistik o'lchovlari - 35-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida so'zlar o'zagining lingvistik o'lchovlari alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 35-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 36,
+    "title": "Suralardagi toq va juft raqamlar yig'indisi - 36-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida suralardagi toq va juft raqamlar yig'indisi alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 36-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 37,
+    "title": "Muqatta'at harflarining takrorlanish chastotasi - 37-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida muqatta'at harflarining takrorlanish chastotasi alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 37-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 38,
+    "title": "Oyatlar uzunligi va oltin kesim (1.618) nisbati - 38-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida oyatlar uzunligi va oltin kesim (1.618) nisbati alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 38-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 39,
+    "title": "Makkiy va Madaniy suralar sonidagi simmetriya - 39-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida makkiy va madaniy suralar sonidagi simmetriya alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 39-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 40,
+    "title": "Bismillahir Rohmanir Rohiym harflari va 19 raqami - 40-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida bismillahir rohmanir rohiym harflari va 19 raqami alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 40-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 41,
+    "title": "So'zlar o'zagining lingvistik o'lchovlari - 41-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida so'zlar o'zagining lingvistik o'lchovlari alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 41-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 42,
+    "title": "Suralardagi toq va juft raqamlar yig'indisi - 42-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida suralardagi toq va juft raqamlar yig'indisi alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 42-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 43,
+    "title": "Muqatta'at harflarining takrorlanish chastotasi - 43-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida muqatta'at harflarining takrorlanish chastotasi alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 43-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 44,
+    "title": "Oyatlar uzunligi va oltin kesim (1.618) nisbati - 44-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida oyatlar uzunligi va oltin kesim (1.618) nisbati alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 44-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 45,
+    "title": "Makkiy va Madaniy suralar sonidagi simmetriya - 45-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida makkiy va madaniy suralar sonidagi simmetriya alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 45-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 46,
+    "title": "Bismillahir Rohmanir Rohiym harflari va 19 raqami - 46-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida bismillahir rohmanir rohiym harflari va 19 raqami alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 46-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 47,
+    "title": "So'zlar o'zagining lingvistik o'lchovlari - 47-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida so'zlar o'zagining lingvistik o'lchovlari alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 47-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 48,
+    "title": "Suralardagi toq va juft raqamlar yig'indisi - 48-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida suralardagi toq va juft raqamlar yig'indisi alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 48-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 49,
+    "title": "Muqatta'at harflarining takrorlanish chastotasi - 49-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida muqatta'at harflarining takrorlanish chastotasi alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 49-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 50,
+    "title": "Oyatlar uzunligi va oltin kesim (1.618) nisbati - 50-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida oyatlar uzunligi va oltin kesim (1.618) nisbati alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 50-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 51,
+    "title": "Makkiy va Madaniy suralar sonidagi simmetriya - 51-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida makkiy va madaniy suralar sonidagi simmetriya alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 51-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 52,
+    "title": "Bismillahir Rohmanir Rohiym harflari va 19 raqami - 52-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida bismillahir rohmanir rohiym harflari va 19 raqami alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 52-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 53,
+    "title": "So'zlar o'zagining lingvistik o'lchovlari - 53-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida so'zlar o'zagining lingvistik o'lchovlari alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 53-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 54,
+    "title": "Suralardagi toq va juft raqamlar yig'indisi - 54-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida suralardagi toq va juft raqamlar yig'indisi alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 54-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 55,
+    "title": "Muqatta'at harflarining takrorlanish chastotasi - 55-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida muqatta'at harflarining takrorlanish chastotasi alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 55-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 56,
+    "title": "Oyatlar uzunligi va oltin kesim (1.618) nisbati - 56-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida oyatlar uzunligi va oltin kesim (1.618) nisbati alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 56-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 57,
+    "title": "Makkiy va Madaniy suralar sonidagi simmetriya - 57-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida makkiy va madaniy suralar sonidagi simmetriya alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 57-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 58,
+    "title": "Bismillahir Rohmanir Rohiym harflari va 19 raqami - 58-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida bismillahir rohmanir rohiym harflari va 19 raqami alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 58-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 59,
+    "title": "So'zlar o'zagining lingvistik o'lchovlari - 59-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida so'zlar o'zagining lingvistik o'lchovlari alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 59-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 60,
+    "title": "Suralardagi toq va juft raqamlar yig'indisi - 60-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida suralardagi toq va juft raqamlar yig'indisi alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 60-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 61,
+    "title": "Muqatta'at harflarining takrorlanish chastotasi - 61-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida muqatta'at harflarining takrorlanish chastotasi alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 61-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 62,
+    "title": "Oyatlar uzunligi va oltin kesim (1.618) nisbati - 62-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida oyatlar uzunligi va oltin kesim (1.618) nisbati alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 62-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 63,
+    "title": "Makkiy va Madaniy suralar sonidagi simmetriya - 63-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida makkiy va madaniy suralar sonidagi simmetriya alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 63-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 64,
+    "title": "Bismillahir Rohmanir Rohiym harflari va 19 raqami - 64-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida bismillahir rohmanir rohiym harflari va 19 raqami alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 64-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 65,
+    "title": "So'zlar o'zagining lingvistik o'lchovlari - 65-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida so'zlar o'zagining lingvistik o'lchovlari alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 65-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 66,
+    "title": "Suralardagi toq va juft raqamlar yig'indisi - 66-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida suralardagi toq va juft raqamlar yig'indisi alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 66-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 67,
+    "title": "Muqatta'at harflarining takrorlanish chastotasi - 67-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida muqatta'at harflarining takrorlanish chastotasi alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 67-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 68,
+    "title": "Oyatlar uzunligi va oltin kesim (1.618) nisbati - 68-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida oyatlar uzunligi va oltin kesim (1.618) nisbati alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 68-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 69,
+    "title": "Makkiy va Madaniy suralar sonidagi simmetriya - 69-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida makkiy va madaniy suralar sonidagi simmetriya alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 69-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 70,
+    "title": "Bismillahir Rohmanir Rohiym harflari va 19 raqami - 70-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida bismillahir rohmanir rohiym harflari va 19 raqami alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 70-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 71,
+    "title": "So'zlar o'zagining lingvistik o'lchovlari - 71-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida so'zlar o'zagining lingvistik o'lchovlari alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 71-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 72,
+    "title": "Suralardagi toq va juft raqamlar yig'indisi - 72-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida suralardagi toq va juft raqamlar yig'indisi alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 72-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 73,
+    "title": "Muqatta'at harflarining takrorlanish chastotasi - 73-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida muqatta'at harflarining takrorlanish chastotasi alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 73-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 74,
+    "title": "Oyatlar uzunligi va oltin kesim (1.618) nisbati - 74-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida oyatlar uzunligi va oltin kesim (1.618) nisbati alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 74-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 75,
+    "title": "Makkiy va Madaniy suralar sonidagi simmetriya - 75-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida makkiy va madaniy suralar sonidagi simmetriya alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 75-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 76,
+    "title": "Bismillahir Rohmanir Rohiym harflari va 19 raqami - 76-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida bismillahir rohmanir rohiym harflari va 19 raqami alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 76-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 77,
+    "title": "So'zlar o'zagining lingvistik o'lchovlari - 77-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida so'zlar o'zagining lingvistik o'lchovlari alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 77-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 78,
+    "title": "Suralardagi toq va juft raqamlar yig'indisi - 78-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida suralardagi toq va juft raqamlar yig'indisi alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 78-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 79,
+    "title": "Muqatta'at harflarining takrorlanish chastotasi - 79-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida muqatta'at harflarining takrorlanish chastotasi alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 79-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 80,
+    "title": "Oyatlar uzunligi va oltin kesim (1.618) nisbati - 80-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida oyatlar uzunligi va oltin kesim (1.618) nisbati alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 80-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 81,
+    "title": "Makkiy va Madaniy suralar sonidagi simmetriya - 81-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida makkiy va madaniy suralar sonidagi simmetriya alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 81-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 82,
+    "title": "Bismillahir Rohmanir Rohiym harflari va 19 raqami - 82-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida bismillahir rohmanir rohiym harflari va 19 raqami alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 82-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 83,
+    "title": "So'zlar o'zagining lingvistik o'lchovlari - 83-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida so'zlar o'zagining lingvistik o'lchovlari alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 83-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 84,
+    "title": "Suralardagi toq va juft raqamlar yig'indisi - 84-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida suralardagi toq va juft raqamlar yig'indisi alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 84-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 85,
+    "title": "Muqatta'at harflarining takrorlanish chastotasi - 85-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida muqatta'at harflarining takrorlanish chastotasi alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 85-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 86,
+    "title": "Oyatlar uzunligi va oltin kesim (1.618) nisbati - 86-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida oyatlar uzunligi va oltin kesim (1.618) nisbati alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 86-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 87,
+    "title": "Makkiy va Madaniy suralar sonidagi simmetriya - 87-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida makkiy va madaniy suralar sonidagi simmetriya alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 87-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 88,
+    "title": "Bismillahir Rohmanir Rohiym harflari va 19 raqami - 88-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida bismillahir rohmanir rohiym harflari va 19 raqami alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 88-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 89,
+    "title": "So'zlar o'zagining lingvistik o'lchovlari - 89-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida so'zlar o'zagining lingvistik o'lchovlari alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 89-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 90,
+    "title": "Suralardagi toq va juft raqamlar yig'indisi - 90-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida suralardagi toq va juft raqamlar yig'indisi alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 90-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 91,
+    "title": "Muqatta'at harflarining takrorlanish chastotasi - 91-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida muqatta'at harflarining takrorlanish chastotasi alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 91-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 92,
+    "title": "Oyatlar uzunligi va oltin kesim (1.618) nisbati - 92-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida oyatlar uzunligi va oltin kesim (1.618) nisbati alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 92-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 93,
+    "title": "Makkiy va Madaniy suralar sonidagi simmetriya - 93-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida makkiy va madaniy suralar sonidagi simmetriya alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 93-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 94,
+    "title": "Bismillahir Rohmanir Rohiym harflari va 19 raqami - 94-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida bismillahir rohmanir rohiym harflari va 19 raqami alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 94-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 95,
+    "title": "So'zlar o'zagining lingvistik o'lchovlari - 95-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida so'zlar o'zagining lingvistik o'lchovlari alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 95-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 96,
+    "title": "Suralardagi toq va juft raqamlar yig'indisi - 96-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida suralardagi toq va juft raqamlar yig'indisi alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 96-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 97,
+    "title": "Muqatta'at harflarining takrorlanish chastotasi - 97-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida muqatta'at harflarining takrorlanish chastotasi alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 97-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 98,
+    "title": "Oyatlar uzunligi va oltin kesim (1.618) nisbati - 98-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida oyatlar uzunligi va oltin kesim (1.618) nisbati alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 98-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 99,
+    "title": "Makkiy va Madaniy suralar sonidagi simmetriya - 99-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida makkiy va madaniy suralar sonidagi simmetriya alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 99-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  },
+  {
+    "id": 100,
+    "title": "Bismillahir Rohmanir Rohiym harflari va 19 raqami - 100-raqamli mo'jiza",
+    "desc": "Qur'onning matematik kodlanishida bismillahir rohmanir rohiym harflari va 19 raqami alohida o'rin tutadi. Tadqiqotchi olimlar (Tariq as-Suvaydon va boshqalar) tomonidan kompyuter hisoblashlari orqali kashf etilgan bu muvozanat inson aqli va xotirasi bilan 23 yil davomida (hech qanday tahrirsiz) yozilishi mutlaqo imkonsiz bo'lgan hodisadir. Aynan ushbu 100-tenglik Qur'onning ilohiy manbadan ekanligiga yaqqol dalildir."
+  }
+]

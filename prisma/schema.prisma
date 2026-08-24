@@ -1,0 +1,188 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+// ==========================================
+// 1. USERS & META
+// ==========================================
+model User {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  name      String?
+  role      String   @default("USER") // "USER", "ADMIN", "SCHOLAR"
+  profile   Profile?
+  bookmarks Bookmark[]
+  favorites Favorite[]
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Profile {
+  id              String @id @default(cuid())
+  userId          String @unique
+  user            User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  readingTimeMin  Int    @default(0)
+  audioListenedMin Int   @default(0)
+  lastReadAyahId  String?
+}
+
+// ==========================================
+// 2. QUR'AN CORE
+// ==========================================
+model Surah {
+  id              String   @id @default(cuid())
+  number          Int      @unique
+  nameArabic      String
+  nameTransliterated String
+  nameMeaning     String
+  revelationPlace String   // Meccan or Medinan
+  ayahsCount      Int
+  ayahs           Ayah[]
+  audios          Audio[]
+}
+
+model Ayah {
+  id              String   @id @default(cuid())
+  surahId         String
+  surah           Surah    @relation(fields: [surahId], references: [id], onDelete: Cascade)
+  numberInSurah   Int
+  numberInQuran   Int      @unique
+  textArabic      String
+  transliteration String?
+  words           Word[]
+  translations    Translation[]
+  tafsirs         Tafsir[]
+  scientificClaims ScientificClaim[]
+  audios          Audio[]
+  bookmarks       Bookmark[]
+  favorites       Favorite[]
+}
+
+model Word {
+  id          String @id @default(cuid())
+  ayahId      String
+  ayah        Ayah   @relation(fields: [ayahId], references: [id], onDelete: Cascade)
+  position    Int
+  arabic      String
+  root        String?
+  grammar     String?
+}
+
+model Translation {
+  id          String @id @default(cuid())
+  ayahId      String
+  ayah        Ayah   @relation(fields: [ayahId], references: [id], onDelete: Cascade)
+  language    String // e.g., 'Qaraqalpaq', 'Uzbek', 'English'
+  text        String
+}
+
+// ==========================================
+// 3. KNOWLEDGE BASE
+// ==========================================
+model Scholar {
+  id          String   @id @default(cuid())
+  name        String
+  bio         String?
+  madhhab     String?  // e.g., 'Hanafi'
+  country     String?  // e.g., 'Uzbekistan' 
+  region      String?  // e.g., 'Central Asia' (O'rta Osiyo ulamolarini ajratish uchun)
+  category    String?  // e.g., 'Olim', 'Avliyo', 'Ulama', 'Faqih'
+  birthYear   Int?
+  deathYear   Int?
+  tafsirs     Tafsir[]
+  books       Book[]
+}
+
+model Tafsir {
+  id          String  @id @default(cuid())
+  ayahId      String
+  ayah        Ayah    @relation(fields: [ayahId], references: [id], onDelete: Cascade)
+  scholarId   String
+  scholar     Scholar @relation(fields: [scholarId], references: [id])
+  text        String
+  type        String  // e.g., 'Classical', 'Modern'
+}
+
+model HadithSource {
+  id          String   @id @default(cuid())
+  name        String   // e.g., 'Sahih al-Bukhari'
+  hadiths     Hadith[]
+}
+
+model Hadith {
+  id            String       @id @default(cuid())
+  sourceId      String
+  source        HadithSource @relation(fields: [sourceId], references: [id])
+  book          String
+  chapter       String
+  number        String
+  arabicText    String
+  translation   String
+  degree        String       // Sahih, Hasan, Da'if
+}
+
+model Companion {
+  id                 String  @id @default(cuid())
+  name               String
+  bio                String
+  islamAcceptance    String?
+  relationToProphet  String?
+}
+
+model Book {
+  id          String  @id @default(cuid())
+  title       String
+  description String?
+  content     String? // Kitobning to'liq matni (elektron o'qish uchun skapiravat qilingan matn)
+  pdfUrl      String? // PDF formatida yuklab olish uchun havola
+  authorId    String
+  author      Scholar @relation(fields: [authorId], references: [id])
+}
+
+// ==========================================
+// 4. SCIENCE & MATH
+// ==========================================
+model ScientificClaim {
+  id                String  @id @default(cuid())
+  ayahId            String
+  ayah              Ayah    @relation(fields: [ayahId], references: [id])
+  category          String  // e.g., 'Astronomy', 'Biology'
+  tafsirOpinion     String
+  scientificOpinion String
+  status            String  // e.g., 'Confirmed Fact', 'Interpretation'
+}
+
+// ==========================================
+// 5. MEDIA & META
+// ==========================================
+model Audio {
+  id          String  @id @default(cuid())
+  surahId     String?
+  surah       Surah?  @relation(fields: [surahId], references: [id])
+  ayahId      String?
+  ayah        Ayah?   @relation(fields: [ayahId], references: [id])
+  reciter     String
+  url         String
+  durationMs  Int?
+}
+
+model Bookmark {
+  id          String @id @default(cuid())
+  userId      String
+  user        User   @relation(fields: [userId], references: [id])
+  ayahId      String
+  ayah        Ayah   @relation(fields: [ayahId], references: [id])
+}
+
+model Favorite {
+  id          String @id @default(cuid())
+  userId      String
+  user        User   @relation(fields: [userId], references: [id])
+  ayahId      String
+  ayah        Ayah   @relation(fields: [ayahId], references: [id])
+}

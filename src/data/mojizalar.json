@@ -1,0 +1,194 @@
+[
+  {
+    "id": 1,
+    "category": "science",
+    "title": "Koinotning doimiy kengayib borishi",
+    "surah": "Zoriyot surasi, 47-oyat",
+    "arabic": "وَالسَّمَاءَ بَنَيْنَاهَا بِأَيْدٍ وَإِنَّا لَمُوسِعُونَ",
+    "desc": "Zoriyot surasi 47-oyatida: 'Biz osmonni O'z qudratimiz bilan bino qildik va albatta, Biz uni kengaytiruvchidirmiz' deyiladi. 1929-yilda Edvin Xabbl kashf qilgan 'Koinotning kengayishi qonuni' bundan 14 asr muqaddam Qur'onda aniq ta'kidlangan."
+  },
+  {
+    "id": 2,
+    "category": "science",
+    "title": "Katta Portlash (Big Bang) va yagona borliq",
+    "surah": "Anbiyo surasi, 30-oyat",
+    "arabic": "أَوَلَمْ يَرَ الَّذِينَ كَفَرُوا أَنَّ السَّمَاوَاتِ وَالْأَرْضَ كَانَتَا رَتْقًا فَفَتَقْنَاهُمَا",
+    "desc": "Anbiyo surasi 30-oyatda osmonlar va yer dastlab bir-biriga yopishgan (yagona massa) bo'lgani, so'ngra Alloh ularni ajratgani (katta portlash) bayon qilinadi. Zamonaviy kosmologiyaning Big Bang nazariyasi ushbu oyatni to'liq tasdiqlaydi."
+  },
+  {
+    "id": 3,
+    "category": "science",
+    "title": "Temirning koinotdan tushirilishi",
+    "surah": "Hadid surasi, 25-oyat",
+    "arabic": "وَأَنْزَلْنَا الْحَدِيدَ فِيهِ بَأْسٌ شَدِيدٌ وَمَنَافِعُ لِلنَّاسِ",
+    "desc": "Hadid surasida 'Biz temirni tushirdik (anzalna)' deyiladi. Zamonaviy astrofizika shuni isbotladiki, Yer yadrosidagi temir Yerda shakllanmagan, balki milliardlab yillar oldin o'ta yangi yulduzlar (Supernova) portlashi natijasida fazodan Yerga yog'ilgan."
+  },
+  {
+    "id": 4,
+    "category": "science",
+    "title": "Ikki dengiz orasidagi to'siq (Gidrologiya)",
+    "surah": "Ar-Rahmon surasi, 19-20-oyatlar",
+    "arabic": "مَرَجَ الْبَحْرَيْنِ يَلْتَقِيَانِ بَيْنَهُمَا بَرْزَخٌ لَا يَبْغِيَانِ",
+    "desc": "Gibraltar bo'g'ozida O'rta yer dengizi va Atlantika okeani suvlari bir-biriga qo'shilsa-da, harorat, zichlik va tuzlilik farqi sababli ko'rinmas gidrologik to'siq (barzax) mavjud. Ular bir-birining xususiyatini buzmasdan chegaralanib turadi."
+  },
+  {
+    "id": 5,
+    "category": "science",
+    "title": "Tog'larning qoziq vazifasini bajarishi (Izostaziya)",
+    "surah": "An-Naba surasi, 6-7-oyatlar",
+    "arabic": "أَلَمْ نَجْعَلِ الْأَرْضَ مِهَادًا وَالْجِبَالَ أَوْتَادًا",
+    "desc": "Geologiyada tog'larning yer ustida ko'ringan qismidan 10-15 baravar chuqur ildizi (litosfera qatlamida) yer ostida joylashganligi aniqlangan. Ular xuddi chodir qoziqlari kabi Yer qobig'ining silkinishini ushlab turadi."
+  },
+  {
+    "id": 6,
+    "category": "science",
+    "title": "Embrionning ona qornidagi rivojlanish bosqichlari",
+    "surah": "Al-Mu'minun surasi, 12-14-oyatlar",
+    "arabic": "ثُمَّ خَلَقْنَا النُّطْفَةَ عَلَقَةً فَخَلَقْنَا الْعَلَقَةَ مُضْغَةً",
+    "desc": "Qur'onda homilaning 'Nutfa' (urug'langan tuxumhujayra), so'ng 'Alaqa' (zuluksimon osilib turuvchi laxta), so'ng 'Mudg'a' (chaynangan go'shtsimon parcha), so'ng suyak va go'sht qoplanishi bosqichlari keltirilgan. Professor Keyt Mur (Keith Moore) bu bosqichlar mikroskop kashf etilishidan 14 asr oldin mukammal berilganini tasdiqlagan."
+  },
+  {
+    "id": 7,
+    "category": "science",
+    "title": "Inson barmoq izlarining takrorlanmasligi (Daktiloskopiya)",
+    "surah": "Al-Qiyama surasi, 3-4-oyatlar",
+    "arabic": "أَيَحْسَبُ الْإِنْسَانُ أَلَّنْ نَجْمَعَ عِظَامَهُ بَلَى قَادِرِينَ عَلَى أَنْ نُسَوِّيَ بَنَانَهُ",
+    "desc": "Alloh taolo Qiyomatda insonni qayta tiriltirishda uning 'barmoq uchlarini ham asliga keltirishga qodir ekanini' aytadi. 19-asr oxiriga kelibgina har bir insonning barmoq izi (papillyar chiziqlari) mutlaqo betakror ekanligi fanda isbotlandi."
+  },
+  {
+    "id": 8,
+    "category": "science",
+    "title": "Quyosh va Oyning o'z orbitasida suzishi",
+    "surah": "Al-Anbiya surasi, 33-oyat",
+    "arabic": "وَهُوَ الَّذِي خَلَقَ اللَّيْلَ وَالنَّهَارَ وَالشَّمْسَ وَالْقَمَرَ كُلٌّ فِي فَلَكٍ يَسْبَحُونَ",
+    "desc": "Qadimda Quyoshni qotib turadi deb hisoblashgan. Lekin Qur'onda 'Har biri o'z orbitasida suzadi' (yasbahun) deb ta'kidlangan. Bugungi kunda Quyosh butun Quyosh tizimi bilan birga Somon yo'li galaktikasi markazi atrofida 220 km/s tezlikda harakatlanishi ma'lum."
+  },
+  {
+    "id": 9,
+    "category": "science",
+    "title": "Ozon qatlami va himoyalangan osmon",
+    "surah": "Al-Anbiya surasi, 32-oyat",
+    "arabic": "وَجَعَلْنَا السَّمَاءَ سَقْفًا مَحْفُوظًا",
+    "desc": "Atmosfera va Yerning magnit maydoni (Van Allen belbog'i) Yer yuzini kosmik radiatsiya, quyosh shamollari va tushuvchi meteoritlardan xavfsiz tom kabi saqlaydi. Qur'onda osmon 'himoyalangan shift' deb ta'riflangan."
+  },
+  {
+    "id": 10,
+    "category": "science",
+    "title": "Teri va og'riq retseptorlari",
+    "surah": "An-Niso surasi, 56-oyat",
+    "arabic": "كُلَّمَا نَضِجَتْ جُلُودُهُمْ بَدَّلْنَاهُمْ جُلُودًا غَيْرَهَا لِيَذُوقُوا الْعَذَابَ",
+    "desc": "Tibbiyot shuni isbotladiki, og'riqni sezuvchi asab tolalari (nositseptorlar) asosan terining yuqori qatlamida joylashgan. Terisi to'liq kuygan odam og'riqni sezmay qoladi. Shu sababli oyatda terilari almashib turishi aytilgan."
+  },
+  {
+    "id": 11,
+    "category": "science",
+    "title": "Shamollarning bulutlarni urchitishi",
+    "surah": "Al-Hijr surasi, 22-oyat",
+    "arabic": "وَأَرْسَلْنَا الرِّيَاحَ لَوَاقِحَ فَأَنْزَلْنَا مِنَ السَّمَاءِ مَاءً",
+    "desc": "Qur'onda shamollar 'urchituvchi / changlatuvchi' (lavoqih) deb keltirilgan. Shamol nafaqat o'simliklarni changlatadi, balki bulutlar ichidagi mayda suv tomchilarini birlashtirib, yomg'ir yog'ishiga sabab bo'luvchi kondensatsiya yadrolarini hosil qiladi."
+  },
+  {
+    "id": 12,
+    "category": "science",
+    "title": "Dengiz tubidagi qorong'ulik va ichki to'lqinlar",
+    "surah": "An-Nur surasi, 40-oyat",
+    "arabic": "أَوْ كَظُلُمَاتٍ فِي بَحْرٍ لُجِّيٍّ يَغْشَاهُ مَوْجٌ مِنْ فَوْقِهِ مَوْجٌ",
+    "desc": "200 metrdan chuqur okean tubida mutlaq qorong'ulik hukm suradi. Shuningdek, okeanografiya okean tubida 'ichki to'lqinlar' (internal waves) borligini aniqladi. Oyatda 'to'lqin ustida to'lqin, uning ustida bulut bor' deb bu hodisa 1400 yil oldin ta'riflangan."
+  },
+  {
+    "id": 13,
+    "category": "science",
+    "title": "Chumolilarning murakkab aloqa tili",
+    "surah": "An-Naml surasi, 18-oyat",
+    "arabic": "قَالَتْ نَمْلَةٌ يَا أَيُّهَا النَّمْلُ ادْخُلُوا مَسَاكِنَكُمْ",
+    "desc": "Naml surasida bir chumolining boshqa chumolilarga ogohlantirish bergani keltiriladi. Zamonaviy biologiya chumolilar maxsus feromonlar va tebranish signallari orqali bir-biriga xavf haqida to'liq xabar uzatishini isbotladi."
+  },
+  {
+    "id": 14,
+    "category": "science",
+    "title": "Balandlikka ko'tarilganda kislorod yetishmasligi",
+    "surah": "Al-An'om surasi, 125-oyat",
+    "arabic": "يَجْعَلْ صَدْرَهُ ضَيِّقًا حَرَجًا كَأَنَّمَا يَصَّعَّدُ فِي السَّمَاءِ",
+    "desc": "Oyatda adashgan kimsaning holati 'xuddi osmonga ko'tarilayotgandek ko'ksi siqilib, torayib qolishi'ga o'xshatiladi. Balandlik oshgani sari atmosfera bosimi va kislorod miqdori kamayishi faqat aviatsiya asrida aniqlangan."
+  },
+  {
+    "id": 15,
+    "category": "science",
+    "title": "Tirik mavjudotlarning suvdan yaratilishi",
+    "surah": "Al-Anbiya surasi, 30-oyat",
+    "arabic": "وَجَعَلْنَا مِنَ الْمَاءِ كُلَّ شَيْءٍ حَيٍّ",
+    "desc": "Oyatda 'Barcha tirik narsani suvdan qildik' deyilgan. Bugungi kunda har qanday tirik hujayra sitoplazmasining 70-85 foizi aynan suvdan iborat ekanligi va suvsiz hech qanday biologik hayot mavjud bo'lolmasligi qat'iy isbotlangan."
+  },
+  {
+    "id": 16,
+    "category": "math",
+    "title": "\"Dunya (Dunyo)\" va \"Oxirat\" so'zlari muvozanati",
+    "surah": "Qur'on bo'yicha to'liq hisob",
+    "arabic": "الدنيا = 115 marta | الآخرة = 115 marta",
+    "desc": "Qur'oni Karimda 'Dunya' (Dunyo) so'zi roppa-rosa 115 marta takrorlangan. Ajablanarlisi shundaki, uning ziddi bo'lgan 'Oxirat' so'zi ham Qur'onda aynan 115 marta kelgan."
+  },
+  {
+    "id": 17,
+    "category": "math",
+    "title": "\"Malaika (Farishtalar)\" va \"Shayton\" so'zlari muvozanati",
+    "surah": "Qur'on bo'yicha to'liq hisob",
+    "arabic": "الملائكة = 88 marta | الشيطان = 88 marta",
+    "desc": "Qur'on matnida 'Malaika' (Farishtalar) so'zi roppa-rosa 88 marta kelgan. Ularga qarama-qarshi bo'lgan 'Shayton' so'zi ham Qur'onda aynan 88 marta zikr qilingan."
+  },
+  {
+    "id": 18,
+    "category": "math",
+    "title": "\"Hayot\" va \"O'lim\" so'zlari muvozanati",
+    "surah": "Qur'on bo'yicha to'liq hisob",
+    "arabic": "الحياة = 145 marta | الموت = 145 marta",
+    "desc": "Qur'oni Karim bo'ylab 'Hayot' tushunchasi 145 marta, uning ajralmas jufti bo'lgan 'Mavt' (O'lim) so'zi ham roppa-rosa 145 marta qo'llanilgan."
+  },
+  {
+    "id": 19,
+    "category": "math",
+    "title": "\"Yavm (Kun)\" so'zining 365 marta uchrashi",
+    "surah": "Qur'on bo'yicha to'liq hisob",
+    "arabic": "يوم (Birlikda) = 365 marta",
+    "desc": "Qur'onda 'Yavm' (Kun) so'zi birlik shaklida roppa-rosa 365 marta kelgan. Bu Quyosh yilidagi kunlar soniga (365 kun) to'liq mos keladi."
+  },
+  {
+    "id": 20,
+    "category": "math",
+    "title": "\"Shahr (Oy)\" so'zining 12 marta uchrashi",
+    "surah": "Qur'on bo'yicha to'liq hisob",
+    "arabic": "شهر = 12 marta",
+    "desc": "Qur'oni Karimda 'Shahr' (Oy — 30 kunlik davr) so'zi roppa-rosa 12 marta takrorlangan. Bu bir yildagi 12 oyni ifodalaydi."
+  },
+  {
+    "id": 21,
+    "category": "math",
+    "title": "Dengiz va Quruqlik nisbati (71.11% va 28.89%)",
+    "surah": "Qur'on bo'yicha to'liq hisob",
+    "arabic": "البحر = 32 | البر = 13",
+    "desc": "Qur'onda 'Bahr' (Dengiz/Suv) so'zi 32 marta, 'Barr' (Quruqlik) so'zi 13 marta kelgan. Jami: 32 + 13 = 45. Nisbat: Dengiz = 32/45 = 71.11%, Quruqlik = 13/45 = 28.89%. Bu Yer sharidagi haqiqiy okeanlar (71.1%) va quruqlik (28.9%) nisbatiga roppa-rosa teng!"
+  },
+  {
+    "id": 22,
+    "category": "math",
+    "title": "\"Rajul (Erkak)\" va \"Imro'a (Ayol)\" so'zlari muvozanati",
+    "surah": "Qur'on bo'yicha to'liq hisob",
+    "arabic": "رجل = 24 marta | امرأة = 24 marta",
+    "desc": "Qur'oni Karimda 'Rajul' (Erkak) so'zi 24 marta, 'Imro'a' (Ayol) so'zi ham aynan 24 marta takrorlangan bo'lib, insoniyat juftligining tengligini aks ettiradi."
+  },
+  {
+    "id": 23,
+    "category": "math",
+    "title": "\"Qul (Ayt)\" va \"Qolu (Deddilar)\" muvozanati",
+    "surah": "Qur'on bo'yicha to'liq hisob",
+    "arabic": "قل = 332 marta | قالوا = 332 marta",
+    "desc": "Payg'ambarimiz (s.a.v) ga buyruq bo'lgan 'Qul' (Aytgin) so'zi 332 marta kelgan bo'lsa, qavmlarning javobi bo'lgan 'Qolu' (Ular dedilar) so'zi ham roppa-rosa 332 marta kelgan."
+  },
+  {
+    "id": 24,
+    "category": "math",
+    "title": "\"Zakat\" va \"Baraka\" so'zlari muvozanati",
+    "surah": "Qur'on bo'yicha to'liq hisob",
+    "arabic": "زكاة = 32 marta | بركة = 32 marta",
+    "desc": "Qur'oni Karimda 'Zakat' (Zakot berish) so'zi 32 marta va 'Baraka' (Rizq barakasi) so'zi ham aynan 32 marta zikr qilingan."
+  }
+]

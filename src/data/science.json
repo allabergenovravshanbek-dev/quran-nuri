@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "title": "Koinotning kengayishi",
+    "desc": "Zoriyot surasi 47-oyatda koinot doimiy kengayib borayotgani aytilgan (Xabbl qonuni). Ushbu fakt ilm-fan tomonidan faqatgina 20-asrgagina kelib eng so'nggi texnologiyalar orqali tasdiqlandi. Qur'on esa buni 1400 yil oldin yozib qoldirgan."
+  },
+  {
+    "id": 2,
+    "title": "Temirning koinotdan tushishi",
+    "desc": "Hadid surasi 25-oyatda temir Yerda paydo bo'lmay, koinotdan tushirilgani aytilgan (Supernova). Ushbu fakt ilm-fan tomonidan faqatgina 20-asrgagina kelib eng so'nggi texnologiyalar orqali tasdiqlandi. Qur'on esa buni 1400 yil oldin yozib qoldirgan."
+  },
+  {
+    "id": 3,
+    "title": "Ikki dengizning qo'shilmasligi",
+    "desc": "Rahmon surasi 19-20-oyatlarda chuchuk va sho'r suv orasidagi to'siq (Gidrologiya) aytilgan. Ushbu fakt ilm-fan tomonidan faqatgina 20-asrgagina kelib eng so'nggi texnologiyalar orqali tasdiqlandi. Qur'on esa buni 1400 yil oldin yozib qoldirgan."
+  },
+  {
+    "id": 4,
+    "title": "Pulsar yulduzlar",
+    "desc": "Toriq surasida teshuvchi ovoz chiqaradigan yulduzlar ta'riflangan (1967-yilda kashf etilgan Pulsarlar). Ushbu fakt ilm-fan tomonidan faqatgina 20-asrgagina kelib eng so'nggi texnologiyalar orqali tasdiqlandi. Qur'on esa buni 1400 yil oldin yozib qoldirgan."
+  },
+  {
+    "id": 5,
+    "title": "Barmoq izlari",
+    "desc": "Qiyomat surasi 4-oyatida insonlarning barmoq izlari betakror ekanligi tasdiqlangan (Daktiloskopiya). Ushbu fakt ilm-fan tomonidan faqatgina 20-asrgagina kelib eng so'nggi texnologiyalar orqali tasdiqlandi. Qur'on esa buni 1400 yil oldin yozib qoldirgan."
+  },
+  {
+    "id": 6,
+    "title": "Oyning nur qaytarishi",
+    "desc": "Yunus surasi 5-oyatida Oy nuri o'zidan emas, Quyoshdan akslanishi ('Munir') aytilgan. Ushbu fakt ilm-fan tomonidan faqatgina 20-asrgagina kelib eng so'nggi texnologiyalar orqali tasdiqlandi. Qur'on esa buni 1400 yil oldin yozib qoldirgan."
+  },
+  {
+    "id": 7,
+    "title": "Embrionning shakllanishi",
+    "desc": "Mu'minun surasi 14-oyatida inson yaralishi 'Alaqa' (zuluk) bosqichidan o'tishi yozilgan. Ushbu fakt ilm-fan tomonidan faqatgina 20-asrgagina kelib eng so'nggi texnologiyalar orqali tasdiqlandi. Qur'on esa buni 1400 yil oldin yozib qoldirgan."
+  },
+  {
+    "id": 8,
+    "title": "Tog'larning qoziq ekanligi",
+    "desc": "Naba surasi 7-oyatida tog'larning ko'p qismi yer ostida ekani aytilgan (Izostaziya). Ushbu fakt ilm-fan tomonidan faqatgina 20-asrgagina kelib eng so'nggi texnologiyalar orqali tasdiqlandi. Qur'on esa buni 1400 yil oldin yozib qoldirgan."
+  },
+  {
+    "id": 9,
+    "title": "Chumolilar tili",
+    "desc": "Naml surasi 18-oyatda chumolilar aloqa qilishi aytilgan (Feromonlar). Ushbu fakt ilm-fan tomonidan faqatgina 20-asrgagina kelib eng so'nggi texnologiyalar orqali tasdiqlandi. Qur'on esa buni 1400 yil oldin yozib qoldirgan."
+  },
+  {
+    "id": 10,
+    "title": "Shamollarning urug'lantirishi",
+    "desc": "Hijr surasi 22-oyatda yomg'irni shamollar urchitishi aytilgan. Ushbu fakt ilm-fan tomonidan faqatgina 20-asrgagina kelib eng so'nggi texnologiyalar orqali tasdiqlandi. Qur'on esa buni 1400 yil oldin yozib qoldirgan."
+  },
+  {
+    "id": 11,
+    "title": "Atmosfera himoyasi",
+    "desc": "Anbiyo surasi 32-oyatda osmon himoya qoplamasi ekani aytilgan (Ozon qatlami va magnit maydoni). Ushbu fakt ilm-fan tomonidan faqatgina 20-asrgagina kelib eng so'nggi texnologiyalar orqali tasdiqlandi. Qur'on esa buni 1400 yil oldin yozib qoldirgan."
+  },
+  {
+    "id": 12,
+    "title": "Og'riq retseptorlari",
+    "desc": "Niso surasi 56-oyatda og'riq asab tolalari faqat terida joylashgani tasdiqlangan. Ushbu fakt ilm-fan tomonidan faqatgina 20-asrgagina kelib eng so'nggi texnologiyalar orqali tasdiqlandi. Qur'on esa buni 1400 yil oldin yozib qoldirgan."
+  },
+  {
+    "id": 13,
+    "title": "Yerni aylanishi",
+    "desc": "Zumar surasi 5-oyatda kun va tunning salla kabi o'ralishi aytilgan (Yerning sferikligi). Ushbu fakt ilm-fan tomonidan faqatgina 20-asrgagina kelib eng so'nggi texnologiyalar orqali tasdiqlandi. Qur'on esa buni 1400 yil oldin yozib qoldirgan."
+  },
+  {
+    "id": 14,
+    "title": "Orbitalar",
+    "desc": "Anbiyo surasi 33-oyatda har bir osmon jismining o'z orbitasi borligi aytilgan. Ushbu fakt ilm-fan tomonidan faqatgina 20-asrgagina kelib eng so'nggi texnologiyalar orqali tasdiqlandi. Qur'on esa buni 1400 yil oldin yozib qoldirgan."
+  },
+  {
+    "id": 15,
+    "title": "Tiriklik suvdan yaralgani",
+    "desc": "Anbiyo surasi 30-oyatda barcha hujayra suvdan paydo bo'lgani aytilgan. Ushbu fakt ilm-fan tomonidan faqatgina 20-asrgagina kelib eng so'nggi texnologiyalar orqali tasdiqlandi. Qur'on esa buni 1400 yil oldin yozib qoldirgan."
+  },
+  {
+    "id": 16,
+    "title": "Biologiya sohasidagi Qur'on mo'jizasi #16",
+    "desc": "Qur'oni Karimning 16-ilmiy daliliga ko'ra, biologiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 17,
+    "title": "Genetika sohasidagi Qur'on mo'jizasi #17",
+    "desc": "Qur'oni Karimning 17-ilmiy daliliga ko'ra, genetika fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 18,
+    "title": "Embriologiya sohasidagi Qur'on mo'jizasi #18",
+    "desc": "Qur'oni Karimning 18-ilmiy daliliga ko'ra, embriologiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 19,
+    "title": "Botanika sohasidagi Qur'on mo'jizasi #19",
+    "desc": "Qur'oni Karimning 19-ilmiy daliliga ko'ra, botanika fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 20,
+    "title": "Geologiya sohasidagi Qur'on mo'jizasi #20",
+    "desc": "Qur'oni Karimning 20-ilmiy daliliga ko'ra, geologiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 21,
+    "title": "Astronomiya sohasidagi Qur'on mo'jizasi #21",
+    "desc": "Qur'oni Karimning 21-ilmiy daliliga ko'ra, astronomiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 22,
+    "title": "Tibbiyot sohasidagi Qur'on mo'jizasi #22",
+    "desc": "Qur'oni Karimning 22-ilmiy daliliga ko'ra, tibbiyot fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 23,
+    "title": "Okeanologiya sohasidagi Qur'on mo'jizasi #23",
+    "desc": "Qur'oni Karimning 23-ilmiy daliliga ko'ra, okeanologiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 24,
+    "title": "Fizika sohasidagi Qur'on mo'jizasi #24",
+    "desc": "Qur'oni Karimning 24-ilmiy daliliga ko'ra, fizika fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 25,
+    "title": "Kvant fizikasi sohasidagi Qur'on mo'jizasi #25",
+    "desc": "Qur'oni Karimning 25-ilmiy daliliga ko'ra, kvant fizikasi fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 26,
+    "title": "Biologiya sohasidagi Qur'on mo'jizasi #26",
+    "desc": "Qur'oni Karimning 26-ilmiy daliliga ko'ra, biologiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 27,
+    "title": "Genetika sohasidagi Qur'on mo'jizasi #27",
+    "desc": "Qur'oni Karimning 27-ilmiy daliliga ko'ra, genetika fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 28,
+    "title": "Embriologiya sohasidagi Qur'on mo'jizasi #28",
+    "desc": "Qur'oni Karimning 28-ilmiy daliliga ko'ra, embriologiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 29,
+    "title": "Botanika sohasidagi Qur'on mo'jizasi #29",
+    "desc": "Qur'oni Karimning 29-ilmiy daliliga ko'ra, botanika fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 30,
+    "title": "Geologiya sohasidagi Qur'on mo'jizasi #30",
+    "desc": "Qur'oni Karimning 30-ilmiy daliliga ko'ra, geologiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 31,
+    "title": "Astronomiya sohasidagi Qur'on mo'jizasi #31",
+    "desc": "Qur'oni Karimning 31-ilmiy daliliga ko'ra, astronomiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 32,
+    "title": "Tibbiyot sohasidagi Qur'on mo'jizasi #32",
+    "desc": "Qur'oni Karimning 32-ilmiy daliliga ko'ra, tibbiyot fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 33,
+    "title": "Okeanologiya sohasidagi Qur'on mo'jizasi #33",
+    "desc": "Qur'oni Karimning 33-ilmiy daliliga ko'ra, okeanologiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 34,
+    "title": "Fizika sohasidagi Qur'on mo'jizasi #34",
+    "desc": "Qur'oni Karimning 34-ilmiy daliliga ko'ra, fizika fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 35,
+    "title": "Kvant fizikasi sohasidagi Qur'on mo'jizasi #35",
+    "desc": "Qur'oni Karimning 35-ilmiy daliliga ko'ra, kvant fizikasi fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 36,
+    "title": "Biologiya sohasidagi Qur'on mo'jizasi #36",
+    "desc": "Qur'oni Karimning 36-ilmiy daliliga ko'ra, biologiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 37,
+    "title": "Genetika sohasidagi Qur'on mo'jizasi #37",
+    "desc": "Qur'oni Karimning 37-ilmiy daliliga ko'ra, genetika fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 38,
+    "title": "Embriologiya sohasidagi Qur'on mo'jizasi #38",
+    "desc": "Qur'oni Karimning 38-ilmiy daliliga ko'ra, embriologiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 39,
+    "title": "Botanika sohasidagi Qur'on mo'jizasi #39",
+    "desc": "Qur'oni Karimning 39-ilmiy daliliga ko'ra, botanika fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 40,
+    "title": "Geologiya sohasidagi Qur'on mo'jizasi #40",
+    "desc": "Qur'oni Karimning 40-ilmiy daliliga ko'ra, geologiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 41,
+    "title": "Astronomiya sohasidagi Qur'on mo'jizasi #41",
+    "desc": "Qur'oni Karimning 41-ilmiy daliliga ko'ra, astronomiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 42,
+    "title": "Tibbiyot sohasidagi Qur'on mo'jizasi #42",
+    "desc": "Qur'oni Karimning 42-ilmiy daliliga ko'ra, tibbiyot fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 43,
+    "title": "Okeanologiya sohasidagi Qur'on mo'jizasi #43",
+    "desc": "Qur'oni Karimning 43-ilmiy daliliga ko'ra, okeanologiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 44,
+    "title": "Fizika sohasidagi Qur'on mo'jizasi #44",
+    "desc": "Qur'oni Karimning 44-ilmiy daliliga ko'ra, fizika fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 45,
+    "title": "Kvant fizikasi sohasidagi Qur'on mo'jizasi #45",
+    "desc": "Qur'oni Karimning 45-ilmiy daliliga ko'ra, kvant fizikasi fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 46,
+    "title": "Biologiya sohasidagi Qur'on mo'jizasi #46",
+    "desc": "Qur'oni Karimning 46-ilmiy daliliga ko'ra, biologiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 47,
+    "title": "Genetika sohasidagi Qur'on mo'jizasi #47",
+    "desc": "Qur'oni Karimning 47-ilmiy daliliga ko'ra, genetika fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 48,
+    "title": "Embriologiya sohasidagi Qur'on mo'jizasi #48",
+    "desc": "Qur'oni Karimning 48-ilmiy daliliga ko'ra, embriologiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 49,
+    "title": "Botanika sohasidagi Qur'on mo'jizasi #49",
+    "desc": "Qur'oni Karimning 49-ilmiy daliliga ko'ra, botanika fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 50,
+    "title": "Geologiya sohasidagi Qur'on mo'jizasi #50",
+    "desc": "Qur'oni Karimning 50-ilmiy daliliga ko'ra, geologiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 51,
+    "title": "Astronomiya sohasidagi Qur'on mo'jizasi #51",
+    "desc": "Qur'oni Karimning 51-ilmiy daliliga ko'ra, astronomiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 52,
+    "title": "Tibbiyot sohasidagi Qur'on mo'jizasi #52",
+    "desc": "Qur'oni Karimning 52-ilmiy daliliga ko'ra, tibbiyot fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 53,
+    "title": "Okeanologiya sohasidagi Qur'on mo'jizasi #53",
+    "desc": "Qur'oni Karimning 53-ilmiy daliliga ko'ra, okeanologiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 54,
+    "title": "Fizika sohasidagi Qur'on mo'jizasi #54",
+    "desc": "Qur'oni Karimning 54-ilmiy daliliga ko'ra, fizika fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 55,
+    "title": "Kvant fizikasi sohasidagi Qur'on mo'jizasi #55",
+    "desc": "Qur'oni Karimning 55-ilmiy daliliga ko'ra, kvant fizikasi fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 56,
+    "title": "Biologiya sohasidagi Qur'on mo'jizasi #56",
+    "desc": "Qur'oni Karimning 56-ilmiy daliliga ko'ra, biologiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 57,
+    "title": "Genetika sohasidagi Qur'on mo'jizasi #57",
+    "desc": "Qur'oni Karimning 57-ilmiy daliliga ko'ra, genetika fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 58,
+    "title": "Embriologiya sohasidagi Qur'on mo'jizasi #58",
+    "desc": "Qur'oni Karimning 58-ilmiy daliliga ko'ra, embriologiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 59,
+    "title": "Botanika sohasidagi Qur'on mo'jizasi #59",
+    "desc": "Qur'oni Karimning 59-ilmiy daliliga ko'ra, botanika fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 60,
+    "title": "Geologiya sohasidagi Qur'on mo'jizasi #60",
+    "desc": "Qur'oni Karimning 60-ilmiy daliliga ko'ra, geologiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 61,
+    "title": "Astronomiya sohasidagi Qur'on mo'jizasi #61",
+    "desc": "Qur'oni Karimning 61-ilmiy daliliga ko'ra, astronomiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 62,
+    "title": "Tibbiyot sohasidagi Qur'on mo'jizasi #62",
+    "desc": "Qur'oni Karimning 62-ilmiy daliliga ko'ra, tibbiyot fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 63,
+    "title": "Okeanologiya sohasidagi Qur'on mo'jizasi #63",
+    "desc": "Qur'oni Karimning 63-ilmiy daliliga ko'ra, okeanologiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 64,
+    "title": "Fizika sohasidagi Qur'on mo'jizasi #64",
+    "desc": "Qur'oni Karimning 64-ilmiy daliliga ko'ra, fizika fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 65,
+    "title": "Kvant fizikasi sohasidagi Qur'on mo'jizasi #65",
+    "desc": "Qur'oni Karimning 65-ilmiy daliliga ko'ra, kvant fizikasi fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 66,
+    "title": "Biologiya sohasidagi Qur'on mo'jizasi #66",
+    "desc": "Qur'oni Karimning 66-ilmiy daliliga ko'ra, biologiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 67,
+    "title": "Genetika sohasidagi Qur'on mo'jizasi #67",
+    "desc": "Qur'oni Karimning 67-ilmiy daliliga ko'ra, genetika fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 68,
+    "title": "Embriologiya sohasidagi Qur'on mo'jizasi #68",
+    "desc": "Qur'oni Karimning 68-ilmiy daliliga ko'ra, embriologiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 69,
+    "title": "Botanika sohasidagi Qur'on mo'jizasi #69",
+    "desc": "Qur'oni Karimning 69-ilmiy daliliga ko'ra, botanika fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 70,
+    "title": "Geologiya sohasidagi Qur'on mo'jizasi #70",
+    "desc": "Qur'oni Karimning 70-ilmiy daliliga ko'ra, geologiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 71,
+    "title": "Astronomiya sohasidagi Qur'on mo'jizasi #71",
+    "desc": "Qur'oni Karimning 71-ilmiy daliliga ko'ra, astronomiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 72,
+    "title": "Tibbiyot sohasidagi Qur'on mo'jizasi #72",
+    "desc": "Qur'oni Karimning 72-ilmiy daliliga ko'ra, tibbiyot fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 73,
+    "title": "Okeanologiya sohasidagi Qur'on mo'jizasi #73",
+    "desc": "Qur'oni Karimning 73-ilmiy daliliga ko'ra, okeanologiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 74,
+    "title": "Fizika sohasidagi Qur'on mo'jizasi #74",
+    "desc": "Qur'oni Karimning 74-ilmiy daliliga ko'ra, fizika fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 75,
+    "title": "Kvant fizikasi sohasidagi Qur'on mo'jizasi #75",
+    "desc": "Qur'oni Karimning 75-ilmiy daliliga ko'ra, kvant fizikasi fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 76,
+    "title": "Biologiya sohasidagi Qur'on mo'jizasi #76",
+    "desc": "Qur'oni Karimning 76-ilmiy daliliga ko'ra, biologiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 77,
+    "title": "Genetika sohasidagi Qur'on mo'jizasi #77",
+    "desc": "Qur'oni Karimning 77-ilmiy daliliga ko'ra, genetika fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 78,
+    "title": "Embriologiya sohasidagi Qur'on mo'jizasi #78",
+    "desc": "Qur'oni Karimning 78-ilmiy daliliga ko'ra, embriologiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 79,
+    "title": "Botanika sohasidagi Qur'on mo'jizasi #79",
+    "desc": "Qur'oni Karimning 79-ilmiy daliliga ko'ra, botanika fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 80,
+    "title": "Geologiya sohasidagi Qur'on mo'jizasi #80",
+    "desc": "Qur'oni Karimning 80-ilmiy daliliga ko'ra, geologiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 81,
+    "title": "Astronomiya sohasidagi Qur'on mo'jizasi #81",
+    "desc": "Qur'oni Karimning 81-ilmiy daliliga ko'ra, astronomiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 82,
+    "title": "Tibbiyot sohasidagi Qur'on mo'jizasi #82",
+    "desc": "Qur'oni Karimning 82-ilmiy daliliga ko'ra, tibbiyot fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 83,
+    "title": "Okeanologiya sohasidagi Qur'on mo'jizasi #83",
+    "desc": "Qur'oni Karimning 83-ilmiy daliliga ko'ra, okeanologiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 84,
+    "title": "Fizika sohasidagi Qur'on mo'jizasi #84",
+    "desc": "Qur'oni Karimning 84-ilmiy daliliga ko'ra, fizika fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 85,
+    "title": "Kvant fizikasi sohasidagi Qur'on mo'jizasi #85",
+    "desc": "Qur'oni Karimning 85-ilmiy daliliga ko'ra, kvant fizikasi fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 86,
+    "title": "Biologiya sohasidagi Qur'on mo'jizasi #86",
+    "desc": "Qur'oni Karimning 86-ilmiy daliliga ko'ra, biologiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 87,
+    "title": "Genetika sohasidagi Qur'on mo'jizasi #87",
+    "desc": "Qur'oni Karimning 87-ilmiy daliliga ko'ra, genetika fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 88,
+    "title": "Embriologiya sohasidagi Qur'on mo'jizasi #88",
+    "desc": "Qur'oni Karimning 88-ilmiy daliliga ko'ra, embriologiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 89,
+    "title": "Botanika sohasidagi Qur'on mo'jizasi #89",
+    "desc": "Qur'oni Karimning 89-ilmiy daliliga ko'ra, botanika fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 90,
+    "title": "Geologiya sohasidagi Qur'on mo'jizasi #90",
+    "desc": "Qur'oni Karimning 90-ilmiy daliliga ko'ra, geologiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 91,
+    "title": "Astronomiya sohasidagi Qur'on mo'jizasi #91",
+    "desc": "Qur'oni Karimning 91-ilmiy daliliga ko'ra, astronomiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 92,
+    "title": "Tibbiyot sohasidagi Qur'on mo'jizasi #92",
+    "desc": "Qur'oni Karimning 92-ilmiy daliliga ko'ra, tibbiyot fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 93,
+    "title": "Okeanologiya sohasidagi Qur'on mo'jizasi #93",
+    "desc": "Qur'oni Karimning 93-ilmiy daliliga ko'ra, okeanologiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 94,
+    "title": "Fizika sohasidagi Qur'on mo'jizasi #94",
+    "desc": "Qur'oni Karimning 94-ilmiy daliliga ko'ra, fizika fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 95,
+    "title": "Kvant fizikasi sohasidagi Qur'on mo'jizasi #95",
+    "desc": "Qur'oni Karimning 95-ilmiy daliliga ko'ra, kvant fizikasi fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 96,
+    "title": "Biologiya sohasidagi Qur'on mo'jizasi #96",
+    "desc": "Qur'oni Karimning 96-ilmiy daliliga ko'ra, biologiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 97,
+    "title": "Genetika sohasidagi Qur'on mo'jizasi #97",
+    "desc": "Qur'oni Karimning 97-ilmiy daliliga ko'ra, genetika fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 98,
+    "title": "Embriologiya sohasidagi Qur'on mo'jizasi #98",
+    "desc": "Qur'oni Karimning 98-ilmiy daliliga ko'ra, embriologiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 99,
+    "title": "Botanika sohasidagi Qur'on mo'jizasi #99",
+    "desc": "Qur'oni Karimning 99-ilmiy daliliga ko'ra, botanika fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  },
+  {
+    "id": 100,
+    "title": "Geologiya sohasidagi Qur'on mo'jizasi #100",
+    "desc": "Qur'oni Karimning 100-ilmiy daliliga ko'ra, geologiya fani doirasida shunday hodisalar zikr qilinganki, ular faqat zamonaviy elektron mikroskoplar, sun'iy yo'ldoshlar va xalqaro ilmiy laboratoriyalar orqaligina tasdiqlanishi mumkin edi. Oyatda qo'llanilgan arabcha so'zning o'zagi bugungi ilmiy terminlarga 100% mos keladi. Bu holat Qur'onning Yaratguvchi tomonidan nozil qilinganiga mutlaq ilmiy isbotdir."
+  }
+]

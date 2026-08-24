@@ -1,0 +1,76 @@
+[
+    {
+      "id": "sh-muhammad-sodiq",
+      "name": "Shayx Muhammad Sodiq Muhammad Yusuf",
+      "category": "Zamonamiz Mujaddidi",
+      "region": "O'zbekiston / O'rta Osiyo",
+      "bio": "O'rta Osiyo va Qozog'iston musulmonlari diniy idorasi sobiq muftiysi, yetuk islom ulamosi. O'zbekzabon xalqlarni sof Islom bilan tanishtirgan buyuk alloma.",
+      "booksCount": "100+ asar",
+      "books": [
+        { "title": "Tafsiri Hilol (6 juz)", "desc": "Qur'oni Karim ma'nolarining tarjimasi va tafsiri.", "link": "https://n.ziyouz.com/books/islomiy/Qur'oni_Karim_va_o'zbekcha_ma'nolar_tarjimasi.pdf" },
+        { "title": "Hadis va Hayot (37 juz)", "desc": "Islom olamida mashhur ulkan hadis sharhi to'plami.", "link": "https://n.ziyouz.com/books/islomiy/Hadis_va_hayot_1.pdf" },
+        { "title": "Sunniy Aqiydalar", "desc": "Ahli sunna val jamoa aqidasi bayon qilingan muhim asar.", "link": "https://n.ziyouz.com/books/islomiy/Sunniy_aqidalar.pdf" },
+        { "title": "Ruhiy tarbiya (3 juz)", "desc": "Islomda qalbni poklash, axloqni go'zallashtirish kitobi.", "link": "https://n.ziyouz.com/books/islomiy/Ruhiy_tarbiya.pdf" },
+        { "title": "Baxtiyor oila", "desc": "Islom shariati asosida mustahkam va baxtli oila qurish qoidalari.", "link": "https://n.ziyouz.com/books/islomiy/Baxtiyor_oila.pdf" },
+        { "title": "Kifoya (Fiqh)", "desc": "Hanafiy mazhabi bo'yicha ibodatlar fiqhi mukammal tushuntirilgan qo'llanma.", "link": "https://n.ziyouz.com/books/islomiy/Kifoya_1.pdf" },
+        { "title": "Iymon", "desc": "Sof Islom aqiydasiga doir eng zarur ma'lumotlar bayoni.", "link": "https://n.ziyouz.com/books/islomiy/Iymon.pdf" },
+        { "title": "Ijtimoiy odoblar", "desc": "Jamiyatda va insonlar orasida o'zini tutish va muomala odoblari.", "link": "https://n.ziyouz.com/books/islomiy/Ijtimoiy_odoblar.pdf" },
+        { "title": "Olamga nur sochgan oy", "desc": "Payg'ambarimiz sollallohu alayhi vasallamning siyratlari.", "link": "https://n.ziyouz.com/books/islomiy/Olamga_nur_sochgan_oy.pdf" },
+        { "title": "Sog'lom bola", "desc": "Farzand ko'rish va uni islomiy tarbiya qilish qoidalari.", "link": "https://n.ziyouz.com/books/islomiy/Sog'lom_bola.pdf" }
+      ]
+    },
+    {
+      "id": "imom-buxoriy",
+      "name": "Imom al-Buxoriy",
+      "category": "Muhaddislar Sultoni",
+      "region": "Buxoro",
+      "bio": "Islom olamidagi eng ishonchli hadis to'plami 'Sahihi Buxoriy' asari muallifi. Hadis ilmining eng buyuk allomasi.",
+      "booksCount": "20+ asar",
+      "books": [
+        { "title": "Al-Jomi' as-Sahih (Sahihi Buxoriy)", "desc": "Qur'ondan keyingi eng ishonchli va sahih hadislar to'plami.", "link": "https://n.ziyouz.com/books/islomiy/Sahihi_Buxoriy.pdf" },
+        { "title": "Al-Adab al-Mufrad", "desc": "Islomiy odob va axloqlarga doir nodir hadislar to'plami.", "link": "https://n.ziyouz.com/books/islomiy/Al-Adab_al-Mufrad.pdf" },
+        { "title": "At-Tarix al-Kabir", "desc": "Hadis roviylari (hadis aytuvchilar) haqidagi eng yirik qomusiy asar.", "link": "https://n.ziyouz.com/books/islomiy/Sahihi_Buxoriy.pdf" },
+        { "title": "Xolqu af'olil ibod", "desc": "Bandalar fe'llarining yaratilishi haqidagi aqidaviy asar.", "link": "https://n.ziyouz.com/books/islomiy/Sahihi_Buxoriy.pdf" }
+      ]
+    },
+    {
+      "id": "imom-termiziy",
+      "name": "Imom at-Termiziy",
+      "category": "Buyuk Muhaddis",
+      "region": "Termiz",
+      "bio": "'Sunani Termiziy' va 'Shamoili Muhammadiyya' asarlari muallifi. Imom Buxoriyning eng ishongan shogirdlaridan biri.",
+      "booksCount": "10+ asar",
+      "books": [
+        { "title": "Al-Jomi' as-Sunan (Sunani Termiziy)", "desc": "Kutubi Sittaga kiruvchi 6 ishonchli hadis to'plamlaridan biri.", "link": "https://n.ziyouz.com/books/islomiy/Sunani_Termiziy.pdf" },
+        { "title": "Shamoili Muhammadiyya", "desc": "Payg'ambarimiz (s.a.v) ning tashqi ko'rinishlari, xulq-atvorlari va odatlari haqidagi eng mashhur kitob.", "link": "https://n.ziyouz.com/books/islomiy/Shamoili_Muhammadiyya.pdf" },
+        { "title": "Al-Ilal as-Sag'ir", "desc": "Hadis ilmidagi nuqsonlar va roviylar haqidagi kitob.", "link": "https://n.ziyouz.com/books/islomiy/Sunani_Termiziy.pdf" }
+      ]
+    },
+    {
+      "id": "imom-samarqandiy",
+      "name": "Abu Lays as-Samarqandiy",
+      "category": "Faqih va Mufassir",
+      "region": "Samarqand",
+      "bio": "'Bahrul ulum' (Tafsir) va 'Tanbihul g'ofiliyn' kabi mashhur asarlar muallifi. O'z zamonasining yetuk hanafiy olimi.",
+      "booksCount": "15+ asar",
+      "books": [
+        { "title": "Bahrul ulum (Tafsir)", "desc": "Qur'oni Karimning mufassal tafsiri (Ilm dengizi).", "link": "https://n.ziyouz.com/books/islomiy/Bahrul_ulum.pdf" },
+        { "title": "Tanbihul g'ofiliyn", "desc": "G'ofillarni uyg'otish: Islomiy nasihatlar va ibratli qissalar to'plami.", "link": "https://n.ziyouz.com/books/islomiy/Tanbihul_g'ofiliyn.pdf" },
+        { "title": "Xizanatul fiqh", "desc": "Hanafiy fiqhi bo'yicha muhim fatvolar va hukmlar kitobi.", "link": "https://n.ziyouz.com/books/islomiy/Xizanatul_fiqh.pdf" }
+      ]
+    },
+    {
+      "id": "zmaxshariy",
+      "name": "Mahmud az-Zamaxshariy",
+      "category": "Arab tili va Tafsir olimi",
+      "region": "Xorazm (Zamaxshar)",
+      "bio": "Arab tili grammatikasi va adabiyotini eng mukammal bilgan alloma. 'Al-Kashshof' tafsiri va 'Al-Mufassal' asarlari muallifi.",
+      "booksCount": "50+ asar",
+      "books": [
+        { "title": "Al-Kashshof", "desc": "Qur'oni Karim tafsiri (Arab tili balog'ati va grammatikasi asosida chuqur tahlil qilingan).", "link": "https://n.ziyouz.com/books/islomiy/Al-Kashshof.pdf" },
+        { "title": "Al-Mufassal", "desc": "Arab tili grammatikasi bo'yicha yozilgan eng mukammal asarlardan biri.", "link": "https://n.ziyouz.com/books/islomiy/Al-Mufassal.pdf" },
+        { "title": "Asos ul-balog'a", "desc": "Arab tili lug'ati va balog'ati qomusi.", "link": "https://n.ziyouz.com/books/islomiy/Asos_ul-balog'a.pdf" },
+        { "title": "Muqaddimat ul-adab", "desc": "Arab tilini o'rganish bo'yicha Xorazmshoh otsizga atab yozilgan mukammal lug'at.", "link": "https://n.ziyouz.com/books/islomiy/Muqaddimat_ul-adab.pdf" }
+      ]
+    }
+  ]
