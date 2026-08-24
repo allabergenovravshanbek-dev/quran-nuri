@@ -1,212 +1,244 @@
 [
   {
-    "num": 1,
-    "category": "niyat",
-    "text": "Barcha amallar niyatga bog'liqdir. Har bir kishiga faqat niyat qilgan narsasi beriladi. Kimning hijrati Alloh va Uning Rasuli uchun bo'lsa, uning hijrati Alloh va Rasuligadir...",
-    "manba": "Sahihi Buxoriy, 1-hadis; Sahihi Muslim, 1907-hadis"
+    "id": "bux-1",
+    "book": "buxoriy",
+    "bookName": "Sahihi Buxoriy",
+    "chapter": "1-bob: Vahiyning boshlanishi",
+    "arabic": "إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوْ إِلَى امْرَأَةٍ يَنْكِحُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ",
+    "narrator": "Mo'minlar amiri Umar ibn Xattob (r.a.) rivoyati",
+    "text": "Barcha amallar faqat niyatga bog'liqdir. Har bir kishiga faqat niyat qilgan narsasi beriladi. Kimning hijrati Alloh va Uning Rasuli uchun bo'lsa, uning hijrati Alloh va Rasuliga bo'ladi. Kimning hijrati erishadigan dunyo yoki nikohiga oladigan ayol uchun bo'lsa, uning hijrati nima uchun qilgan bo'lsa, o'shangadir.",
+    "manba": "Sahihi Buxoriy, 1-hadis; Sahihi Muslim, 1907-hadis",
+    "grade": "Sahih (Muttafaqun alayh)"
   },
   {
-    "num": 2,
-    "category": "quran",
-    "text": "Sizlarning eng yaxshilaringiz Qur'onni o'rganib, uni boshqalarga o'rgatganlaringizdir.",
-    "manba": "Sahihi Buxoriy, 5027-hadis (Usmon ibn Affon rivoyati)"
+    "id": "bux-2",
+    "book": "buxoriy",
+    "bookName": "Sahihi Buxoriy",
+    "chapter": "2-bob: Iymon kitobi",
+    "arabic": "المُسْلِمُ مَنْ سَلِمَ المُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ، وَالمُهَاجِرُ مَنْ هَجَرَ مَا نَهَى اللَّهُ عَنْهُ",
+    "narrator": "Abdulloh ibn Amr (r.a.) rivoyati",
+    "text": "Haqiqiy musulmon — boshqa musulmonlar uning tili va qo'lidan omonda bo'lgan kishidir. Haqiqiy muhojir esa — Alloh taolo qaytargan gunoh va buzuqliklardan qaytgan kishidir.",
+    "manba": "Sahihi Buxoriy, 10-hadis; Sahihi Muslim, 40-hadis",
+    "grade": "Sahih (Muttafaqun alayh)"
   },
   {
-    "num": 3,
-    "category": "axloq",
-    "text": "Ikki ne'mat borki, ko'pchilik insonlar ularning qadriga yetmay aldanib qoladilar: bular sihat-salomatlik va bo'sh vaqtdir.",
-    "manba": "Sahihi Buxoriy, 6412-hadis (Ibn Abbos rivoyati)"
+    "id": "bux-3",
+    "book": "buxoriy",
+    "bookName": "Sahihi Buxoriy",
+    "chapter": "2-bob: Iymon kitobi",
+    "arabic": "لاَ يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ",
+    "narrator": "Anas ibn Molik (r.a.) rivoyati",
+    "text": "Sizlardan hech biringiz o'zi uchun yaxshi ko'rgan narsasini birodari uchun ham ravo ko'rmagunicha haqiqiy komil mo'min bo'la olmaydi.",
+    "manba": "Sahihi Buxoriy, 13-hadis; Sahihi Muslim, 45-hadis",
+    "grade": "Sahih (Muttafaqun alayh)"
   },
   {
-    "num": 4,
-    "category": "iymon",
-    "text": "Haqiqiy musulmon — boshqa musulmonlar uning tili va qo'lidan omonda bo'lgan kishidir. Haqiqiy muhojir — Alloh qaytargan narsalardan qaytgan kishidir.",
-    "manba": "Sahihi Buxoriy, 10-hadis; Sahihi Muslim, 40-hadis"
+    "id": "bux-4",
+    "book": "buxoriy",
+    "bookName": "Sahihi Buxoriy",
+    "chapter": "3-bob: Ilm kitobi",
+    "arabic": "مَنْ يُرِدِ اللَّهُ بِهِ خَيْرًا يُفَقِّهْهُ فِي الدِّينِ",
+    "narrator": "Muoviya ibn Abu Sufyon (r.a.) rivoyati",
+    "text": "Alloh taolo kimga yaxshilikni iroda qilsa, uni dinda faqih (din ilmlarini teran tushunadigan omonatdor olim) qilib qo'yadi.",
+    "manba": "Sahihi Buxoriy, 71-hadis; Sahihi Muslim, 1037-hadis",
+    "grade": "Sahih (Muttafaqun alayh)"
   },
   {
-    "num": 5,
-    "category": "ilm",
-    "text": "Kimki ilm talab qilish yo'liga tushsa, Alloh taolo unga jannat yo'lini oson qilib qo'yadi. Farishtalar tolibi ilmdan rozi bo'lib qanotlarini yozadilar.",
-    "manba": "Sahihi Muslim, 2699-hadis; Sunani Termiziy, 2682-hadis"
+    "id": "bux-5",
+    "book": "buxoriy",
+    "bookName": "Sahihi Buxoriy",
+    "chapter": "66-bob: Qur'on fazilatlari",
+    "arabic": "خَيْرُكُمْ مَنْ تَعَلَّمَ القُرْآنَ وَعَلَّمَهُ",
+    "narrator": "Usmon ibn Affon (r.a.) rivoyati",
+    "text": "Sizlarning eng yaxshilaringiz — Qur'oni Karimni o'rganib, so'ng uni boshqalarga o'rgatganlaringizdir.",
+    "manba": "Sahihi Buxoriy, 5027-hadis",
+    "grade": "Sahih"
   },
   {
-    "num": 6,
-    "category": "axloq",
-    "text": "Qiyomat kuni mo'min bandasining mezonida husni xulq (chiroyli axloq) dan ko'ra og'irroq keladigan hech narsa bo'lmaydi. Albatta, Alloh axloqsiz va behayo kimsalarni yomon ko'radi.",
-    "manba": "Sunani Termiziy, 2002-hadis (Sahih)"
+    "id": "bux-6",
+    "book": "buxoriy",
+    "bookName": "Sahihi Buxoriy",
+    "chapter": "78-bob: Odob va axloq kitobi",
+    "arabic": "نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ: الصِّحَّةُ وَالفَرَاغُ",
+    "narrator": "Abdulloh ibn Abbos (r.a.) rivoyati",
+    "text": "Ikki buyuk ne'mat borki, ko'pchilik insonlar ularning qadriga yetmay aldanib qoladilar: bular sihat-salomatlik va bo'sh vaqtdir.",
+    "manba": "Sahihi Buxoriy, 6412-hadis",
+    "grade": "Sahih"
   },
   {
-    "num": 7,
-    "category": "iymon",
-    "text": "Sizlardan hech biringiz o'zi uchun yaxshi ko'rgan narsani birodari uchun ham ravo ko'rmagunicha komil mo'min bo'la olmaydi.",
-    "manba": "Sahihi Buxoriy, 13-hadis; Sahihi Muslim, 45-hadis"
+    "id": "bux-7",
+    "book": "buxoriy",
+    "bookName": "Sahihi Buxoriy",
+    "chapter": "78-bob: Odob va axloq kitobi",
+    "arabic": "لاَ تَغْضَبْ، فَرَدَّدَ مِرَارًا، قَالَ: لاَ تَغْضَبْ",
+    "narrator": "Abu Hurayra (r.a.) rivoyati",
+    "text": "Bir kishi Nabiy (s.a.v) ga: 'Menga qisqa va mazmunli nasihat qiling', dedi. U zot: 'G'azablanma!' dedilar. U kishi bir necha bor qayta so'radi, har safar Rasululloh: 'G'azablanma!' deb javob berdilar.",
+    "manba": "Sahihi Buxoriy, 6116-hadis",
+    "grade": "Sahih"
   },
   {
-    "num": 8,
-    "category": "din",
-    "text": "Din — bu samimiyat va xolis nasihatdir. Biz: 'Kim uchun, yo Rasululloh?' dedik. U zot: 'Alloh uchun, Uning Kitobi uchun, Uning Rasuli uchun, musulmonlar rahbarlari va ommasi uchun', dedilar.",
-    "manba": "Sahihi Muslim, 55-hadis"
+    "id": "mus-1",
+    "book": "muslim",
+    "bookName": "Sahihi Muslim",
+    "chapter": "1-bob: Iymon kitobi (Jibril hadisi)",
+    "arabic": "الإِيمَانُ أَنْ تُؤْمِنَ بِاللَّهِ وَمَلاَئِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ وَالْيَوْمِ الآخِرِ وَتُؤْمِنَ بِالْقَدَرِ خَيْرِهِ وَشَرِّهِ",
+    "narrator": "Umar ibn Xattob (r.a.) rivoyati",
+    "text": "Jabroil (a.s) Payg'ambarimiz (s.a.v) dan: 'Iymon nima?' deb so'raganida, u zot: 'Iymon — Allohga, Uning farishtalariga, kitoblariga, payg'ambarlariga, oxirat kuniga va qadarning yaxshilik-yu yomonligi Allohdan ekaniga qat'iy ishonishingdir', dedilar.",
+    "manba": "Sahihi Muslim, 8-hadis",
+    "grade": "Sahih"
   },
   {
-    "num": 9,
-    "category": "odob",
-    "text": "Kishining Islomining go'zalligi — o'ziga aloqasi bo'lmagan, behuda va foydasiz narsalarni tark etishidadir.",
-    "manba": "Sunani Termiziy, 2317-hadis; Sunani Ibn Moja, 3976-hadis"
+    "id": "mus-2",
+    "book": "muslim",
+    "bookName": "Sahihi Muslim",
+    "chapter": "1-bob: Iymon kitobi",
+    "arabic": "الدِّينُ النَّصِيحَةُ، قُلْنَا: لِمَنْ؟ قَالَ: لِلَّهِ وَلِكِتَابِهِ وَلِرَسُولِهِ وَلأَئِمَّةِ الْمُسْلِمِينَ وَعَامَّتِهِمْ",
+    "narrator": "Tamim ad-Doriy (r.a.) rivoyati",
+    "text": "Rasululloh (s.a.v): 'Din — bu samimiyat va xolis nasihatdir', dedilar. Biz: 'Kim uchun, yo Rasululloh?' deb so'radik. U zot: 'Alloh uchun, Uning Kitobi uchun, Uning Rasuli uchun, musulmonlar rahbarlari va butun xalq ommasi uchun', deb marhamat qildilar.",
+    "manba": "Sahihi Muslim, 55-hadis",
+    "grade": "Sahih"
   },
   {
-    "num": 10,
-    "category": "odob",
-    "text": "Bir kishi Nabiy (s.a.v) ga: 'Menga nasihat qiling', dedi. U zot: 'G'azablanma!' dedilar. U kishi bir necha bor so'radi, har safar u zot: 'G'azablanma!' deb takrorladilar.",
-    "manba": "Sahihi Buxoriy, 6116-hadis (Abu Hurayra rivoyati)"
+    "id": "mus-3",
+    "book": "muslim",
+    "bookName": "Sahihi Muslim",
+    "chapter": "48-bob: Zikr, duo va tavba kitobi",
+    "arabic": "مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ",
+    "narrator": "Abu Hurayra (r.a.) rivoyati",
+    "text": "Kimki ilm talab qilish yo'liga tushsa, Alloh taolo unga jannat yo'lini oson qilib qo'yadi. Biror qavm Allohning uylaridan birida to'planib, Qur'on o'qib, uni o'rgansalar, ularning ustiga xotirjamlik (sakina) tushadi, ularni rahmat o'rab oladi va farishtalar qanotlari bilan qurshab oladilar.",
+    "manba": "Sahihi Muslim, 2699-hadis",
+    "grade": "Sahih"
   },
   {
-    "num": 11,
-    "category": "odob",
-    "text": "Kimki Allohga va oxirat kuniga iymon keltirgan bo'lsa, yo yaxshi so'z aytsin yoki jim tursin. Kimki Allohga va oxirat kuniga iymon keltirsa, qo'shnisiga ozor bermasin...",
-    "manba": "Sahihi Buxoriy, 6018-hadis; Sahihi Muslim, 47-hadis"
+    "id": "mus-4",
+    "book": "muslim",
+    "bookName": "Sahihi Muslim",
+    "chapter": "2-bob: Poklik (Tahorat) kitobi",
+    "arabic": "الطُّهُورُ شَطْرُ الإِيمَانِ، وَالْحَمْدُ لِلَّهِ تَمْلأُ الْمِيزَانَ",
+    "narrator": "Abu Molik al-Ash'ariy (r.a.) rivoyati",
+    "text": "Poklik — iymonning yarmidir. «Alhamdulillah» kalimasi ezgu amallar mezonini to'ldiradi. «Subhanalloh valhamdu lillah» kalimalari esa osmonlaru yer orasini savobga to'ldiradi.",
+    "manba": "Sahihi Muslim, 223-hadis",
+    "grade": "Sahih"
   },
   {
-    "num": 12,
-    "category": "axloq",
-    "text": "Alloh taolo go'zaldir va go'zallikni yaxshi ko'radi. Kibr esa haqiqatni inkor etish va insonlarni mensimaslikdir.",
-    "manba": "Sahihi Muslim, 91-hadis (Ibn Mas'ud rivoyati)"
+    "id": "mus-5",
+    "book": "muslim",
+    "bookName": "Sahihi Muslim",
+    "chapter": "45-bob: Silai rahm va yaxshilik kitobi",
+    "arabic": "مَنْ كَانَ فِي حَاجَةِ أَخِيهِ كَانَ اللَّهُ فِي حَاجَتِهِ، وَمَنْ فَرَّجَ عَنْ مُسْلِمٍ كُرْبَةً فَرَّجَ اللَّهُ عَنْهُ كُرْبَةً مِنْ كُرُبَاتِ يَوْمِ الْقِيَامَةِ",
+    "narrator": "Abdulloh ibn Umar (r.a.) rivoyati",
+    "text": "Musulmon musulmonning birodaridir. U unga zulm qilmaydi va yordamsiz tashlab qo'ymaydi. Kim birodarining hojatini chiqarsa, Alloh uning hojatini chiqaradi. Kim bir musulmonning g'amini aritsa, Alloh qiyomat kuni uning g'amlaridan birini aritadi.",
+    "manba": "Sahihi Muslim, 2580-hadis; Sahihi Buxoriy, 2442-hadis",
+    "grade": "Sahih (Muttafaqun alayh)"
   },
   {
-    "num": 13,
-    "category": "rahmat",
-    "text": "Men bilan yetimni o'z qaramog'iga olgan kishi jannatda mana shunday (ko'rsatkich va o'rta barmoqlarini birlashtirib ko'rsatdilar) birgamiz.",
-    "manba": "Sahihi Buxoriy, 5304-hadis (Sahl ibn Sa'd rivoyati)"
+    "id": "ter-1",
+    "book": "termiziy",
+    "bookName": "Sunani Termiziy",
+    "chapter": "27-bob: Yaxshilik va go'zal xulq",
+    "arabic": "مَا مِنْ شَيْءٍ أَثْقَلُ فِي مِيزَانِ الْمُؤْمِنِ يَوْمَ الْقِيَامَةِ مِنْ حُسْنِ الْخُلُقِ، وَإِنَّ اللَّهَ لَيُبْغِضُ الْفَاحِشَ الْبَذِيءَ",
+    "narrator": "Abu Dardo (r.a.) rivoyati",
+    "text": "Qiyomat kuni mo'min bandasining mezonida husni xulq (chiroyli xulq-atvor) dan ko'ra og'irroq keladigan hech narsa bo'lmaydi. Albatta, Alloh taolo behayo, og'zi buzuq kimsalarni yomon ko'radi.",
+    "manba": "Sunani Termiziy, 2002-hadis",
+    "grade": "Hasan-Sahih"
   },
   {
-    "num": 14,
-    "category": "ehson",
-    "text": "Birodaring yuziga qarab tabassum qilishing ham sen uchun bir sadaqadir. Yaxshilikka buyurishing va yomonlikdan qaytarishing ham sadaqadir.",
-    "manba": "Sunani Termiziy, 1956-hadis; Sahihi Muslim, 2626-hadis"
+    "id": "ter-2",
+    "book": "termiziy",
+    "bookName": "Sunani Termiziy",
+    "chapter": "36-bob: Zohidlik va qanoat",
+    "arabic": "مِنْ حُسْنِ إِسْلاَمِ الْمَرْءِ تَرْكُهُ مَا لاَ يَعْنِيهِ",
+    "narrator": "Ali ibn Husayn (Zaynulobidin) rivoyati",
+    "text": "Kishining Islomining go'zalligi va komilligi — o'ziga aloqasi bo'lmagan, dunyosi va oxiratiga foydasi yo'q behuda narsalarni butunlay tark etishidadir.",
+    "manba": "Sunani Termiziy, 2317-hadis; Sunani Ibn Moja, 3976-hadis",
+    "grade": "Hasan-Sahih"
   },
   {
-    "num": 15,
-    "category": "namoz",
-    "text": "Bandaning Qiyomat kuni birinchi bo'lib hisob-kitob qilinadigan amali bu uning namozidir. Agar namozi durust bo'lsa, u najot topadi va yutadi. Agar namozi yaroqsiz bo'lsa, u ziyon ko'radi.",
-    "manba": "Sunani Termiziy, 413-hadis; Sunani Nasoiy, 465-hadis"
+    "id": "ter-3",
+    "book": "termiziy",
+    "bookName": "Sunani Termiziy",
+    "chapter": "37-bob: Qiyomat va qalb yumshatuvchi hadislar",
+    "arabic": "احْفَظِ اللَّهَ يَحْفَظْكَ، احْفَظِ اللَّهَ تَجِدْهُ تُجَاهَكَ، إِذَا سَأَلْتَ فَاسْأَلِ اللَّهَ، وَإِذَا اسْتَعَنْتَ فَاسْتَعِنْ بِاللَّهِ",
+    "narrator": "Abdulloh ibn Abbos (r.a.) rivoyati",
+    "text": "Allohning buyruq va qaytariqlarini saqla — Alloh seni asraydi. Allohni yodingda tut — Uni qarshingda topasan. Biror narsa so'rasang, faqat Allohdan so'ra. Yordam tilasang, faqat Allohdan yordam tila. Bilginki, agar butun insoniyat senga biror foyda yetkazmoqchi bo'lib birlashsa ham, faqat Alloh taqdir qilgan narsani yetkaza oladilar.",
+    "manba": "Sunani Termiziy, 2516-hadis",
+    "grade": "Hasan-Sahih"
   },
   {
-    "num": 16,
-    "category": "tahorat",
-    "text": "Tahorat — iymonning yarmidir. 'Alhamdulillah' mezoni to'ldiradi. 'Subhanalloh' va 'Alhamdulillah' osmonlar va yer oralig'ini to'ldiradi. Namoz — nurdir, sadaqa — hujjatdir, sabr — ziyodir.",
-    "manba": "Sahihi Muslim, 223-hadis"
+    "id": "ter-4",
+    "book": "termiziy",
+    "bookName": "Sunani Termiziy",
+    "chapter": "39-bob: Ilm fazilati",
+    "arabic": "إِنَّ الْعُلَمَاءَ وَرَثَةُ الأَنْبِيَاءِ، وَإِنَّ الأَنْبِيَاءَ لَمْ يُوَرِّثُوا دِينَارًا وَلاَ دِرْهَمًا، وَإِنَّمَا وَرَّثُوا الْعِلْمَ، فَمَنْ أَخَذَهُ أَخَذَ بِحَظٍّ وَافِرٍ",
+    "narrator": "Abu Dardo (r.a.) rivoyati",
+    "text": "Albatta, olimlar payg'ambarlarning vorislaridir. Payg'ambarlar oltin yo kumush (dinar yoki dirham) meros qoldirmaganlar, balki ular faqat ilmni meros qoldirganlar. Kim bu ilmni olsa, ulkan va to'liq nasibani qo'lga kiritibdi.",
+    "manba": "Sunani Termiziy, 2682-hadis; Sunani Abu Dovud, 3641-hadis",
+    "grade": "Sahih"
   },
   {
-    "num": 17,
-    "category": "duo",
-    "text": "Duo — ibodatning aynan mag'zi (o'zagi)dir. Robbingiz: 'Menga duo qilinglar, sizlarga ijobat qilaman' deb marhamat qilgan.",
-    "manba": "Sunani Termiziy, 3371-hadis; Sunani Abu Dovud, 1479-hadis"
+    "id": "abu-1",
+    "book": "abudovud",
+    "bookName": "Sunani Abu Dovud",
+    "chapter": "2-bob: Namoz kitobi",
+    "arabic": "مُرُوا أَوْلاَدَكُمْ بِالصَّلاَةِ وَهُمْ أَبْنَاءُ سَبْعِ سِنِينَ، وَاضْرِبُوهُمْ عَلَيْهَا وَهُمْ أَبْنَاءُ عَشْرِ سِنِينَ، وَفَرِّقُوا بَيْنَهُمْ فِي الْمَضَاجِعِ",
+    "narrator": "Amr ibn Shu'ayb otasi va bobosidan rivoyati",
+    "text": "Farzandlaringiz 7 yoshga to'lganida ularni namoz o'qishga buyuringlar. 10 yoshga yetganlarida namoz o'qimaganlari uchun qattiqqo'llik qilinglar va yotadigan joylarini bir-biridan ajratinglar.",
+    "manba": "Sunani Abu Dovud, 495-hadis",
+    "grade": "Hasan-Sahih"
   },
   {
-    "num": 18,
-    "category": "halol",
-    "text": "Halol narsalar ochiq-oydindir, harom narsalar ham ochiq-oydindir. Ularning o'rtasida ko'p odamlar bilmaydigan shubhali narsalar bor. Kim shubhalardan saqlansa, o'z dini va sha'nini pok saqlabdi...",
-    "manba": "Sahihi Buxoriy, 52-hadis; Sahihi Muslim, 1599-hadis"
+    "id": "abu-2",
+    "book": "abudovud",
+    "bookName": "Sunani Abu Dovud",
+    "chapter": "40-bob: Odob kitobi",
+    "arabic": "لاَ يَحِلُّ لِمُسْلِمٍ أَنْ يَهْجُرَ أَخَاهُ فَوْقَ ثَلاَثِ لَيَالٍ، يَلْتَقِيَانِ فَيُعْرِضُ هَذَا وَيُعْرِضُ هَذَا، وَخَيْرُهُمَا الَّذِي يَبْدَأُ بِالسَّلاَمِ",
+    "narrator": "Abu Ayyub al-Ansoriy (r.a.) rivoyati",
+    "text": "Musulmon kishi uchun o'z birodari bilan 3 kundan ortiq arazlashib yurishi halol emas. Ular uchrashganda biri u yoqqa, boshqasi bu yoqqa burilib ketadi. Ularning eng yaxshisi — birinchi bo'lib salom berganidir.",
+    "manba": "Sunani Abu Dovud, 4911-hadis; Sahihi Buxoriy, 6077-hadis",
+    "grade": "Sahih (Muttafaqun alayh)"
   },
   {
-    "num": 19,
-    "category": "rahmat",
-    "text": "Rahmdil bo'lganlarga Rahmon Zot rahm qiladi. Sizlar yerdagilarga rahm qilinglar, shunda osmondagi Zot sizlarga rahm qiladi.",
-    "manba": "Sunani Abu Dovud, 4941-hadis; Sunani Termiziy, 1924-hadis"
+    "id": "nas-1",
+    "book": "nasoiy",
+    "bookName": "Sunani Nasoiy",
+    "chapter": "1-bob: Poklik va tahorat kitobi",
+    "arabic": "السِّوَاكُ مَطْهَرَةٌ لِلْفَمِ، مَرْضَاةٌ لِلرَّبِّ",
+    "narrator": "Oysha onamiz (r.a.) rivoyati",
+    "text": "Misvok ishlatish — og'izni poklovchi va Parvardigorning roziligini qozonuvchi muborak sunnatdir.",
+    "manba": "Sunani Nasoiy, 5-hadis; Sahihi Buxoriy, 1933-hadis",
+    "grade": "Sahih"
   },
   {
-    "num": 20,
-    "category": "axloq",
-    "text": "Haqiqiy kuchli polvon odamlarni yiqitgan kishi emas, balki g'azablangan paytda o'z nafsini jilovlay olgan kishidir.",
-    "manba": "Sahihi Buxoriy, 6114-hadis; Sahihi Muslim, 2609-hadis"
+    "id": "nas-2",
+    "book": "nasoiy",
+    "bookName": "Sunani Nasoiy",
+    "chapter": "25-bob: Jihod va yaxshilik kitobi",
+    "arabic": "الْجَنَّةُ تَحْتَ أَقْدَامِ الأُمَّهَاتِ (الْزَمْ رِجْلَهَا فَثَمَّ الْجَنَّةُ)",
+    "narrator": "Muoviya ibn Johima as-Sulamiy (r.a.) rivoyati",
+    "text": "Johima (r.a.) Rasululloh huzurlariga kelib: 'Yo Rasululloh, g'azotga bormoqchiman, sizdan maslahat so'rab keldim', dedi. U zot: 'Onang hayotmi?' dedilar. 'Ha', dedi. U zot: 'Unday bo'lsa, onangning xizmatini mahkam tut, zero jannat onangning qadami ostidadir!' dedilar.",
+    "manba": "Sunani Nasoiy, 3104-hadis; Imom Ahmad Musnadi",
+    "grade": "Hasan-Sahih"
   },
   {
-    "num": 21,
-    "category": "oila",
-    "text": "Sizlarning eng yaxshilaringiz — o'z ahli-oilasiga eng yaxshi munosabatda bo'lganingizdir. Men esa ahlimga sizlardan ko'ra yaxshiroq munosabatdaman.",
-    "manba": "Sunani Termiziy, 3895-hadis; Sunani Ibn Moja, 1977-hadis"
+    "id": "ibn-1",
+    "book": "ibnmoja",
+    "bookName": "Sunani Ibn Moja",
+    "chapter": "1-bob: Sunnat va ilm kitobi",
+    "arabic": "طَلَبُ الْعِلْمِ فَرِيضَةٌ عَلَى كُلِّ مُسْلِمٍ",
+    "narrator": "Anas ibn Molik (r.a.) rivoyati",
+    "text": "Foydali ilm talab qilish (diniy va zaruriy dunyoviy ilmlarni o'rganish) — har bir musulmon erkak va ayol uchun farzdir.",
+    "manba": "Sunani Ibn Moja, 224-hadis",
+    "grade": "Sahih li g'oyrihi"
   },
   {
-    "num": 22,
-    "category": "ota-ona",
-    "text": "Bir kishi Nabiy (s.a.v) huzurlariga kelib: 'Odamlar ichida mening chiroyli muomalamga eng haqli kim?' deb so'radi. U zot: 'Onang', dedilar. 'Keyin kim?' dedi. 'Onang', dedilar. 'Keyin kim?' dedi. 'Onang', dedilar. 'Keyin kim?' deganida: 'Otang', dedilar.",
-    "manba": "Sahihi Buxoriy, 5971-hadis; Sahihi Muslim, 2548-hadis"
-  },
-  {
-    "num": 23,
-    "category": "sabr",
-    "text": "Mo'min kishining holati hayratlanarlidir! Uning barcha ishi faqat xayrdir. Agar unga xursandchilik yetsa, shukr qiladi va bu unga xayr bo'ladi. Agar unga kulfat yetsa, sabr qiladi va bu ham unga xayr bo'ladi. Bu faqat mo'mingagina xosdir.",
-    "manba": "Sahihi Muslim, 2999-hadis (Suhayb Rumiy rivoyati)"
-  },
-  {
-    "num": 24,
-    "category": "ehson",
-    "text": "Yuqori (beruvchi) qo'l quyi (oluvchi yoki tilanuvchi) qo'ldan yaxshiroqdir. Berishni o'z qaramog'ingdagilardan boshla. Sadaqaning eng yaxshisi boylik ortidan berilganidir.",
-    "manba": "Sahihi Buxoriy, 1429-hadis; Sahihi Muslim, 1034-hadis"
-  },
-  {
-    "num": 25,
-    "category": "tavba",
-    "text": "Barcha odam bolasi xato qiluvchidir. Xato qiluvchilarning eng yaxshisi esa xatosiga tavba qiluvchilardir.",
-    "manba": "Sunani Termiziy, 2499-hadis; Sunani Ibn Moja, 4251-hadis"
-  },
-  {
-    "num": 26,
-    "category": "quran",
-    "text": "Qur'onni mohirlik bilan o'qiydigan qori ulug' va itoatkor farishtalar bilan birgadir. Qur'onni tutilib-qiynalib o'qiydigan kishiga esa ikki barobar ajr beriladi.",
-    "manba": "Sahihi Buxoriy, 4937-hadis; Sahihi Muslim, 798-hadis"
-  },
-  {
-    "num": 27,
-    "category": "salomatlik",
-    "text": "Alloh qaysi bir dardni tushirgan bo'lsa, albatta uning shifosini (davosini) ham tushirgandir.",
-    "manba": "Sahihi Buxoriy, 5678-hadis (Abu Hurayra rivoyati)"
-  },
-  {
-    "num": 28,
-    "category": "saxovat",
-    "text": "Har tong ikki farishta tushadi. Ulardan biri: 'Yo Alloh! Infoq-ehson qiluvchiga uning o'rnini to'ldiruvchi ne'mat ato et', deydi. Ikkinchisi esa: 'Yo Alloh! Baxil va molini ushlab qoluvchiga talofat ber', deydi.",
-    "manba": "Sahihi Buxoriy, 1442-hadis; Sahihi Muslim, 1010-hadis"
-  },
-  {
-    "num": 29,
-    "category": "janoza",
-    "text": "Lazzatlarni parchalovchi o'limni ko'p eslanglar!",
-    "manba": "Sunani Termiziy, 2307-hadis; Sunani Nasoiy, 1824-hadis"
-  },
-  {
-    "num": 30,
-    "category": "sadaqa",
-    "text": "Inson vafot etganda uning barcha amali to'xtaydi, faqat uchta narsadan boshqa: joriy sadaqa (masjid, ko'prik, quduq), foydali ilm va uning haqqiga duo qiladigan solih farzand.",
-    "manba": "Sahihi Muslim, 1631-hadis (Abu Hurayra rivoyati)"
-  },
-  {
-    "num": 31,
-    "category": "roza",
-    "text": "Kimki Ramazon ro'zasini iymon va ixlos bilan, savob umidida tutsa, uning o'tgan barcha gunohlari mag'firat qilinadi.",
-    "manba": "Sahihi Buxoriy, 38-hadis; Sahihi Muslim, 760-hadis"
-  },
-  {
-    "num": 32,
-    "category": "namoz",
-    "text": "Erta tonggi Bomdod va Asr namozlarini o'z vaqtida o'qigan kishi do'zaxga kirmaydi va jannatga erishadi.",
-    "manba": "Sahihi Buxoriy, 574-hadis; Sahihi Muslim, 635-hadis"
-  },
-  {
-    "num": 33,
-    "category": "zikr",
-    "text": "Tilda aytishga yengil, tarozida o'ta og'ir, Rahmon Zotga sevimli bo'lgan ikki kalima bor: 'Subhanallohi va bihamdih, Subhanallohil aziym'.",
-    "manba": "Sahihi Buxoriy, 6406-hadis; Sahihi Muslim, 2694-hadis"
-  },
-  {
-    "num": 34,
-    "category": "shukr",
-    "text": "Odamlarga minnatdorchilik bildirmagan kishi Allohga ham shukr qilmagan bo'ladi.",
-    "manba": "Sunani Abu Dovud, 4811-hadis; Sunani Termiziy, 1954-hadis"
-  },
-  {
-    "num": 35,
-    "category": "rostgo'ylik",
-    "text": "Rostgo'ylikdan ajralmanglar! Chunki rostgo'ylik yaxshilikka yetaklaydi, yaxshilik esa jannatga eltadi. Kishi to'g'ri so'zlab yuraversa, nihoyat Alloh huzurida 'Siddiq' (o'ta rostgo'y) deb yoziladi.",
-    "manba": "Sahihi Buxoriy, 6094-hadis; Sahihi Muslim, 2607-hadis"
+    "id": "ibn-2",
+    "book": "ibnmoja",
+    "bookName": "Sunani Ibn Moja",
+    "chapter": "12-bob: Tijorat va halol kasb kitobi",
+    "arabic": "التَّاجِرُ الصَّدُوقُ الأَمِينُ الْمُسْلِمُ مَعَ النَّبِيِّينَ وَالصِّدِّيقِينَ وَالشُّهَدَاءِ يَوْمَ الْقِيَامَةِ",
+    "narrator": "Abu Said al-Xudriy (r.a.) rivoyati",
+    "text": "Rostgo'y, omonatdor va halol musulmon tijoratchi qiyomat kunida Payg'ambarlar, Siddiqlar va Shahidlar bilan birga bo'ladi.",
+    "manba": "Sunani Ibn Moja, 2139-hadis; Sunani Termiziy, 1209-hadis",
+    "grade": "Hasan"
   }
 ]
