@@ -75,5 +75,40 @@
     "title": "Makkaning fathi va Vado hajji",
     "desc": "Hijriy 8-yilda (Milodiy 630) Makka shahri bir tomchi qon to'kilmasdan tinchlik bilan fath qilindi.",
     "content": "Makka fathi kuni Rasululloh (s.a.v) o'zlariga 20 yil zulm qilgan mushriklarni afv etib: 'Bugun sizlarga hech qanday malomat yo'q, barchangiz ozodsiz!' dedilar. Ka'ba atrofidagi 360 ta but tozalab tashlandi. Hijriy 10-yilda o'tkazilgan Vado hajjida 100 mingdan ortiq sahobaga inson huquqlarining buyuk xartiyasi bo'lgan 'Vado xutbasi' o'qib berildi.\n\nManba: 'Sahihi Buxoriy', Mag'oziy kitobi."
+  },
+  {
+    "id": "siyrat-5",
+    "category": "siyrat",
+    "title": "Payg'ambarimiz (s.a.v) ning go'zal axloqlari va shamoyillari",
+    "desc": "Olamlarga rahmat etib yuborilgan zotning betakror xarakteri, insoniylik fazilatlari va tashqi ko'rinishlari.",
+    "content": "Anas ibn Molik (r.a) aytadilar: 'Men Rasululloh (s.a.v) ga 10 yil xizmat qildim, biror marta ham menga 'uf' demadilar, qilgan ishimga nega bunday qilding demadilar'. U zotning yuzlari to'lin oydek nurli, bo'ylari o'rtachadan biroz baland, xulqlari esa Qur'on edi. O'z oilalariga, bolalarga va hatto dushmanlariga ham cheksiz mehribon bo'lganlar.\n\nManba: Imom Termiziy, 'Shamoyili Muhammadiy'; Sahihi Buxoriy."
+  },
+  {
+    "id": "siyrat-6",
+    "category": "siyrat",
+    "title": "Isro va Meroj mo'jizasi",
+    "desc": "Makkadan Quddusgacha (Masjidul Aqso) bo'lgan tungi sayr va yetti osmon osha Me'rojga ko'tarilish voqeasi.",
+    "content": "Hijratdan taxminan 1,5 yil oldin sodir bo'lgan. Jabroil (a.s) hamrohligida Buroq nomli ulovda Makkadan Quddusga, so'ng osmonlarga ko'tarilib, barcha payg'ambarlar bilan ko'rishdilar. Sidratul Muntahogacha borib, Alloh taolo bilan bevosita so'zlashdilar va ayni shu kechada 5 vaqt namoz Islom ummatiga farz qilindi.\n\nManba: Qur'oni Karim, Isro va Najm suralari; Sahihi Buxoriy."
+  },
+  {
+    "id": "siyrat-7",
+    "category": "siyrat",
+    "title": "Badr va Uhud g'azotlari (Islom tarixidagi ilk sinovlar)",
+    "desc": "Musulmonlarning o'z iymoni va Vatanlarini himoya qilish yo'lida olib borgan dastlabki va eng muhim urushlari.",
+    "content": "Badr jangi (Hijriy 2-yil): 313 nafar musulmon 1000 kishilik mushriklar qo'shinini Allohning yordami bilan yengdi. Bu haqqoniyatning botil ustidan ilk g'alabasi edi.\nUhud jangi (Hijriy 3-yil): O'qchilarning buyruqni buzib joylarini tark etishi oqibatida musulmonlar mag'lubiyatga yuz tutdi, Rasululloh (s.a.v) ning muborak tishlari sindi, Hamza (r.a) shahid bo'ldilar.\n\nManba: Ibn Hishom, 'As-Siyratun-Nabaviyya'; 'Tarixi Muhammadiy'."
+  },
+  {
+    "id": "siyrat-8",
+    "category": "siyrat",
+    "title": "Rasululloh (s.a.v) ning Ahli Baytlari (Oila va farzandlari)",
+    "desc": "Payg'ambarimiz (s.a.v) ning pokiza jufti halollari (Mo'minlarning onalari) va farzandlari haqida.",
+    "content": "Birinchi va eng sevikli rafiqalari Xadicha binti Xuvaylid onamiz bo'lib, eng og'ir damlarda Payg'ambarimizni qo'llab-quvvatlaganlar. Payg'ambarimizning 3 o'g'il (Qosim, Abdulloh, Ibrohim) va 4 qizlari (Zaynab, Ruqayya, Ummu Kulsum, Fotima) bo'lgan. O'g'illari yoshliklarida vafot etgan, Payg'ambarimiz nasllari qizlari Fotima (r.a) orqali davom etgan.\n\nManba: 'Siyratul Mustafo'; Sahihi Buxoriy."
+  },
+  {
+    "id": "siyrat-9",
+    "category": "siyrat",
+    "title": "Payg'ambarimiz (s.a.v) ning vafotlari va meroslari",
+    "desc": "Olamlarga rahmat bo'lgan Zotning foniy dunyodan boqiy dunyoga rihlat qilishlari va ummatga qoldirgan omonatlari.",
+    "content": "Hijriy 11-yil, Robi'ul-avval oyining 12-kuni (Milodiy 632-yil, 8-iyun) Oisha onamizning hujralarida 63 yoshlarida vafot etdilar. So'nggi nafaslarida 'Ummatiy, ummatiy' deb qayg'urdilar va Namozga mahkam bo'lishni vasiyat qildilar. Eng yirik meros sifatida shunday dedilar: 'Sizlarga ikki narsani qoldirdim, agar ularni mahkam ushlasangiz hech qachon adashmaysiz: Allohning Kitobi va mening Sunnatim'.\n\nManba: 'Al-Muvatto' (Imom Molik); 'Sahihi Buxoriy'."
   }
 ]

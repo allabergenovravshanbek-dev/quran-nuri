@@ -65,9 +65,7 @@ export default function SurahReader() {
     { id: "ar.mahermuaiqly", name: "Maher Al-Muayqliy (Makka imomi)", bitrate: 128 },
     { id: "ar.hudhaify", name: "Ali Al-Huzayfiy (Madina imomi)", bitrate: 128 },
     { id: "ar.minshawi", name: "Muhammad Siddiq Al-Minshaviy", bitrate: 128 },
-    { id: "ar.muhammadayyoub", name: "Muhammad Ayyub (Madina)", bitrate: 128 },
-    { id: "ar.shaatree", name: "Abu Bakr Ash-Shatriy", bitrate: 128 },
-    { id: "ar.saoodshuraym", name: "Saud Ash-Shuraym", bitrate: 64 }
+    { id: "ar.muhammadayyoub", name: "Muhammad Ayyub (Madina)", bitrate: 128 }
   ];
 
   // Sura va Oyatlar ma'lumotlarini yuklash
@@ -419,15 +417,13 @@ export default function SurahReader() {
                     
                     {/* TAFSIR TUGMASI */}
                     <Dialog>
-                      <DialogTrigger asChild>
-                        <Button 
+                      <DialogTrigger render={<Button 
                           variant="outline" 
                           size="sm"
                           onClick={() => setSelectedAyahForTafsir(ayah)}
                           className="font-bold text-xs gap-1.5 bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800 hover:bg-emerald-100 dark:hover:bg-emerald-900/50"
-                        >
+                        />}>
                           <BookOpen className="w-4 h-4 text-emerald-600" /> Tafsir o'qish
-                        </Button>
                       </DialogTrigger>
                       <DialogContent className="max-w-3xl max-h-[85vh] flex flex-col p-0 overflow-hidden bg-white dark:bg-zinc-950 border-zinc-200 dark:border-zinc-800">
                         <DialogHeader className="p-6 pb-4 border-b border-zinc-100 dark:border-zinc-800 bg-gradient-to-r from-emerald-50 to-teal-50 dark:from-emerald-950/40 dark:to-zinc-900">
@@ -500,14 +496,12 @@ export default function SurahReader() {
 
                     {/* HADISLAR TUGMASI */}
                     <Dialog>
-                      <DialogTrigger asChild>
-                        <Button 
+                      <DialogTrigger render={<Button 
                           variant="outline" 
                           size="sm"
                           className="font-bold text-xs gap-1.5 bg-blue-50 dark:bg-blue-950/40 text-blue-700 dark:text-blue-300 border-blue-200 dark:border-blue-800 hover:bg-blue-100 dark:hover:bg-blue-900/50"
-                        >
+                        />}>
                           <BookText className="w-4 h-4 text-blue-600" /> Hadislar
-                        </Button>
                       </DialogTrigger>
                       <DialogContent className="max-w-2xl max-h-[80vh] flex flex-col p-0 overflow-hidden bg-white dark:bg-zinc-950 border-zinc-200 dark:border-zinc-800">
                         <DialogHeader className="p-6 pb-4 border-b border-zinc-100 dark:border-zinc-800 bg-blue-50/60 dark:bg-blue-950/40">

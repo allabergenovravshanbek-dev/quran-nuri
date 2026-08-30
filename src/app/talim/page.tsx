@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import { Book, GraduationCap, Volume2, Sparkles, CheckCircle2, ChevronRight, Layers, FileText, Award } from "lucide-react";
+import { Book, GraduationCap, Volume2, CheckCircle2, FileText, Award, PlayCircle } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle, CardFooter } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
@@ -8,6 +8,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 export default function TalimPage() {
   const [activeTab, setActiveTab] = useState("alifbo");
   const [selectedLetter, setSelectedLetter] = useState<any | null>(null);
+  const [selectedSurah, setSelectedSurah] = useState("fotiha");
 
   // Arab alifbosi (28 ta harf to'liq ma'lumotlari bilan)
   const alphabet = [
@@ -71,6 +72,40 @@ export default function TalimPage() {
     }
   ];
 
+  // Qiroat mashqlari (Surahlar bo'yicha)
+  const qiroatMashqlari = [
+    {
+      id: "fotiha",
+      title: "Fotiha surasi",
+      ayahs: [
+        { arabic: "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ", tajvid: "«Alloh» kalimasidan oldin kasra (i) kelgani uchun 'Lam' ingichka o'qiladi. «Ar-Rohmon» va «Ar-Rohiym»dagi 'Ro' harflari fatha (a) bilan kelgani uchun qalin (yo'g'on) o'qiladi." },
+        { arabic: "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ", tajvid: "«Al-Hamdu» dagi 'Lam' qamariy harf bo'lgani uchun ochiq (Izhor) o'qiladi. «Aalamiyn» so'zida to'xtalganda Maddi Oriz vujudga keladi (2, 4 yoki 6 harakat cho'zish mumkin)." },
+        { arabic: "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ", tajvid: "«Iyyaka» dagi 'Ya' harfida Shadda (tashdid) bor, uni urg'u bilan talaffuz qilish zarur. «Nasta'iyn» dagi 'Ayn' tomoq o'rtasidan aniq chiqariladi." }
+      ]
+    },
+    {
+      id: "ixlos",
+      title: "Ixlos surasi",
+      ayahs: [
+        { arabic: "قُلْ هُوَ اللَّهُ أَحَدٌ", tajvid: "«Qul» da Qof harfi yo'g'on o'qiladi. Oyat oxiridagi «Ahad» kalimasida to'xtalganda Dal harfida kuchli Qalqala (aks-sado) qilinadi." },
+        { arabic: "اللَّهُ الصَّمَدُ", tajvid: "«As-Somad» dagi Sod harfi yo'g'on. Dal harfida yana Qalqala qilinadi." },
+        { arabic: "لَمْ يَلِدْ وَلَمْ يُولَدْ", tajvid: "«Yalid» va «Yulad» so'zlarining oxiridagi Dal harflari sukunli bo'lgani sababli barchasida Qalqala qilinadi." },
+        { arabic: "وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ", tajvid: "«Yakun lahu» o'rnida Nun sukunidan keyin Lam kelgani uchun to'liq Idg'om bo'ladi (Yakullahu deb Nun siz o'qiladi). Oxirida yana Dal harfida Qalqala." }
+      ]
+    },
+    {
+      id: "kavsar",
+      title: "Kavsar surasi",
+      ayahs: [
+        { arabic: "إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ", tajvid: "«Inna» da Nun shaddali bo'lgani uchun 2 harakat ushlab turiladi (G'unna). «A'toyna» da Ayn harfi tomoq o'rtasidan chiqariladi. «Kavsar» dagi Sa harfi til uchidan yumshoq chiqadi." },
+        { arabic: "فَصَلِّ لِرَبِّكَ وَانْحَرْ", tajvid: "«Vanhar» dagi Nun sukunidan keyin Ha kelgani uchun Izhor qilinadi (Nun aniq o'qiladi). Oxiridagi Ro harfi sukunli bo'lib, undan oldin fatha kelgani uchun qalin o'qiladi." },
+        { arabic: "إِنَّ شَانِئَكَ هُوَ الْأَبْتَرُ", tajvid: "«Inna» yana G'unna qilinadi. «Abtar» dagi Ba harfi sukunli kelgani uchun Qalqala qilinadi va Ro qalin o'qiladi." }
+      ]
+    }
+  ];
+
+  const currentMashq = qiroatMashqlari.find(m => m.id === selectedSurah);
+
   return (
     <main className="container mx-auto px-4 py-12 max-w-5xl">
       <div className="text-center mb-10">
@@ -86,11 +121,11 @@ export default function TalimPage() {
       </div>
 
       {/* Asosiy Bo'limlar Tablari */}
-      <Tabs defaultValue="alifbo" className="w-full">
-        <div className="flex justify-center mb-10">
-          <TabsList className="bg-zinc-100 dark:bg-zinc-800 p-1.5 rounded-2xl">
+      <Tabs value={activeTab} onValueChange={setActiveTab} className="w-full">
+        <div className="flex justify-center mb-10 overflow-x-auto pb-2">
+          <TabsList className="bg-zinc-100 dark:bg-zinc-800 p-1.5 rounded-2xl flex-shrink-0">
             <TabsTrigger value="alifbo" className="font-bold text-sm px-6 py-2.5 rounded-xl">
-              <Book className="w-4 h-4 mr-2" /> Arab Alifbosi (28 harf)
+              <Book className="w-4 h-4 mr-2" /> Arab Alifbosi
             </TabsTrigger>
             <TabsTrigger value="tajvid" className="font-bold text-sm px-6 py-2.5 rounded-xl">
               <Volume2 className="w-4 h-4 mr-2" /> Tajvid Qoidalari
@@ -105,10 +140,9 @@ export default function TalimPage() {
         <TabsContent value="alifbo">
           <div className="mb-6 p-4 bg-emerald-50 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-800 rounded-2xl text-center">
             <p className="text-sm font-semibold text-emerald-800 dark:text-emerald-300">
-              💡 Harf ustiga bosib uning 4 xil ko'rinishi (alohida, boshida, o'rtasida, oxirida) va maxrajini o'rganing.
+              💡 Harf ustiga bosib uning 4 xil ko'rinishi va maxrajini o'rganing.
             </p>
           </div>
-
           <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-7 gap-3">
             {alphabet.map((letter, idx) => (
               <div 
@@ -125,7 +159,6 @@ export default function TalimPage() {
             ))}
           </div>
 
-          {/* Tanlangan harf modal/tafsiloti */}
           {selectedLetter && (
             <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-zinc-900/60 backdrop-blur-sm animate-in fade-in">
               <div className="bg-white dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 rounded-3xl p-6 max-w-md w-full shadow-2xl">
@@ -133,7 +166,6 @@ export default function TalimPage() {
                   <span className="text-6xl font-arabic text-emerald-700 dark:text-emerald-400 block mb-2">{selectedLetter.arabic}</span>
                   <h3 className="text-2xl font-extrabold text-zinc-900 dark:text-zinc-100">{selectedLetter.name} ({selectedLetter.trans})</h3>
                 </div>
-
                 <div className="space-y-4 mb-6">
                   <div className="p-4 bg-zinc-50 dark:bg-zinc-900 rounded-xl">
                     <span className="text-xs font-bold text-zinc-400 block mb-2">YOZILISH SHAKLLARI:</span>
@@ -144,13 +176,11 @@ export default function TalimPage() {
                       <div><span className="text-[10px] font-sans font-bold text-zinc-500 block">Alohida</span>{selectedLetter.isolated}</div>
                     </div>
                   </div>
-
                   <div className="p-4 bg-blue-50 dark:bg-blue-950/30 border border-blue-100 dark:border-blue-900 rounded-xl text-sm">
                     <span className="font-bold text-blue-700 dark:text-blue-400 block mb-1">Maxraji (Talaffuzi):</span>
                     <p className="text-zinc-700 dark:text-zinc-300">{selectedLetter.maxraj}</p>
                   </div>
                 </div>
-
                 <Button onClick={() => setSelectedLetter(null)} className="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-xl">
                   Yopish
                 </Button>
@@ -183,41 +213,54 @@ export default function TalimPage() {
         </TabsContent>
 
         {/* 3. QIROAT MASHQLARI TABI */}
-        <TabsContent value="mashq" className="space-y-6">
-          <div className="p-6 bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-3xl shadow-sm">
-            <h3 className="text-2xl font-bold text-zinc-900 dark:text-zinc-100 mb-4 flex items-center gap-2">
-              <Award className="w-6 h-6 text-emerald-600" />
-              Fotiha surasining tajvid tahlili
-            </h3>
+        <TabsContent value="mashq">
+          <div className="flex flex-col md:flex-row gap-6">
             
-            <div className="space-y-4">
-              <div className="p-4 bg-zinc-50 dark:bg-zinc-800/50 rounded-2xl">
-                <p className="font-arabic text-3xl text-right text-emerald-900 dark:text-emerald-300 leading-loose" dir="rtl">
-                  بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
-                </p>
-                <p className="text-xs font-semibold text-zinc-500 mt-2">
-                  🔍 <b>Tajvid tahlili:</b> «Alloh» kalimasidan oldin kasra (i) kelgani uchun 'Lam' ingichka o'qiladi. «Ar-Rohmon» va «Ar-Rohiym»dagi 'Ro' harflari fatha (a) bilan kelgani uchun qalin (yo'g'on) o'qiladi.
-                </p>
-              </div>
+            {/* Chap tomon: Suralar ro'yxati */}
+            <div className="w-full md:w-1/3 flex flex-col gap-3">
+              <h3 className="font-bold text-zinc-800 dark:text-zinc-200 mb-2 px-1">Mashq uchun surani tanlang:</h3>
+              {qiroatMashqlari.map((surah) => (
+                <button
+                  key={surah.id}
+                  onClick={() => setSelectedSurah(surah.id)}
+                  className={`text-left px-5 py-4 rounded-2xl border transition-all flex justify-between items-center ${
+                    selectedSurah === surah.id 
+                    ? "bg-emerald-600 text-white border-emerald-500 shadow-md transform scale-[1.02]" 
+                    : "bg-white dark:bg-zinc-900 border-zinc-200 dark:border-zinc-800 text-zinc-700 dark:text-zinc-300 hover:border-emerald-400"
+                  }`}
+                >
+                  <span className="font-bold text-lg">{surah.title}</span>
+                  <PlayCircle className={`w-5 h-5 ${selectedSurah === surah.id ? "text-white" : "text-emerald-600 dark:text-emerald-400 opacity-50"}`} />
+                </button>
+              ))}
+            </div>
 
-              <div className="p-4 bg-zinc-50 dark:bg-zinc-800/50 rounded-2xl">
-                <p className="font-arabic text-3xl text-right text-emerald-900 dark:text-emerald-300 leading-loose" dir="rtl">
-                  الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ
-                </p>
-                <p className="text-xs font-semibold text-zinc-500 mt-2">
-                  🔍 <b>Tajvid tahlili:</b> «Al-Hamdu» dagi 'Lam' qamariy harf bo'lgani uchun ochiq (Izhor) o'qiladi. «Aalamiyn» so'zida to'xtalganda Maddi Oriz vujudga keladi (2, 4 yoki 6 harakat cho'zish mumkin).
-                </p>
-              </div>
-
-              <div className="p-4 bg-zinc-50 dark:bg-zinc-800/50 rounded-2xl">
-                <p className="font-arabic text-3xl text-right text-emerald-900 dark:text-emerald-300 leading-loose" dir="rtl">
-                  إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ
-                </p>
-                <p className="text-xs font-semibold text-zinc-500 mt-2">
-                  🔍 <b>Tajvid tahlili:</b> «Iyyaka» dagi 'Ya' harfida Shadda (tashdid) bor, uni urg'u bilan talaffuz qilish zarur. «Nasta'iyn» dagi 'Ayn' tomoq o'rtasidan aniq chiqariladi.
-                </p>
+            {/* O'ng tomon: Tajvid tahlili */}
+            <div className="w-full md:w-2/3">
+              <div className="p-6 bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-3xl shadow-sm">
+                <h3 className="text-2xl font-bold text-zinc-900 dark:text-zinc-100 mb-6 flex items-center gap-2 border-b border-zinc-100 dark:border-zinc-800 pb-4">
+                  <Award className="w-7 h-7 text-emerald-600" />
+                  {currentMashq?.title} - Tajvid tahlili
+                </h3>
+                
+                <div className="space-y-5">
+                  {currentMashq?.ayahs.map((ayah, idx) => (
+                    <div key={idx} className="p-5 bg-zinc-50 dark:bg-zinc-800/40 rounded-2xl border border-zinc-100 dark:border-zinc-800 hover:border-emerald-200 dark:hover:border-emerald-900 transition-colors">
+                      <p className="font-arabic text-3xl text-right text-emerald-950 dark:text-emerald-300 leading-relaxed" dir="rtl">
+                        {ayah.arabic}
+                      </p>
+                      <div className="mt-4 pt-4 border-t border-zinc-200 dark:border-zinc-700/50">
+                        <p className="text-sm font-medium text-zinc-600 dark:text-zinc-400">
+                          <span className="text-emerald-600 dark:text-emerald-400 font-bold mr-1">Tahlil:</span> 
+                          {ayah.tajvid}
+                        </p>
+                      </div>
+                    </div>
+                  ))}
+                </div>
               </div>
             </div>
+
           </div>
         </TabsContent>
       </Tabs>

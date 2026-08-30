@@ -172,11 +172,27 @@ export function getAyahTafsir(
       {
         text: meta.virtueHadith.text,
         manba: meta.virtueHadith.source
+      },
+      {
+        text: "Rasululloh sollallohu alayhi vasallam aytdilar: 'Sizlarning eng yaxshilaringiz Qur'onni o'rganib, uni boshqalarga o'rgatganlaringizdir.'",
+        manba: "Sahihi Buxoriy, 5027-hadis"
+      },
+      {
+        text: "Nabiy sollallohu alayhi vasallam dedilar: 'Kim Allohning Kitobidan bir harf o'qisa, unga bitta yaxshilik yozilur. Bitta yaxshilik esa o'n barobarga ko'paytirilur.'",
+        manba: "Sunani Termiziy, 2910-hadis"
       }
     ] : [
       {
         text: "Rasululloh (sollallohu alayhi vasallam) dedilar: 'Qur'on o'qinglar! Chunki u Qiyomat kuni o'z sohibiga shafoatchi bo'lib keladi.'",
         manba: "Sahihi Muslim, 804-hadis"
+      },
+      {
+        text: "Rasululloh sollallohu alayhi vasallam aytdilar: 'Sizlarning eng yaxshilaringiz Qur'onni o'rganib, uni boshqalarga o'rgatganlaringizdir.'",
+        manba: "Sahihi Buxoriy, 5027-hadis"
+      },
+      {
+        text: "Nabiy sollallohu alayhi vasallam dedilar: 'Kim Allohning Kitobidan bir harf o'qisa, unga bitta yaxshilik yozilur. Bitta yaxshilik esa o'n barobarga ko'paytirilur.'",
+        manba: "Sunani Termiziy, 2910-hadis"
       }
     ],
     hikmatlar: [

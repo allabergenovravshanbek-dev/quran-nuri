@@ -129,10 +129,10 @@ export default function ScholarDetailPage() {
               </button>
             </div>
           </div>
-          <div className="flex-1 w-full h-full bg-zinc-100 p-2 md:p-6">
+          <div className="flex-1 w-full h-full bg-zinc-100 p-0 sm:p-2 md:p-6">
             <iframe 
-              src={selectedPdf.startsWith('http') ? `https://docs.google.com/viewer?url=${encodeURIComponent(selectedPdf)}&embedded=true` : selectedPdf} 
-              className="w-full h-full rounded-lg shadow-2xl border border-zinc-300"
+              src={selectedPdf} 
+              className="w-full h-full rounded-lg shadow-2xl border border-zinc-300 bg-white"
               title="PDF Reader"
             />
           </div>

@@ -190,5 +190,45 @@
     "surah": "Qur'on bo'yicha to'liq hisob",
     "arabic": "زكاة = 32 marta | بركة = 32 marta",
     "desc": "Qur'oni Karimda 'Zakat' (Zakot berish) so'zi 32 marta va 'Baraka' (Rizq barakasi) so'zi ham aynan 32 marta zikr qilingan."
+  },
+  {
+    "id": 25,
+    "category": "science",
+    "title": "Koinotning to'xtovsiz kengayib borishi",
+    "surah": "Zariyat surasi, 47-oyat",
+    "arabic": "وَالسَّمَاءَ بَنَيْنَاهَا بِأَيْدٍ وَإِنَّا لَمُوسِعُونَ",
+    "desc": "Oyatda: 'Biz osmonni O'z qudratimiz bilan bina qildik va albatta Biz uni kengaytiruvchimiz' deyilgan. 1929-yilda astronom Edvin Xabbl galaktikalar bir-biridan uzoqlashayotganini, ya'ni koinot doimiy kengayib borayotganini kashf qildi. Qur'on buni 14 asr oldin aniq aytib qo'ygan."
+  },
+  {
+    "id": 26,
+    "category": "science",
+    "title": "Homilaning uchta qorong'ulik ichida rivojlanishi",
+    "surah": "Zumar surasi, 6-oyat",
+    "arabic": "يَخْلُقُكُمْ فِي بُطُونِ أُمَّهَاتِكُمْ خَلْقًا مِّن بَعْدِ خَلْقٍ فِي ظُلُمَاتٍ ثَلَاثٍ",
+    "desc": "Qur'onda homila ona qornida 'uchta qorong'ulik' ichida bosqichma-bosqich yaratilishi aytilgan. Zamonaviy embriologiya bu uch qorong'ulikni tasdiqladi: 1. Qorin devori, 2. Bachadon devori, 3. Homila pufagi (amniotik qop) pardasi."
+  },
+  {
+    "id": 27,
+    "category": "science",
+    "title": "Temir moddasining koinotdan tushirilishi",
+    "surah": "Hadid surasi, 25-oyat",
+    "arabic": "وَأَنزَلْنَا الْحَدِيدَ فِيهِ بَأْسٌ شَدِيدٌ وَمَنَافِعُ لِلنَّاسِ",
+    "desc": "Oyatda 'Biz temirni tushirdik...' (Anzalna) so'zi ishlatilgan. Fizika shuni isbotladiki, Quyosh tizimida temir elementini hosil qilish uchun yetarli energiya yo'q. Temir faqat o'ta yirik yulduzlardagi (Supernova) portlashlarda hosil bo'ladi va Yerga meteoritlar orqali tushgan."
+  },
+  {
+    "id": 28,
+    "category": "science",
+    "title": "Quyoshning o'z o'qi va orbitasi bo'ylab harakati",
+    "surah": "Yosin surasi, 38-oyat",
+    "arabic": "وَالشَّمْسُ تَجْرِي لِمُسْتَقَرٍّ لَّهَا ۚ ذَٰلِكَ تَقْدِيرُ الْعَزِيزِ الْعَلِيمِ",
+    "desc": "Asrlar davomida olimlar Quyoshni harakatsiz deb o'ylashgan. Ammo Qur'on 'Quyosh o'z qarorgohi sari harakat qiladi (suzadi)' deb xabar bergan. Bugungi kunda Quyosh Somon yo'li galaktikasi markazi atrofida soatiga 720,000 km tezlik bilan harakatlanishi isbotlangan."
+  },
+  {
+    "id": 29,
+    "category": "science",
+    "title": "Olamning dastlab tutun (gaz) holatida bo'lganligi",
+    "surah": "Fussilat surasi, 11-oyat",
+    "arabic": "ثُمَّ اسْتَوَىٰ إِلَى السَّمَاءِ وَهِيَ دُخَانٌ",
+    "desc": "Oyatda 'So'ngra tutun holatida bo'lgan osmonga yuzlandi' deyiladi. Kosmologiya fani koinotning shakllanishidan oldingi dastlabki holati o'ta issiq, quyuq va tutunsimon gaz bulutlaridan iborat bo'lganini to'liq tasdiqladi."
   }
 ]
